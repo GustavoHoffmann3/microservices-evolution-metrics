@@ -1,0 +1,31 @@
+{
+    "projeto": "TeaStore",
+    "ferramenta_loc": "CLOC",
+    "versao_cloc": "2.12",
+    "quantidade_versoes": 20,
+    "versoes": [
+        "v1.0.0",
+        "v1.0.1",
+        "v1.0.2",
+        "v1.1.0",
+        "v1.2.0",
+        "v1.2.1",
+        "v1.3.0",
+        "v1.3.1",
+        "v1.3.2",
+        "v1.3.3",
+        "v1.3.4",
+        "v1.3.5",
+        "v1.3.6",
+        "v1.3.7",
+        "v1.3.8",
+        "v1.3.9",
+        "v1.4.0",
+        "v1.4.1",
+        "v1.4.2",
+        "HEAD"
+    ],
+    "escopo": "Java de producao em src/main/java",
+    "inclui_testes": false,
+    "inclui_modulos_compartilhados": false
+}
