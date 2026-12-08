@@ -1,0 +1,9 @@
+source,target,version,weight
+Auth,Persistence,001,1
+Auth,Recommender,001,1
+Image,Persistence,001,1
+Recommender,Persistence,001,1
+WebUI,Auth,001,1
+WebUI,Image,001,1
+WebUI,Persistence,001,1
+WebUI,Recommender,001,1

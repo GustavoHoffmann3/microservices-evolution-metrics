@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="directed">
+    <node id="Auth" />
+    <node id="Image" />
+    <node id="Persistence" />
+    <node id="Recommender" />
+    <node id="WebUI" />
+    <edge source="Auth" target="Persistence" />
+    <edge source="Auth" target="Recommender" />
+    <edge source="Image" target="Persistence" />
+    <edge source="Recommender" target="Persistence" />
+    <edge source="WebUI" target="Auth" />
+    <edge source="WebUI" target="Image" />
+    <edge source="WebUI" target="Persistence" />
+    <edge source="WebUI" target="Recommender" />
+  </graph>
+</graphml>

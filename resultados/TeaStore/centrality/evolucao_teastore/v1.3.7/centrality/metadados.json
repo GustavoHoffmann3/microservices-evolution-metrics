@@ -1,0 +1,75 @@
+{
+  "versao": "ff5b3a28435f68dc19e6d913d0fdf3ff4efdd62c",
+  "networkx": "3.7",
+  "fonte": "CSV informado",
+  "dependencias": [
+    [
+      "Auth",
+      "Persistence",
+      "funcional"
+    ],
+    [
+      "Auth",
+      "Registry",
+      "infraestrutura"
+    ],
+    [
+      "Image",
+      "Persistence",
+      "funcional"
+    ],
+    [
+      "Image",
+      "Registry",
+      "infraestrutura"
+    ],
+    [
+      "Persistence",
+      "Registry",
+      "infraestrutura"
+    ],
+    [
+      "Recommender",
+      "Persistence",
+      "funcional"
+    ],
+    [
+      "Recommender",
+      "Registry",
+      "infraestrutura"
+    ],
+    [
+      "WebUI",
+      "Auth",
+      "funcional"
+    ],
+    [
+      "WebUI",
+      "Image",
+      "funcional"
+    ],
+    [
+      "WebUI",
+      "Persistence",
+      "funcional"
+    ],
+    [
+      "WebUI",
+      "Recommender",
+      "funcional"
+    ],
+    [
+      "WebUI",
+      "Registry",
+      "infraestrutura"
+    ]
+  ],
+  "servicos": [
+    "Auth",
+    "Image",
+    "Persistence",
+    "Recommender",
+    "Registry",
+    "WebUI"
+  ]
+}

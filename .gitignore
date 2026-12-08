@@ -1,0 +1,24 @@
+# Ambientes locais e dependências
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Cópias locais dos projetos e novas execuções (não publicar automaticamente)
+projetos/
+execucoes/
+target/
+build/
+*.class
+# IDE e sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+*.log
+# Configurações privadas
+.env
+.env.*
+!.env.example

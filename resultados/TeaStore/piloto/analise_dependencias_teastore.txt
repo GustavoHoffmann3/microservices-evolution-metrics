@@ -1,0 +1,373 @@
+=== VERSAO DO PROJETO ===
+34b37f7e7be433ce72d5f9455e66922a13116749
+v1.4.2-52-g34b37f7e
+
+=== MODULOS MAVEN ===
+interfaces/tools.descartes.teastore.entities/pom.xml
+pom.xml
+services/tools.descartes.teastore.auth/pom.xml
+services/tools.descartes.teastore.image/pom.xml
+services/tools.descartes.teastore.persistence/pom.xml
+services/tools.descartes.teastore.recommender/pom.xml
+services/tools.descartes.teastore.registry/pom.xml
+services/tools.descartes.teastore.webui/pom.xml
+utilities/tools.descartes.teastore.docker.all/pom.xml
+utilities/tools.descartes.teastore.dockerbase/pom.xml
+utilities/tools.descartes.teastore.dockermemoryconfigurator/pom.xml
+utilities/tools.descartes.teastore.kieker.probes/pom.xml
+utilities/tools.descartes.teastore.kieker.rabbitmq/pom.xml
+utilities/tools.descartes.teastore.registryclient/pom.xml
+
+=== REGISTRY CLIENT ===
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/startup/AuthStartup.java:22:import tools.descartes.teastore.registryclient.RegistryClient;
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/startup/AuthStartup.java:40:   * Also set this accordingly in RegistryClientStartup.
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/startup/AuthStartup.java:56:    RegistryClient.getClient().unregister(event.getServletContext().getContextPath());
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/startup/AuthStartup.java:68:    RegistryClient.getClient().register(event.getServletContext().getContextPath());
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/ImageProviderStartup.java:21:import tools.descartes.teastore.registryclient.RegistryClient;
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/ImageProviderStartup.java:49:    RegistryClient.getClient().unregister(event.getServletContext().getContextPath());
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/ImageProviderStartup.java:61:    RegistryClient.getClient().runAfterServiceIsAvailable(Service.PERSISTENCE,
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/ImageProviderStartup.java:66:            RegistryClient.getClient().register(event.getServletContext().getContextPath());
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:46:import tools.descartes.teastore.registryclient.RegistryClient;
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:712:    return RegistryClient.getClient().getServersForService(Service.IMAGE).size() == 0;
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/daemons/InitialDataGenerationDaemon.java:26:import tools.descartes.teastore.registryclient.RegistryClient;
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/daemons/InitialDataGenerationDaemon.java:56:    RegistryClient.getClient().unregister(event.getServletContext().getContextPath());
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/daemons/InitialDataGenerationDaemon.java:76:    RegistryClient.getClient().register(event.getServletContext().getContextPath());
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/rest/DatabaseGenerationEndpoint.java:30:import tools.descartes.teastore.registryclient.RegistryClient;
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/rest/DatabaseGenerationEndpoint.java:58:			+ RegistryClient.getClient().getMyServiceInstanceServer() + ".");
+services/tools.descartes.teastore.persistence/src/test/java/tools/descartes/teastore/persistence/RegistrationDaemon.java:23:import tools.descartes.teastore.registryclient.RegistryClient;
+services/tools.descartes.teastore.persistence/src/test/java/tools/descartes/teastore/persistence/RegistrationDaemon.java:48:    	RegistryClient.getClient().unregister(event.getServletContext().getContextPath());
+services/tools.descartes.teastore.persistence/src/test/java/tools/descartes/teastore/persistence/RegistrationDaemon.java:56:    	RegistryClient.getClient().register("/" + Service.PERSISTENCE.getServiceName());
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:25:import tools.descartes.teastore.registryclient.RegistryClient;
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:45:	 * Also set this accordingly in RegistryClientStartup.
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:61:		RegistryClient.getClient().unregister(event.getServletContext().getContextPath());
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:73:		RegistryClient.getClient().runAfterServiceIsAvailable(Service.PERSISTENCE, () -> {
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:75:			RegistryClient.getClient().register(event.getServletContext().getContextPath());
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RetrainDaemon.java:16:import tools.descartes.teastore.registryclient.RegistryClient;
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RetrainDaemon.java:61:			RegistryClient.getClient().runAfterServiceIsAvailable(Service.PERSISTENCE, new StartupCallback() {
+services/tools.descartes.teastore.registry/src/main/java/tools/descartes/teastore/registry/rest/RegistryStartup.java:38:   * Also set this accordingly in RegistryClientStartup.
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:27:import tools.descartes.teastore.registryclient.RegistryClient;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:69:          RegistryClient.getClient().getServersForService(Service.WEBUI));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:71:          RegistryClient.getClient().getServersForService(Service.AUTH));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:73:          RegistryClient.getClient().getServersForService(Service.PERSISTENCE));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:75:          RegistryClient.getClient().getServersForService(Service.IMAGE));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:77:          RegistryClient.getClient().getServersForService(Service.RECOMMENDER));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/startup/WebuiStartup.java:21:import tools.descartes.teastore.registryclient.RegistryClient;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/startup/WebuiStartup.java:45:    	RegistryClient.getClient().unregister(event.getServletContext().getContextPath());
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/startup/WebuiStartup.java:56:    	RegistryClient.getClient().register(event.getServletContext().getContextPath());
+
+=== SERVICE LOAD BALANCER ===
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/startup/AuthStartup.java:24:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/startup/AuthStartup.java:67:    ServiceLoadBalancer.preInitializeServiceLoadBalancers(Service.PERSISTENCE);
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/ImageProviderStartup.java:24:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/ImageProviderStartup.java:60:    ServiceLoadBalancer.preInitializeServiceLoadBalancers(Service.PERSISTENCE);
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:49:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:158:        result = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "generatedb",
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:168:        log.info("ServiceLoadBalancerResult was null!");
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:194:      result = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "products",
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:227:      result = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "categories",
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/CacheManager.java:23:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/CacheManager.java:52:			ServiceLoadBalancer.multicastRESTToOtherServiceInstances(ENDPOINTURI, String.class,
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/CacheManager.java:81:			responses = ServiceLoadBalancer.multicastRESTToOtherServiceInstances(ENDPOINTURI, String.class,
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/CacheManager.java:137:			responses = ServiceLoadBalancer.multicastRESTToOtherServiceInstances(ENDPOINTURI, String.class,
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/DataGenerator.java:39:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/DataGenerator.java:415:		List<Response> rs = ServiceLoadBalancer.multicastRESTToOtherServiceInstances(
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:27:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:72:		ServiceLoadBalancer.preInitializeServiceLoadBalancers(Service.PERSISTENCE);
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:36:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:138:				result = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "generatedb", String.class,
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:214:		List<Response> maxTimeResponses = ServiceLoadBalancer.multicastRESTOperation(Service.RECOMMENDER,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:28:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:71:      int products = Integer.parseInt(ServiceLoadBalancer.loadBalanceRESTOperation(
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java:33:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java:67:				Response resp = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "generatedb",
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java:84:				List<Response> recResp = ServiceLoadBalancer.multicastRESTOperation(Service.RECOMMENDER, "train",
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:30:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:95:    String finished = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:110:    List<String> finishedMessages = ServiceLoadBalancer.multicastRESTOperation(Service.IMAGE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:129:    List<String> finishedMessages = ServiceLoadBalancer.multicastRESTOperation(Service.RECOMMENDER,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/startup/WebuiStartup.java:23:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/startup/WebuiStartup.java:54:    	ServiceLoadBalancer.preInitializeServiceLoadBalancers(Service.AUTH, Service.IMAGE,
+
+=== CONSTANTES DOS SERVICOS ===
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthCartRest.java:60:      product = LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE, "products", Product.class,
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java:96:      orderId = LoadBalancedCRUDOperations.sendEntityForCreation(Service.PERSISTENCE, "orders",
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java:106:        LoadBalancedCRUDOperations.sendEntityForCreation(Service.PERSISTENCE, "orderitems",
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java:137:      user = LoadBalancedCRUDOperations.getEntityWithProperties(Service.PERSISTENCE, "users",
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/startup/AuthStartup.java:65:    GlobalTracer.register(Tracing.init(Service.AUTH.getServiceName()));
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/startup/AuthStartup.java:67:    ServiceLoadBalancer.preInitializeServiceLoadBalancers(Service.PERSISTENCE);
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/ImageProviderStartup.java:59:    GlobalTracer.register(Tracing.init(Service.IMAGE.getServiceName()));
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/ImageProviderStartup.java:60:    ServiceLoadBalancer.preInitializeServiceLoadBalancers(Service.PERSISTENCE);
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/ImageProviderStartup.java:61:    RegistryClient.getClient().runAfterServiceIsAvailable(Service.PERSISTENCE,
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/ImageProviderStartup.java:68:        }, Service.IMAGE);
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:158:        result = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "generatedb",
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:194:      result = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "products",
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:227:      result = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "categories",
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:712:    return RegistryClient.getClient().getServersForService(Service.IMAGE).size() == 0;
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/daemons/InitialDataGenerationDaemon.java:65:    GlobalTracer.register(Tracing.init(Service.PERSISTENCE.getServiceName()));
+services/tools.descartes.teastore.persistence/src/test/java/tools/descartes/teastore/persistence/RegistrationDaemon.java:56:    	RegistryClient.getClient().register("/" + Service.PERSISTENCE.getServiceName());
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:70:		GlobalTracer.register(Tracing.init(Service.RECOMMENDER.getServiceName()));
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:72:		ServiceLoadBalancer.preInitializeServiceLoadBalancers(Service.PERSISTENCE);
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:73:		RegistryClient.getClient().runAfterServiceIsAvailable(Service.PERSISTENCE, () -> {
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:76:		}, Service.RECOMMENDER);
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RetrainDaemon.java:61:			RegistryClient.getClient().runAfterServiceIsAvailable(Service.PERSISTENCE, new StartupCallback() {
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RetrainDaemon.java:66:			}, Service.RECOMMENDER);
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:138:				result = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "generatedb", String.class,
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:184:			items = LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE, "orderitems", OrderItem.class, -1, -1);
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:194:			orders = LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE, "orders", Order.class, -1, -1);
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:214:		List<Response> maxTimeResponses = ServiceLoadBalancer.multicastRESTOperation(Service.RECOMMENDER,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:74:      Product product = LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE, "products",
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:82:    request.setAttribute("CategoryList", LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:92:      ads.add(LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE, "products", Product.class,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:68:      Category category = LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE, "categories",
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:72:          Service.PERSISTENCE, "products", Product.class,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:93:      List<Product> productlist = LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:101:          .getEntities(Service.PERSISTENCE, "categories", Category.class, -1, -1));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java:67:				Response resp = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "generatedb",
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java:84:				List<Response> recResp = ServiceLoadBalancer.multicastRESTOperation(Service.RECOMMENDER, "train",
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ErrorServlet.java:61:					LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE, "categories", Category.class, -1, -1));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/IndexServlet.java:56:				LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE, "categories", Category.class, -1, -1));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginServlet.java:55:				LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE, "categories", Category.class, -1, -1));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/OrderServlet.java:69:				LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE, "categories", Category.class, -1, -1));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:65:          .getEntities(Service.PERSISTENCE, "categories", Category.class, -1, -1));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:69:      Product p = LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE, "products",
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:83:        ads.add(LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE, "products", Product.class,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:66:          .getEntities(Service.PERSISTENCE, "categories", Category.class, -1, -1));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:68:      request.setAttribute("User", LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:70:      request.setAttribute("Orders", LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:69:          RegistryClient.getClient().getServersForService(Service.WEBUI));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:71:          RegistryClient.getClient().getServersForService(Service.AUTH));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:73:          RegistryClient.getClient().getServersForService(Service.PERSISTENCE));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:75:          RegistryClient.getClient().getServersForService(Service.IMAGE));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:77:          RegistryClient.getClient().getServersForService(Service.RECOMMENDER));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:95:    String finished = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:110:    List<String> finishedMessages = ServiceLoadBalancer.multicastRESTOperation(Service.IMAGE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:129:    List<String> finishedMessages = ServiceLoadBalancer.multicastRESTOperation(Service.RECOMMENDER,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/startup/WebuiStartup.java:53:        GlobalTracer.register(Tracing.init(Service.WEBUI.getServiceName()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/startup/WebuiStartup.java:54:    	ServiceLoadBalancer.preInitializeServiceLoadBalancers(Service.AUTH, Service.IMAGE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/startup/WebuiStartup.java:55:    			Service.PERSISTENCE, Service.RECOMMENDER);
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedImageOperations.java:108:		Response r = ServiceLoadBalancer.loadBalanceRESTOperation(Service.IMAGE, "image", HashMap.class,
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedImageOperations.java:171:		Response r = ServiceLoadBalancer.loadBalanceRESTOperation(Service.IMAGE, "image", HashMap.class,
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedImageOperations.java:200:		List<Response> r = ServiceLoadBalancer.multicastRESTOperation(Service.IMAGE, "image", null,
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedRecommenderOperations.java:45:		Response r = ServiceLoadBalancer.loadBalanceRESTOperation(Service.RECOMMENDER, "recommend", Category.class,
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedStoreOperations.java:56:    Response r = ServiceLoadBalancer.loadBalanceRESTOperation(Service.AUTH, "useractions",
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedStoreOperations.java:87:    Response r = ServiceLoadBalancer.loadBalanceRESTOperation(Service.AUTH, "useractions",
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedStoreOperations.java:110:    Response r = ServiceLoadBalancer.loadBalanceRESTOperation(Service.AUTH, "useractions",
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedStoreOperations.java:131:    Response r = ServiceLoadBalancer.loadBalanceRESTOperation(Service.AUTH, "useractions",
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedStoreOperations.java:156:    Response r = ServiceLoadBalancer.loadBalanceRESTOperation(Service.AUTH, "cart", Product.class,
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedStoreOperations.java:179:    Response r = ServiceLoadBalancer.loadBalanceRESTOperation(Service.AUTH, "cart", Product.class,
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedStoreOperations.java:207:    Response r = ServiceLoadBalancer.loadBalanceRESTOperation(Service.AUTH, "cart", Product.class,
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/RestUtil.java:41:			throw new LoadBalancerTimeoutException("Timout waiting for Store.", Service.AUTH);
+
+=== METODOS DE COMUNICACAO ===
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthCartRest.java:31:import tools.descartes.teastore.registryclient.rest.LoadBalancedCRUDOperations;
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthCartRest.java:60:      product = LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE, "products", Product.class,
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java:35:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java:36:import tools.descartes.teastore.registryclient.rest.LoadBalancedCRUDOperations;
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java:96:      orderId = LoadBalancedCRUDOperations.sendEntityForCreation(Service.PERSISTENCE, "orders",
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java:98:    } catch (LoadBalancerTimeoutException e) {
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java:106:        LoadBalancedCRUDOperations.sendEntityForCreation(Service.PERSISTENCE, "orderitems",
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java:137:      user = LoadBalancedCRUDOperations.getEntityWithProperties(Service.PERSISTENCE, "users",
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/startup/AuthStartup.java:24:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/startup/AuthStartup.java:65:    GlobalTracer.register(Tracing.init(Service.AUTH.getServiceName()));
+services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/startup/AuthStartup.java:67:    ServiceLoadBalancer.preInitializeServiceLoadBalancers(Service.PERSISTENCE);
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/ImageProviderStartup.java:24:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/ImageProviderStartup.java:59:    GlobalTracer.register(Tracing.init(Service.IMAGE.getServiceName()));
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/ImageProviderStartup.java:60:    ServiceLoadBalancer.preInitializeServiceLoadBalancers(Service.PERSISTENCE);
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:48:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:49:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:158:        result = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "generatedb",
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:165:      } catch (LoadBalancerTimeoutException timeout) {
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:168:        log.info("ServiceLoadBalancerResult was null!");
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:194:      result = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "products",
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:203:    } catch (LoadBalancerTimeoutException timeout) {
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:227:      result = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "categories",
+services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java:235:    } catch (LoadBalancerTimeoutException timeout) {
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/daemons/InitialDataGenerationDaemon.java:65:    GlobalTracer.register(Tracing.init(Service.PERSISTENCE.getServiceName()));
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/CacheManager.java:23:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/CacheManager.java:52:			ServiceLoadBalancer.multicastRESTToOtherServiceInstances(ENDPOINTURI, String.class,
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/CacheManager.java:81:			responses = ServiceLoadBalancer.multicastRESTToOtherServiceInstances(ENDPOINTURI, String.class,
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/CacheManager.java:137:			responses = ServiceLoadBalancer.multicastRESTToOtherServiceInstances(ENDPOINTURI, String.class,
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/DataGenerator.java:39:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/DataGenerator.java:415:		List<Response> rs = ServiceLoadBalancer.multicastRESTToOtherServiceInstances(
+services/tools.descartes.teastore.persistence/src/test/java/tools/descartes/teastore/persistence/RegistrationDaemon.java:56:    	RegistryClient.getClient().register("/" + Service.PERSISTENCE.getServiceName());
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:27:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:70:		GlobalTracer.register(Tracing.init(Service.RECOMMENDER.getServiceName()));
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/RecommenderStartup.java:72:		ServiceLoadBalancer.preInitializeServiceLoadBalancers(Service.PERSISTENCE);
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:35:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:36:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:37:import tools.descartes.teastore.registryclient.rest.LoadBalancedCRUDOperations;
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:138:				result = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "generatedb", String.class,
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:145:			} catch (NullPointerException | NotFoundException | LoadBalancerTimeoutException e) {
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:184:			items = LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE, "orderitems", OrderItem.class, -1, -1);
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:187:		} catch (NotFoundException | LoadBalancerTimeoutException e) {
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:194:			orders = LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE, "orders", Order.class, -1, -1);
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:197:		} catch (NotFoundException | LoadBalancerTimeoutException e) {
+services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java:214:		List<Response> maxTimeResponses = ServiceLoadBalancer.multicastRESTOperation(Service.RECOMMENDER,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AboutUsServlet.java:26:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AboutUsServlet.java:27:import tools.descartes.teastore.registryclient.rest.LoadBalancedImageOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AboutUsServlet.java:28:import tools.descartes.teastore.registryclient.rest.LoadBalancedStoreOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AboutUsServlet.java:52:      throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AboutUsServlet.java:54:    HashMap<String, String> portraits = LoadBalancedImageOperations
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AboutUsServlet.java:64:        LoadBalancedImageOperations.getWebImage("descartesLogo", ImageSizePreset.LOGO.getSize()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AboutUsServlet.java:66:        LoadBalancedImageOperations.getWebImage("icon", ImageSizePreset.ICON.getSize()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AboutUsServlet.java:68:    request.setAttribute("login", LoadBalancedStoreOperations.isLoggedIn(getSessionBlob(request)));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AbstractUIServlet.java:34:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AbstractUIServlet.java:225:		} catch (LoadBalancerTimeoutException e) {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AbstractUIServlet.java:248:		} catch (LoadBalancerTimeoutException e) {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AbstractUIServlet.java:268:	 * @throws LoadBalancerTimeoutException
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AbstractUIServlet.java:272:			throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AbstractUIServlet.java:287:	 * @throws LoadBalancerTimeoutException
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AbstractUIServlet.java:291:			throws ServletException, IOException, LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AbstractUIServlet.java:300:		request.setAttribute("messagetitle", "408: Timout waiting for Service: " + service.getServiceName());
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/AbstractUIServlet.java:301:		request.setAttribute("messageparagraph", "WebUI got a timeout waiting for service \"" + service.getServiceName()
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartActionServlet.java:28:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartActionServlet.java:29:import tools.descartes.teastore.registryclient.rest.LoadBalancedStoreOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartActionServlet.java:55:			throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartActionServlet.java:60:				SessionBlob blob = LoadBalancedStoreOperations.addProductToCart(getSessionBlob(request), productID);
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartActionServlet.java:66:				SessionBlob blob = LoadBalancedStoreOperations.removeProductFromCart(getSessionBlob(request),
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartActionServlet.java:77:				if (LoadBalancedStoreOperations.isLoggedIn(getSessionBlob(request))) {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartActionServlet.java:113:			blob = LoadBalancedStoreOperations.placeOrder(getSessionBlob(request), infos[0] + " " + infos[1], infos[2],
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartActionServlet.java:155:				blob = LoadBalancedStoreOperations.updateQuantity(blob, orderItem.getProductId(),
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:30:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:31:import tools.descartes.teastore.registryclient.rest.LoadBalancedCRUDOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:32:import tools.descartes.teastore.registryclient.rest.LoadBalancedImageOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:33:import tools.descartes.teastore.registryclient.rest.LoadBalancedRecommenderOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:34:import tools.descartes.teastore.registryclient.rest.LoadBalancedStoreOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:62:      throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:74:      Product product = LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE, "products",
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:80:        LoadBalancedImageOperations.getWebImage("icon", ImageSizePreset.ICON.getSize()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:82:    request.setAttribute("CategoryList", LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:86:    request.setAttribute("login", LoadBalancedStoreOperations.isLoggedIn(getSessionBlob(request)));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:88:    List<Long> productIds = LoadBalancedRecommenderOperations
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:92:      ads.add(LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE, "products", Product.class,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java:101:    request.setAttribute("productImages", LoadBalancedImageOperations.getProductPreviewImages(ads));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:27:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:28:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:30:import tools.descartes.teastore.registryclient.rest.LoadBalancedCRUDOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:31:import tools.descartes.teastore.registryclient.rest.LoadBalancedImageOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:32:import tools.descartes.teastore.registryclient.rest.LoadBalancedStoreOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:63:      throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:68:      Category category = LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE, "categories",
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:71:      int products = Integer.parseInt(ServiceLoadBalancer.loadBalanceRESTOperation(
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:93:      List<Product> productlist = LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:97:          LoadBalancedImageOperations.getProductPreviewImages(productlist));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:99:          LoadBalancedImageOperations.getWebImage("icon", ImageSizePreset.ICON.getSize()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:100:      request.setAttribute("CategoryList", LoadBalancedCRUDOperations
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:108:          LoadBalancedStoreOperations.isLoggedIn(getSessionBlob(request)));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java:125:      throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java:32:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java:33:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java:34:import tools.descartes.teastore.registryclient.rest.LoadBalancedImageOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java:58:			throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java:67:				Response resp = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE, "generatedb",
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java:80:				List<Integer> status = LoadBalancedImageOperations.regenerateImages();
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java:84:				List<Response> recResp = ServiceLoadBalancer.multicastRESTOperation(Service.RECOMMENDER, "train",
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseServlet.java:24:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseServlet.java:25:import tools.descartes.teastore.registryclient.rest.LoadBalancedImageOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseServlet.java:49:			throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseServlet.java:52:				LoadBalancedImageOperations.getWebImage("icon", ImageSizePreset.ICON.getSize()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ErrorServlet.java:25:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ErrorServlet.java:26:import tools.descartes.teastore.registryclient.rest.LoadBalancedCRUDOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ErrorServlet.java:27:import tools.descartes.teastore.registryclient.rest.LoadBalancedImageOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ErrorServlet.java:28:import tools.descartes.teastore.registryclient.rest.LoadBalancedStoreOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ErrorServlet.java:53:			throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ErrorServlet.java:61:					LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE, "categories", Category.class, -1, -1));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ErrorServlet.java:63:					LoadBalancedImageOperations.getWebImage("icon", ImageSizePreset.ICON.getSize()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ErrorServlet.java:65:					LoadBalancedImageOperations.getWebImage("error", ImageSizePreset.ERROR.getSize()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ErrorServlet.java:67:			request.setAttribute("login", LoadBalancedStoreOperations.isLoggedIn(getSessionBlob(request)));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/IndexServlet.java:24:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/IndexServlet.java:25:import tools.descartes.teastore.registryclient.rest.LoadBalancedCRUDOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/IndexServlet.java:26:import tools.descartes.teastore.registryclient.rest.LoadBalancedImageOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/IndexServlet.java:27:import tools.descartes.teastore.registryclient.rest.LoadBalancedStoreOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/IndexServlet.java:53:			throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/IndexServlet.java:56:				LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE, "categories", Category.class, -1, -1));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/IndexServlet.java:58:		request.setAttribute("login", LoadBalancedStoreOperations.isLoggedIn(getSessionBlob(request)));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/IndexServlet.java:60:				LoadBalancedImageOperations.getWebImage("icon", ImageSizePreset.ICON.getSize()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginActionServlet.java:23:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginActionServlet.java:24:import tools.descartes.teastore.registryclient.rest.LoadBalancedStoreOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginActionServlet.java:48:			throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginActionServlet.java:59:			throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginActionServlet.java:62:			SessionBlob blob = LoadBalancedStoreOperations.login(getSessionBlob(request),
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginActionServlet.java:80:			SessionBlob blob = LoadBalancedStoreOperations.logout(getSessionBlob(request));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginServlet.java:24:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginServlet.java:25:import tools.descartes.teastore.registryclient.rest.LoadBalancedCRUDOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginServlet.java:26:import tools.descartes.teastore.registryclient.rest.LoadBalancedImageOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginServlet.java:27:import tools.descartes.teastore.registryclient.rest.LoadBalancedStoreOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginServlet.java:52:			throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginServlet.java:55:				LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE, "categories", Category.class, -1, -1));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginServlet.java:57:				LoadBalancedImageOperations.getWebImage("icon", ImageSizePreset.ICON.getSize()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginServlet.java:59:		request.setAttribute("login", LoadBalancedStoreOperations.isLoggedIn(getSessionBlob(request)));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/OrderServlet.java:24:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/OrderServlet.java:25:import tools.descartes.teastore.registryclient.rest.LoadBalancedCRUDOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/OrderServlet.java:26:import tools.descartes.teastore.registryclient.rest.LoadBalancedImageOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/OrderServlet.java:27:import tools.descartes.teastore.registryclient.rest.LoadBalancedStoreOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/OrderServlet.java:53:			throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/OrderServlet.java:67:			throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/OrderServlet.java:69:				LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE, "categories", Category.class, -1, -1));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/OrderServlet.java:71:				LoadBalancedImageOperations.getWebImage("icon", ImageSizePreset.ICON.getSize()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/OrderServlet.java:73:		request.setAttribute("login", LoadBalancedStoreOperations.isLoggedIn(getSessionBlob(request)));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:27:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:28:import tools.descartes.teastore.registryclient.rest.LoadBalancedCRUDOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:29:import tools.descartes.teastore.registryclient.rest.LoadBalancedImageOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:30:import tools.descartes.teastore.registryclient.rest.LoadBalancedRecommenderOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:31:import tools.descartes.teastore.registryclient.rest.LoadBalancedStoreOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:60:      throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:64:      request.setAttribute("CategoryList", LoadBalancedCRUDOperations
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:68:      request.setAttribute("login", LoadBalancedStoreOperations.isLoggedIn(blob));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:69:      Product p = LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE, "products",
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:79:      List<Long> productIds = LoadBalancedRecommenderOperations.getRecommendations(items,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:83:        ads.add(LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE, "products", Product.class,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:92:      request.setAttribute("productImages", LoadBalancedImageOperations.getProductImages(ads,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:94:      request.setAttribute("productImage", LoadBalancedImageOperations.getProductImage(p));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java:96:          LoadBalancedImageOperations.getWebImage("icon", ImageSizePreset.ICON.getSize()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:25:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:26:import tools.descartes.teastore.registryclient.rest.LoadBalancedCRUDOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:27:import tools.descartes.teastore.registryclient.rest.LoadBalancedImageOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:28:import tools.descartes.teastore.registryclient.rest.LoadBalancedStoreOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:57:      throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:59:    if (!LoadBalancedStoreOperations.isLoggedIn(getSessionBlob(request))) {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:64:          LoadBalancedImageOperations.getWebImage("icon", ImageSizePreset.ICON.getSize()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:65:      request.setAttribute("CategoryList", LoadBalancedCRUDOperations
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:68:      request.setAttribute("User", LoadBalancedCRUDOperations.getEntity(Service.PERSISTENCE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:70:      request.setAttribute("Orders", LoadBalancedCRUDOperations.getEntities(Service.PERSISTENCE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java:73:          LoadBalancedStoreOperations.isLoggedIn(getSessionBlob(request)));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:29:import tools.descartes.teastore.registryclient.loadbalancers.LoadBalancerTimeoutException;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:30:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:31:import tools.descartes.teastore.registryclient.rest.LoadBalancedImageOperations;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:55:      throws ServletException, IOException, LoadBalancerTimeoutException {
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:59:      iconImage = LoadBalancedImageOperations.getWebImage("icon", ImageSizePreset.ICON.getSize());
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:95:    String finished = ServiceLoadBalancer.loadBalanceRESTOperation(Service.PERSISTENCE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:110:    List<String> finishedMessages = ServiceLoadBalancer.multicastRESTOperation(Service.IMAGE,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java:129:    List<String> finishedMessages = ServiceLoadBalancer.multicastRESTOperation(Service.RECOMMENDER,
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/startup/WebuiStartup.java:23:import tools.descartes.teastore.registryclient.loadbalancers.ServiceLoadBalancer;
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/startup/WebuiStartup.java:53:        GlobalTracer.register(Tracing.init(Service.WEBUI.getServiceName()));
+services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/startup/WebuiStartup.java:54:    	ServiceLoadBalancer.preInitializeServiceLoadBalancers(Service.AUTH, Service.IMAGE,
+
+=== CLASSES DE COMUNICACAO ===
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/RegistryClient.java
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/Service.java
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/loadbalancers/ServiceLoadBalancer.java
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedCRUDOperations.java
+utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/NonBalancedCRUDOperations.java
+
+=== VERSOES DISPONIVEIS ===
+v1.0.0
+v1.0.1
+v1.0.2
+v1.1.0
+v1.2.0
+v1.2.1
+v1.3.0
+v1.3.1
+v1.3.2
+v1.3.3
+v1.3.4
+v1.3.5
+v1.3.6
+v1.3.7
+v1.3.8
+v
+v1.3.9
+v1.4.0
+v1.4.1
+v1.4.2

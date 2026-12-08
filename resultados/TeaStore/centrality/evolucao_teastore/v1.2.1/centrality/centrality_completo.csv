@@ -1,0 +1,7 @@
+﻿versao;servico;degree;in_degree;out_degree;betweenness;closeness_entrada;closeness_saida;eigenvector;eigenvector_status
+f8f13f4390f80d3dc8adb0a6167938a688ddb45e;Auth;0.8;0.2;0.6;0.0;0.2;0.6;;nao calculada: grafo nao fortemente conexo
+f8f13f4390f80d3dc8adb0a6167938a688ddb45e;Image;0.6;0.2;0.4;0.0;0.2;0.4;;nao calculada: grafo nao fortemente conexo
+f8f13f4390f80d3dc8adb0a6167938a688ddb45e;Persistence;1.0;0.8;0.2;0.0;0.8;0.2;;nao calculada: grafo nao fortemente conexo
+f8f13f4390f80d3dc8adb0a6167938a688ddb45e;Recommender;0.8;0.4;0.4;0.0;0.4;0.4;;nao calculada: grafo nao fortemente conexo
+f8f13f4390f80d3dc8adb0a6167938a688ddb45e;Registry;1.0;1.0;0.0;0.0;1.0;0.0;;nao calculada: grafo nao fortemente conexo
+f8f13f4390f80d3dc8adb0a6167938a688ddb45e;WebUI;1.0;0.0;1.0;0.0;0.0;1.0;;nao calculada: grafo nao fortemente conexo

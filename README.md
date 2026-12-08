@@ -1,0 +1,86 @@
+# Microservices Evolution Metrics
+
+Repositório de pesquisa para testar a viabilidade da extração de métricas de evolução de sistemas de microsserviços.
+
+## Organização
+
+- `ferramentas/TeaStore/centrality/`: scripts Python utilizados no estudo piloto.
+- `resultados/TeaStore/centrality/`: resultados consolidados e grafos/evidências por versão (20 versões).
+- `resultados/TeaStore/piloto/`: resultados preliminares, arquitetura de referência e logs.
+- `resultados/TeaStore/experimental/`: testes complementares de Eigenvector não direcionada e CCP; **não utilizar como dados validados**.
+- `ambientes/`: versões das bibliotecas registradas com pip freeze.
+- `documentacao/`: metodologia, resultados, referências e informações de terceiros.
+- `execucoes/`: saída local de novos testes (ignorada pelo Git).
+- `projetos/`: opcional para clones locais de projetos (ignorada pelo Git).
+
+## Projeto estudado: TeaStore
+
+Origem: https://github.com/DescartesResearch/TeaStore
+
+Commit HEAD analisado: `34b37f7e7be433ce72d5f9455e66922a13116749`.
+19 tags de release e um commit HEAD. Consulte os metadados de cada versão para os hashes exatos.
+
+| Métrica | Estado do teste |
+|---|---|
+| Degree, In-Degree, Out-Degree, Betweenness, Closeness | Extraídas |
+| Eigenvector direcionada | Desconsiderada pela metodologia |
+| CCP | Executada; resultados não validados |
+
+Veja [metodologia e limitações](documentacao/TeaStore-centrality.md).
+
+## Reproduzir no Windows PowerShell
+
+Execute os comandos a partir da raiz deste repositório. Mantenha o clone do TeaStore ao lado do repositório de pesquisa. Se não tiver o clone, use `git clone https://github.com/DescartesResearch/TeaStore.git ../TeaStore` (não execute se a pasta já existir).
+
+Os arquivos `ambientes/requirements-*.txt` são os snapshots originais dos ambientes usados; a resolução de dependências pode depender da versão do Python e do sistema operacional.
+
+```powershell
+py -3.15 -m venv .venv-centrality
+.\.venv-centrality\Scripts\python.exe -m pip install -r .\ambientes\requirements-centrality.txt
+```
+
+Para extrair novamente as dependências e métricas do commit fixado (não sobrescreve o conjunto de resultados original):
+
+```powershell
+$python = ".\.venv-centrality\Scripts\python.exe"
+$commit = "34b37f7e7be433ce72d5f9455e66922a13116749"
+$out = ".\execucoes\TeaStore\$commit"
+
+& $python .\ferramentas\TeaStore\centrality\extrair_dependencias_teastore.py `
+    --repo ..\TeaStore --versao $commit --saida "$out\arquitetura"
+
+if ($LASTEXITCODE -ne 0) { throw "Falha na extracao" }
+
+& $python .\ferramentas\TeaStore\centrality\centrality_teastore.py `
+    --dependencias "$out\arquitetura\dependencias.csv" `
+    --servicos "$out\arquitetura\servicos.txt" `
+    --versao $commit --saida "$out\centrality"
+```
+
+As ferramentas trabalham com arquivos e histórico Git; não exigem compilação ou execução do TeaStore.
+
+## Testes experimentais de CCP
+
+O ambiente usado foi Python 3.10.11, Tenetan 0.3.0 e NumPy 2.1.3.
+
+```powershell
+py -3.10 -m venv .venv-ccp
+.\.venv-ccp\Scripts\python.exe -m pip install -r .\ambientes\requirements-ccp.txt
+.\.venv-ccp\Scripts\python.exe -m pip check
+.\.venv-ccp\Scripts\python.exe .\ferramentas\TeaStore\centrality\validar_ccp.py
+.\.venv-ccp\Scripts\python.exe .\ferramentas\TeaStore\centrality\centrality_complementar.py --metrica ccp
+```
+
+Os scripts complementares leem por padrão os grafos preservados e a nova execução experimental escreve em `execucoes/TeaStore/centrality_complementar/`. Aceitam `--base` e, no script complementar, `--saida` para caminhos alternativos. O algoritmo não foi alterado nesta reorganização.
+
+## Próximas métricas
+
+Adicionar scripts em `ferramentas/TeaStore/acoplamento/` (ou outra categoria) e resultados validados em `resultados/TeaStore/acoplamento/`. Para outros projetos, criar uma subpasta com o nome do projeto. Evitar duplicar clones e ambientes.
+
+## Referências
+
+- TeaStore: https://github.com/DescartesResearch/TeaStore
+- NetworkX: https://networkx.org/documentation/stable/
+- CCP: https://link.springer.com/chapter/10.1007/978-3-032-02138-0_16
+- Replicação CCP: https://github.com/M3SOulu/ECSA2025_CentralityChangeProneness
+- Licença do TeaStore: [documentacao/terceiros](documentacao/terceiros/TeaStore.md).

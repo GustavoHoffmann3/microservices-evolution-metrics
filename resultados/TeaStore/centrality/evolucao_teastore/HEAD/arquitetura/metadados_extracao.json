@@ -1,0 +1,29 @@
+{
+  "commit": "34b37f7e7be433ce72d5f9455e66922a13116749",
+  "versao_solicitada": "HEAD",
+  "arquivos_java": 140,
+  "servicos": [
+    "Auth",
+    "Image",
+    "Persistence",
+    "Recommender",
+    "Registry",
+    "WebUI"
+  ],
+  "arestas": 12,
+  "wrappers": {
+    "LoadBalancedImageOperations": [
+      "IMAGE",
+      "utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedImageOperations.java"
+    ],
+    "LoadBalancedRecommenderOperations": [
+      "RECOMMENDER",
+      "utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedRecommenderOperations.java"
+    ],
+    "LoadBalancedStoreOperations": [
+      "AUTH",
+      "utilities/tools.descartes.teastore.registryclient/src/main/java/tools/descartes/teastore/registryclient/rest/LoadBalancedStoreOperations.java"
+    ]
+  },
+  "metodo": "heuristica estatica especifica TeaStore; requer validacao"
+}

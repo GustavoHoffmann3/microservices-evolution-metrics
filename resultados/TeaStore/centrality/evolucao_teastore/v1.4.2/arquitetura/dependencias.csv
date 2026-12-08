@@ -1,0 +1,13 @@
+﻿origem,destino,tipo
+Auth,Persistence,funcional
+Auth,Registry,infraestrutura
+Image,Persistence,funcional
+Image,Registry,infraestrutura
+Persistence,Registry,infraestrutura
+Recommender,Persistence,funcional
+Recommender,Registry,infraestrutura
+WebUI,Auth,funcional
+WebUI,Image,funcional
+WebUI,Persistence,funcional
+WebUI,Recommender,funcional
+WebUI,Registry,infraestrutura

@@ -1,0 +1,7 @@
+﻿versao;servico;degree;in_degree;out_degree;betweenness;closeness_entrada;closeness_saida;eigenvector;eigenvector_status
+v1.0.0;Auth;0.8;0.2;0.6;0.0;0.2;0.6;;nao calculada: grafo nao fortemente conexo
+v1.0.0;Image;0.6;0.2;0.4;0.0;0.2;0.4;;nao calculada: grafo nao fortemente conexo
+v1.0.0;Persistence;1.0;0.8;0.2;0.0;0.8;0.2;;nao calculada: grafo nao fortemente conexo
+v1.0.0;Recommender;0.8;0.4;0.4;0.0;0.4;0.4;;nao calculada: grafo nao fortemente conexo
+v1.0.0;Registry;1.0;1.0;0.0;0.0;1.0;0.0;;nao calculada: grafo nao fortemente conexo
+v1.0.0;WebUI;1.0;0.0;1.0;0.0;0.0;1.0;;nao calculada: grafo nao fortemente conexo

@@ -1,0 +1,6 @@
+﻿origem,destino,tipo,arquivo,linha,regra,trecho,biblioteca,motivo
+Persistence,,,services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/CacheManager.java,52,multicast,ServiceLoadBalancer.multicastRESTToOtherServiceInstances(,,verificar destino na implementacao
+Persistence,,,services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/CacheManager.java,81,multicast,ServiceLoadBalancer.multicastRESTToOtherServiceInstances(,,verificar destino na implementacao
+Persistence,,,services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/CacheManager.java,137,multicast,ServiceLoadBalancer.multicastRESTToOtherServiceInstances(,,verificar destino na implementacao
+Persistence,,,services/tools.descartes.teastore.persistence/src/main/java/tools/descartes/teastore/persistence/repository/DataGenerator.java,420,multicast,ServiceLoadBalancer.multicastRESTToOtherServiceInstances(,,verificar destino na implementacao
+Recommender,Recommender,funcional,services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java,215,destino_explicito,ServiceLoadBalancer.multicastRESTOperation(Service.RECOMMENDER,,mesmo servico (excluido)

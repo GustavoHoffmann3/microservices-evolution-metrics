@@ -1,0 +1,75 @@
+{
+  "versao": "arquitetura-documentada-2018",
+  "networkx": "3.7",
+  "fonte": "Arquitetura publicada no artigo TeaStore MASCOTS 2018",
+  "dependencias": [
+    [
+      "WebUI",
+      "Auth",
+      "funcional"
+    ],
+    [
+      "WebUI",
+      "Persistence",
+      "funcional"
+    ],
+    [
+      "WebUI",
+      "Image",
+      "funcional"
+    ],
+    [
+      "WebUI",
+      "Recommender",
+      "funcional"
+    ],
+    [
+      "Auth",
+      "Persistence",
+      "funcional"
+    ],
+    [
+      "Image",
+      "Persistence",
+      "inicializacao"
+    ],
+    [
+      "Recommender",
+      "Persistence",
+      "inicializacao"
+    ],
+    [
+      "WebUI",
+      "Registry",
+      "infraestrutura"
+    ],
+    [
+      "Auth",
+      "Registry",
+      "infraestrutura"
+    ],
+    [
+      "Persistence",
+      "Registry",
+      "infraestrutura"
+    ],
+    [
+      "Image",
+      "Registry",
+      "infraestrutura"
+    ],
+    [
+      "Recommender",
+      "Registry",
+      "infraestrutura"
+    ]
+  ],
+  "servicos": [
+    "WebUI",
+    "Auth",
+    "Persistence",
+    "Image",
+    "Recommender",
+    "Registry"
+  ]
+}
