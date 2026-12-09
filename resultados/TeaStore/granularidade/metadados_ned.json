@@ -1,0 +1,16 @@
+{
+    "projeto": "TeaStore",
+    "metrica": "Non-Extreme Distribution",
+    "ferramenta": "Python",
+    "entrada": "resultados\\TeaStore\\granularidade\\classes_evolucao_teastore.csv",
+    "unidade": "Classes Java nomeadas",
+    "limite_minimo_inclusivo": 5,
+    "limite_maximo_inclusivo": 20,
+    "formula": "classes_em_servicos_nao_extremos / total_classes",
+    "versoes_analisadas": 20,
+    "modelos": [
+        "com_registry",
+        "sem_registry"
+    ],
+    "referencia": "https://cdn.aaai.org/ojs/16079/16079-13-19573-1-2-20210518.pdf"
+}
