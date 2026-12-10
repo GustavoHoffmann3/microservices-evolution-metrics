@@ -1,0 +1,42 @@
+{
+    "projeto": "TeaStore",
+    "ferramenta": "NetworkX",
+    "versao_networkx": "3.7",
+    "metodo": "Analise estatica",
+    "entrada": "resultados\\TeaStore\\centrality\\evolucao_teastore",
+    "versoes": [
+        "v1.0.0",
+        "v1.0.1",
+        "v1.0.2",
+        "v1.1.0",
+        "v1.2.0",
+        "v1.2.1",
+        "v1.3.0",
+        "v1.3.1",
+        "v1.3.2",
+        "v1.3.3",
+        "v1.3.4",
+        "v1.3.5",
+        "v1.3.6",
+        "v1.3.7",
+        "v1.3.8",
+        "v1.3.9",
+        "v1.4.0",
+        "v1.4.1",
+        "v1.4.2",
+        "HEAD"
+    ],
+    "modelos": [
+        "funcional_estrito",
+        "arquitetural",
+        "completo"
+    ],
+    "grafo": "Dirigido, simples e sem lacos",
+    "siy": "Pares bidirecionais distintos",
+    "instability": "ADS / (AIS + ADS)",
+    "acs": "AIS * ADS",
+    "referencias": [
+        "https://doi.org/10.1186/s13173-021-00120-y",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8444086/"
+    ]
+}
