@@ -1,0 +1,17 @@
+{
+    "projeto": "TeaStore",
+    "ferramenta": "JavaParser",
+    "versao_javaparser": "3.26.3",
+    "versoes_analisadas": [
+        "HEAD"
+    ],
+    "escopo": "Java de producao",
+    "classes": "Classes nomeadas, sem interfaces e enums",
+    "entities": "Classes anotadas com Entity",
+    "wsic": "Operacoes REST, peso unitario",
+    "opn": "Media REST provisoria, escopo a validar",
+    "inclui_servlets_na_wsic": false,
+    "inclui_operacoes_herdadas": true,
+    "inclui_testes": false,
+    "status": "Extracao experimental"
+}
