@@ -14,6 +14,10 @@ Repositório de pesquisa para testar a viabilidade da extração de métricas de
 - `projetos/`: opcional para clones locais de projetos (ignorada pelo Git).
 - `ferramentas/TeaStore/granularidade/`: scripts de extração das métricas de granularidade e tamanho.
 - `resultados/TeaStore/granularidade/`: resultados consolidados da análise de granularidade das 20 versões.
+- `ferramentas/TeaStore/evolucao/`: scripts de extração das métricas de evolução e histórico Git.
+- `resultados/TeaStore/evolucao/`: resultados consolidados das 20 versões e 19 intervalos.
+- `ambientes/requirements-evolucao.txt`: dependências utilizadas na análise de evolução.
+- `documentacao/TeaStore-evolucao.md`: metodologia, validação e limitações das métricas de evolução.
 
 ## Projeto estudado: TeaStore
 

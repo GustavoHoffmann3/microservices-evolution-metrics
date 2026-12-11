@@ -1,0 +1,22 @@
+{
+    "projeto": "TeaStore",
+    "ferramenta": "PyDriller",
+    "versao_pydriller": "2.12",
+    "escopo": "Java de producao dos servicos",
+    "intervalos": 19,
+    "commits_git_processados": 686,
+    "commits_com_alteracoes_no_escopo": 71,
+    "renomeacoes_para_revisao": 0,
+    "merge_commits": "Excluidos",
+    "primeira_versao": "v1.0.0",
+    "commit_final": "34b37f7e7be433ce72d5f9455e66922a13116749",
+    "data_utilizada": "committer_date",
+    "autores": "Identidades por email com SHA-256",
+    "change_frequency": "Commits por dia",
+    "churn": "Linhas fisicas adicionadas e removidas",
+    "change_coupling": "Coalteracao e Jaccard",
+    "renomeacoes_sem_churn": "Incluidas nas contagens",
+    "movimentos_entre_escopos": "Revisao separada",
+    "bots": "Identificacao por heuristica",
+    "modulos_compartilhados": "Excluidos"
+}

@@ -1,0 +1,14 @@
+{
+    "projeto": "TeaStore",
+    "ferramenta": "git version 2.54.0.windows.1",
+    "metodo": "git blame --line-porcelain",
+    "versoes": 20,
+    "escopo": "Java de producao dos servicos",
+    "unidade": "dias",
+    "data_referencia": "committer timestamp",
+    "data_linha": "committer-time",
+    "linhas": "Linhas fisicas, incluindo comentarios",
+    "agregacao": "Media de todas as linhas do servico",
+    "idades_negativas": 0,
+    "historico_anterior_primeira_release": true
+}

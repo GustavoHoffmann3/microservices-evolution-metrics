@@ -1,0 +1,15 @@
+{
+    "projeto": "TeaStore",
+    "fonte": "resultados/TeaStore/granularidade/loc_evolucao_teastore.csv",
+    "ferramenta": "Python e resultados do CLOC",
+    "versoes": 20,
+    "intervalos": 19,
+    "servicos": 6,
+    "versao_inicial": "v1.0.0",
+    "commit_inicial": "b0d046e178dbaab7e045de57c01795ce5d1dac92",
+    "commit_final": "34b37f7e7be433ce72d5f9455e66922a13116749",
+    "unidade": "percentual",
+    "formula": "(LOC atual - LOC anterior) / LOC anterior * 100",
+    "denominador_zero": "Nao definido",
+    "escopo": "LOC Java de producao"
+}

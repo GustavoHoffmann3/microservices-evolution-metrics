@@ -1,0 +1,9 @@
+gitdb==4.0.12
+GitPython==3.2.1
+lizard==1.26.1
+pathspec==1.1.1
+PyDriller==2.12
+Pygments==2.21.0
+pytz==2026.6
+smmap==5.0.3
+types-pytz==2026.6.0.20261206
