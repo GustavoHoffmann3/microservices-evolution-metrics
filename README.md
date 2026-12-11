@@ -18,6 +18,14 @@ Repositório de pesquisa para testar a viabilidade da extração de métricas de
 - `resultados/TeaStore/evolucao/`: resultados consolidados das 20 versões e 19 intervalos.
 - `ambientes/requirements-evolucao.txt`: dependências utilizadas na análise de evolução.
 - `documentacao/TeaStore-evolucao.md`: metodologia, validação e limitações das métricas de evolução.
+- `ferramentas/TeaStore/ck/`: script de extração
+  automatizada das métricas CK.
+- `resultados/TeaStore/ck/`: métricas CK individuais
+  e agregadas das 20 versões do TeaStore.
+- `ambientes/ck/`: configurações, dependências e
+  patch de compatibilidade da ferramenta CK.
+- `documentacao/TeaStore-ck.md`: metodologia,
+  validação e limitações das métricas CK.
 
 ## Projeto estudado: TeaStore
 

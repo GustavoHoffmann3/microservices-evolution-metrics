@@ -1,0 +1,12 @@
+﻿Ferramenta: CK 0.7.0
+Repositorio: https://github.com/mauricioaniche/ck
+Commit: 54c21707a7a27a9511dba9a97d19c3554a5a44ac
+Java: 21.0.9
+Maven: 3.10.0
+Maven Assembly Plugin: 3.8.0
+JaCoCo: 0.8.7 (desativado durante os testes)
+Testes selecionados: 41
+Falhas: 0
+Erros: 0
+JAR: ck-0.7.0-jar-with-dependencies.jar
+SHA256: 5F23150AAB146F6A4AE9F67F7C7AFECB4816C2943C3571CC1A0E7B37663BDDD2

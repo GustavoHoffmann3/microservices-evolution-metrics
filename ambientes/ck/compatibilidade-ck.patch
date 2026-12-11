@@ -1,0 +1,95 @@
+diff --git a/pom.xml b/pom.xml
+index 836cbeb..c99a2eb 100644
+--- a/pom.xml
++++ b/pom.xml
+@@ -36,6 +36,90 @@
+ 		<tag>ck-0.7.0</tag>
+ 	</scm>
+ 
++<dependencyManagement>
++    <dependencies>
++
++        <dependency>
++            <groupId>org.eclipse.platform</groupId>
++            <artifactId>org.eclipse.core.resources</artifactId>
++            <version>3.15.0</version>
++        </dependency>
++
++        <dependency>
++            <groupId>org.eclipse.platform</groupId>
++            <artifactId>org.eclipse.core.runtime</artifactId>
++            <version>3.22.0</version>
++        </dependency>
++
++        <dependency>
++            <groupId>org.eclipse.platform</groupId>
++            <artifactId>org.eclipse.core.filesystem</artifactId>
++            <version>1.9.0</version>
++        </dependency>
++
++        <dependency>
++            <groupId>org.eclipse.platform</groupId>
++            <artifactId>org.eclipse.text</artifactId>
++            <version>3.12.0</version>
++        </dependency>
++
++        <dependency>
++            <groupId>org.eclipse.platform</groupId>
++            <artifactId>org.eclipse.osgi</artifactId>
++            <version>3.16.300</version>
++        </dependency>
++
++        <dependency>
++            <groupId>org.eclipse.platform</groupId>
++            <artifactId>org.eclipse.core.jobs</artifactId>
++            <version>3.11.0</version>
++        </dependency>
++
++        <dependency>
++            <groupId>org.eclipse.platform</groupId>
++            <artifactId>org.eclipse.equinox.registry</artifactId>
++            <version>3.10.200</version>
++        </dependency>
++
++        <dependency>
++            <groupId>org.eclipse.platform</groupId>
++            <artifactId>org.eclipse.equinox.preferences</artifactId>
++            <version>3.8.200</version>
++        </dependency>
++
++<dependency>
++    <groupId>org.eclipse.platform</groupId>
++    <artifactId>org.eclipse.equinox.common</artifactId>
++    <version>3.15.0</version>
++</dependency>
++
++<dependency>
++    <groupId>org.eclipse.platform</groupId>
++    <artifactId>org.eclipse.core.expressions</artifactId>
++    <version>3.7.100</version>
++</dependency>
++
++<dependency>
++    <groupId>org.eclipse.platform</groupId>
++    <artifactId>org.eclipse.core.contenttype</artifactId>
++    <version>3.7.1000</version>
++</dependency>
++
++<dependency>
++    <groupId>org.eclipse.platform</groupId>
++    <artifactId>org.eclipse.equinox.app</artifactId>
++    <version>1.5.100</version>
++</dependency>
++
++<dependency>
++    <groupId>org.eclipse.platform</groupId>
++    <artifactId>org.eclipse.core.commands</artifactId>
++    <version>3.10.0</version>
++</dependency>
++
++    </dependencies>
++</dependencyManagement>
++
+ 	<dependencies>
+ 
+ 		<!-- test dependencies -->

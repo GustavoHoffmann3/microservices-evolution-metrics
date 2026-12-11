@@ -1,0 +1,201 @@
+{
+  "ferramenta": "CK 0.7.0",
+  "commit_ck": "54c21707a7a27a9511dba9a97d19c3554a5a44ac",
+  "sha256_jar": "5f23150aab146f6a4ae9f67f7c7afecb4816c2943c3571cc1a0e7b37663bddd2",
+  "java": "java version \"21.0.9\" 2025-10-21 LTS\nJava(TM) SE Runtime Environment (build 21.0.9+7-LTS-338)\nJava HotSpot(TM) 64-Bit Server VM (build 21.0.9+7-LTS-338, mixed mode, sharing)",
+  "parametros_ck": [
+    "false",
+    "0",
+    "false"
+  ],
+  "escopo": "Java de producao em services, interfaces e utilities",
+  "agregacao": "Apenas type=class dos seis servicos; por versao ponderada por classe",
+  "desvio_padrao": "populacional",
+  "lcom_normalizado": "Preservado sem agregacao",
+  "versoes": [
+    {
+      "versao": "v1.0.0",
+      "commit": "b0d046e178dbaab7e045de57c01795ce5d1dac92",
+      "arquivos_java": 155,
+      "registros_ck": 170,
+      "metodos_ck": 867,
+      "tipos_servicos": 120,
+      "classes_servicos": 99
+    },
+    {
+      "versao": "v1.0.1",
+      "commit": "3d328189261346b6e14aa7d38dad049dd3e308e8",
+      "arquivos_java": 155,
+      "registros_ck": 170,
+      "metodos_ck": 867,
+      "tipos_servicos": 120,
+      "classes_servicos": 99
+    },
+    {
+      "versao": "v1.0.2",
+      "commit": "8b732606b42fd1b710a72a714b47097571f941cb",
+      "arquivos_java": 155,
+      "registros_ck": 170,
+      "metodos_ck": 867,
+      "tipos_servicos": 120,
+      "classes_servicos": 99
+    },
+    {
+      "versao": "v1.1.0",
+      "commit": "77733d9c6ab6680c6cc460c631cd408a588a595c",
+      "arquivos_java": 160,
+      "registros_ck": 175,
+      "metodos_ck": 898,
+      "tipos_servicos": 121,
+      "classes_servicos": 100
+    },
+    {
+      "versao": "v1.2.0",
+      "commit": "53c6efa1dca64a87e536d8c5a3dcc3c12ad933b5",
+      "arquivos_java": 159,
+      "registros_ck": 174,
+      "metodos_ck": 906,
+      "tipos_servicos": 120,
+      "classes_servicos": 99
+    },
+    {
+      "versao": "v1.2.1",
+      "commit": "f8f13f4390f80d3dc8adb0a6167938a688ddb45e",
+      "arquivos_java": 162,
+      "registros_ck": 177,
+      "metodos_ck": 909,
+      "tipos_servicos": 122,
+      "classes_servicos": 101
+    },
+    {
+      "versao": "v1.3.0",
+      "commit": "745469e55fad8a801a92b0be96dc009acbe7e3fb",
+      "arquivos_java": 162,
+      "registros_ck": 177,
+      "metodos_ck": 909,
+      "tipos_servicos": 122,
+      "classes_servicos": 101
+    },
+    {
+      "versao": "v1.3.1",
+      "commit": "de69e957597d20d4be17fc7db2a0aa2fb3a414f7",
+      "arquivos_java": 160,
+      "registros_ck": 175,
+      "metodos_ck": 906,
+      "tipos_servicos": 122,
+      "classes_servicos": 101
+    },
+    {
+      "versao": "v1.3.2",
+      "commit": "faece8e5114aa9951ff1310b2d6cadd17e7272e1",
+      "arquivos_java": 159,
+      "registros_ck": 175,
+      "metodos_ck": 902,
+      "tipos_servicos": 122,
+      "classes_servicos": 100
+    },
+    {
+      "versao": "v1.3.3",
+      "commit": "b37abaef0a9a4b4ecedc3430ec6ae9b5cc99d8f9",
+      "arquivos_java": 160,
+      "registros_ck": 177,
+      "metodos_ck": 911,
+      "tipos_servicos": 122,
+      "classes_servicos": 100
+    },
+    {
+      "versao": "v1.3.4",
+      "commit": "5cab4148f005035f334a2f5046bd5ec0d61ae809",
+      "arquivos_java": 160,
+      "registros_ck": 177,
+      "metodos_ck": 910,
+      "tipos_servicos": 122,
+      "classes_servicos": 100
+    },
+    {
+      "versao": "v1.3.5",
+      "commit": "100fe50342c8e508026c3aba44a60743f35bd270",
+      "arquivos_java": 160,
+      "registros_ck": 177,
+      "metodos_ck": 910,
+      "tipos_servicos": 122,
+      "classes_servicos": 100
+    },
+    {
+      "versao": "v1.3.6",
+      "commit": "b3a8590d795c116f28998d206943a65fe4a24b73",
+      "arquivos_java": 160,
+      "registros_ck": 177,
+      "metodos_ck": 910,
+      "tipos_servicos": 122,
+      "classes_servicos": 100
+    },
+    {
+      "versao": "v1.3.7",
+      "commit": "ff5b3a28435f68dc19e6d913d0fdf3ff4efdd62c",
+      "arquivos_java": 160,
+      "registros_ck": 177,
+      "metodos_ck": 910,
+      "tipos_servicos": 122,
+      "classes_servicos": 100
+    },
+    {
+      "versao": "v1.3.8",
+      "commit": "f3631a50a896b19e44bc6ba9a90748dce05351e2",
+      "arquivos_java": 160,
+      "registros_ck": 177,
+      "metodos_ck": 910,
+      "tipos_servicos": 122,
+      "classes_servicos": 100
+    },
+    {
+      "versao": "v1.3.9",
+      "commit": "5f648ec58d370181ab2166d333222e6267b0cfbc",
+      "arquivos_java": 160,
+      "registros_ck": 178,
+      "metodos_ck": 911,
+      "tipos_servicos": 122,
+      "classes_servicos": 100
+    },
+    {
+      "versao": "v1.4.0",
+      "commit": "e1eea5ce948bd37a2f4217b7532a8557a4eee0e0",
+      "arquivos_java": 160,
+      "registros_ck": 178,
+      "metodos_ck": 911,
+      "tipos_servicos": 122,
+      "classes_servicos": 100
+    },
+    {
+      "versao": "v1.4.1",
+      "commit": "8c36e8616db4a3173cdfe3537b39d71d830c2840",
+      "arquivos_java": 160,
+      "registros_ck": 178,
+      "metodos_ck": 911,
+      "tipos_servicos": 122,
+      "classes_servicos": 100
+    },
+    {
+      "versao": "v1.4.2",
+      "commit": "14648b79406db9be0cbbbc1620dd6a688b74109c",
+      "arquivos_java": 160,
+      "registros_ck": 178,
+      "metodos_ck": 911,
+      "tipos_servicos": 122,
+      "classes_servicos": 100
+    },
+    {
+      "versao": "HEAD",
+      "commit": "34b37f7e7be433ce72d5f9455e66922a13116749",
+      "arquivos_java": 160,
+      "registros_ck": 178,
+      "metodos_ck": 911,
+      "tipos_servicos": 122,
+      "classes_servicos": 100
+    }
+  ],
+  "registros_por_servico": 120,
+  "registros_por_versao": 20,
+  "registros_individuais": 2431,
+  "divergencias": 0
+}
