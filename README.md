@@ -12,6 +12,8 @@ Repositório de pesquisa para testar a viabilidade da extração de métricas de
 - `documentacao/`: metodologia, resultados, referências e informações de terceiros.
 - `execucoes/`: saída local de novos testes (ignorada pelo Git).
 - `projetos/`: opcional para clones locais de projetos (ignorada pelo Git).
+- `ferramentas/TeaStore/granularidade/`: scripts de extração das métricas de granularidade e tamanho.
+- `resultados/TeaStore/granularidade/`: resultados consolidados da análise de granularidade das 20 versões.
 
 ## Projeto estudado: TeaStore
 
@@ -73,9 +75,27 @@ py -3.10 -m venv .venv-ccp
 
 Os scripts complementares leem por padrão os grafos preservados e a nova execução experimental escreve em `execucoes/TeaStore/centrality_complementar/`. Aceitam `--base` e, no script complementar, `--saida` para caminhos alternativos. O algoritmo não foi alterado nesta reorganização.
 
+## Escopo da pesquisa
+
+A pesquisa tem como objetivo investigar a evolução de sistemas de microsserviços por meio da extração automatizada de métricas em diferentes versões dos projetos.
+
+As métricas estão organizadas nas seguintes categorias:
+
+- CK — código orientado a objetos.
+- Centralidade.
+- Granularidade e tamanho.
+- Evolução e histórico Git.
+- Arquitetura e independência de dados.
+
 ## Próximas métricas
 
-Adicionar scripts em `ferramentas/TeaStore/acoplamento/` (ou outra categoria) e resultados validados em `resultados/TeaStore/acoplamento/`. Para outros projetos, criar uma subpasta com o nome do projeto. Evitar duplicar clones e ambientes.
+- Evolução e histórico Git: análise de commits, alterações de código, contribuidores e evolução do tamanho dos microsserviços.
+- CK: análise estrutural do código orientado a objetos.
+- Arquitetura e independência de dados: identificação de ciclos, dependências arquiteturais, problemas de granularidade e compartilhamento de dados.
+
+Os scripts devem ser organizados em `ferramentas/TeaStore/`, separados por categoria, e os resultados consolidados em `resultados/TeaStore/`.
+
+Para outros projetos, será criada uma subpasta correspondente ao nome do projeto, mantendo o mesmo padrão de organização.
 
 ## Referências
 
