@@ -1,0 +1,131 @@
+{
+  "python": "3.10.11",
+  "networkx": "3.4.2",
+  "modelo_principal": "arquitetural",
+  "modelos": {
+    "funcional": [
+      "funcional"
+    ],
+    "funcional_normalizado": [
+      "funcional"
+    ],
+    "arquitetural": [
+      "funcional",
+      "inicializacao"
+    ],
+    "completo": [
+      "funcional",
+      "infraestrutura",
+      "inicializacao"
+    ]
+  },
+  "registry_excluido": [
+    "funcional"
+  ],
+  "validacao_graphml": {
+    "funcional": "Comparacao com grafo legado de centralidade: funcionais e inicializacao, sem Registry",
+    "completo": "Comparacao direta com grafo completo original",
+    "funcional_normalizado": "Validacao interna, sem GraphML original",
+    "arquitetural": "Validacao interna, sem GraphML original"
+  },
+  "direcao": "consumidor -> dependencia",
+  "hub_like": {
+    "graus": "estritamente acima das medianas",
+    "diferenca_relativa_maxima": 0.25,
+    "comparacao": "estritamente menor"
+  },
+  "unstable_dependency": {
+    "violacao": "I(origem) < I(destino)",
+    "limiar_servico": 0.3,
+    "comparacao": "estritamente maior"
+  },
+  "instabilidade_isolado": null,
+  "propagation_cost_inclui_diagonal": true,
+  "testes_controlados": 6,
+  "versoes": [
+    {
+      "versao": "v1.0.0",
+      "commit": "b0d046e178dbaab7e045de57c01795ce5d1dac92"
+    },
+    {
+      "versao": "v1.0.1",
+      "commit": "3d328189261346b6e14aa7d38dad049dd3e308e8"
+    },
+    {
+      "versao": "v1.0.2",
+      "commit": "8b732606b42fd1b710a72a714b47097571f941cb"
+    },
+    {
+      "versao": "v1.1.0",
+      "commit": "77733d9c6ab6680c6cc460c631cd408a588a595c"
+    },
+    {
+      "versao": "v1.2.0",
+      "commit": "53c6efa1dca64a87e536d8c5a3dcc3c12ad933b5"
+    },
+    {
+      "versao": "v1.2.1",
+      "commit": "f8f13f4390f80d3dc8adb0a6167938a688ddb45e"
+    },
+    {
+      "versao": "v1.3.0",
+      "commit": "745469e55fad8a801a92b0be96dc009acbe7e3fb"
+    },
+    {
+      "versao": "v1.3.1",
+      "commit": "de69e957597d20d4be17fc7db2a0aa2fb3a414f7"
+    },
+    {
+      "versao": "v1.3.2",
+      "commit": "faece8e5114aa9951ff1310b2d6cadd17e7272e1"
+    },
+    {
+      "versao": "v1.3.3",
+      "commit": "b37abaef0a9a4b4ecedc3430ec6ae9b5cc99d8f9"
+    },
+    {
+      "versao": "v1.3.4",
+      "commit": "5cab4148f005035f334a2f5046bd5ec0d61ae809"
+    },
+    {
+      "versao": "v1.3.5",
+      "commit": "100fe50342c8e508026c3aba44a60743f35bd270"
+    },
+    {
+      "versao": "v1.3.6",
+      "commit": "b3a8590d795c116f28998d206943a65fe4a24b73"
+    },
+    {
+      "versao": "v1.3.7",
+      "commit": "ff5b3a28435f68dc19e6d913d0fdf3ff4efdd62c"
+    },
+    {
+      "versao": "v1.3.8",
+      "commit": "f3631a50a896b19e44bc6ba9a90748dce05351e2"
+    },
+    {
+      "versao": "v1.3.9",
+      "commit": "5f648ec58d370181ab2166d333222e6267b0cfbc"
+    },
+    {
+      "versao": "v1.4.0",
+      "commit": "e1eea5ce948bd37a2f4217b7532a8557a4eee0e0"
+    },
+    {
+      "versao": "v1.4.1",
+      "commit": "8c36e8616db4a3173cdfe3537b39d71d830c2840"
+    },
+    {
+      "versao": "v1.4.2",
+      "commit": "14648b79406db9be0cbbbc1620dd6a688b74109c"
+    },
+    {
+      "versao": "HEAD",
+      "commit": "34b37f7e7be433ce72d5f9455e66922a13116749"
+    }
+  ],
+  "registros_por_versao": 80,
+  "registros_por_servico": 460,
+  "comparacoes_graphml": 40,
+  "divergencias": 0
+}
