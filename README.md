@@ -29,6 +29,10 @@ Repositório de pesquisa para testar a viabilidade da extração de métricas de
   - `documentacao/TeaStore-granularidade-smells.md`:
   metodologia, validacao e resultados da deteccao
   de candidatos a God Service e Nano Service.
+  - `documentacao/TeaStore-independencia-dados.md`:
+  metodologia, evidencias, validacao e resultados
+  das metricas Shared Database, Shared Persistence
+  e Cross-Service Data Access.
 
 ## Projeto estudado: TeaStore
 

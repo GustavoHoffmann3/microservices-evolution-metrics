@@ -1,0 +1,110 @@
+{
+  "metodo": "Classificacao conservadora baseada em evidencias estaticas e perfil revisado do TeaStore",
+  "testes_controlados": 9,
+  "escopo": "Codigo Java de producao, configuracoes de persistencia, modulos compartilhados pesquisados e dependencias Maven diretas",
+  "versoes": [
+    {
+      "versao": "v1.0.0",
+      "commit": "b0d046e178dbaab7e045de57c01795ce5d1dac92"
+    },
+    {
+      "versao": "v1.0.1",
+      "commit": "3d328189261346b6e14aa7d38dad049dd3e308e8"
+    },
+    {
+      "versao": "v1.0.2",
+      "commit": "8b732606b42fd1b710a72a714b47097571f941cb"
+    },
+    {
+      "versao": "v1.1.0",
+      "commit": "77733d9c6ab6680c6cc460c631cd408a588a595c"
+    },
+    {
+      "versao": "v1.2.0",
+      "commit": "53c6efa1dca64a87e536d8c5a3dcc3c12ad933b5"
+    },
+    {
+      "versao": "v1.2.1",
+      "commit": "f8f13f4390f80d3dc8adb0a6167938a688ddb45e"
+    },
+    {
+      "versao": "v1.3.0",
+      "commit": "745469e55fad8a801a92b0be96dc009acbe7e3fb"
+    },
+    {
+      "versao": "v1.3.1",
+      "commit": "de69e957597d20d4be17fc7db2a0aa2fb3a414f7"
+    },
+    {
+      "versao": "v1.3.2",
+      "commit": "faece8e5114aa9951ff1310b2d6cadd17e7272e1"
+    },
+    {
+      "versao": "v1.3.3",
+      "commit": "b37abaef0a9a4b4ecedc3430ec6ae9b5cc99d8f9"
+    },
+    {
+      "versao": "v1.3.4",
+      "commit": "5cab4148f005035f334a2f5046bd5ec0d61ae809"
+    },
+    {
+      "versao": "v1.3.5",
+      "commit": "100fe50342c8e508026c3aba44a60743f35bd270"
+    },
+    {
+      "versao": "v1.3.6",
+      "commit": "b3a8590d795c116f28998d206943a65fe4a24b73"
+    },
+    {
+      "versao": "v1.3.7",
+      "commit": "ff5b3a28435f68dc19e6d913d0fdf3ff4efdd62c"
+    },
+    {
+      "versao": "v1.3.8",
+      "commit": "f3631a50a896b19e44bc6ba9a90748dce05351e2"
+    },
+    {
+      "versao": "v1.3.9",
+      "commit": "5f648ec58d370181ab2166d333222e6267b0cfbc"
+    },
+    {
+      "versao": "v1.4.0",
+      "commit": "e1eea5ce948bd37a2f4217b7532a8557a4eee0e0"
+    },
+    {
+      "versao": "v1.4.1",
+      "commit": "8c36e8616db4a3173cdfe3537b39d71d830c2840"
+    },
+    {
+      "versao": "v1.4.2",
+      "commit": "14648b79406db9be0cbbbc1620dd6a688b74109c"
+    },
+    {
+      "versao": "HEAD",
+      "commit": "34b37f7e7be433ce72d5f9455e66922a13116749"
+    }
+  ],
+  "metricas": {
+    "shared_database": "Bancos ou esquemas compartilhados diretamente",
+    "shared_persistence": "Componentes internos de persistencia compartilhados",
+    "cross_service_data_access": "Pares direcionados com acesso direto indevido"
+  },
+  "estados": [
+    "Identificado",
+    "Nao identificado",
+    "Inconclusivo"
+  ],
+  "classificacao_concluida_no_escopo": true,
+  "limitacoes": [
+    "Nao comprova ausencia absoluta de smells",
+    "Nao realiza analise dinamica",
+    "Nao resolve dependencias transitivas",
+    "Nao resolve automaticamente propriedade de dados",
+    "Perfil especifico ao TeaStore",
+    "Testes de classificacao usam fatos estruturados",
+    "Novos perfis exigem revisao qualitativa"
+  ],
+  "poms_analisados": 120,
+  "versoes_classificadas": 20,
+  "pendencias": 0
+}
