@@ -1,0 +1,5 @@
+versao;commit;servico;smell;classificacao_quantitativa;evidencias;contrapontos;classificacao_qualitativa
+HEAD;34b37f7e7be433ce72d5f9455e66922a13116749;Persistence;God Service;Candidato no modelo principal;Concentracao de entidades e repositorios de diferentes dominios, 38 operacoes REST e LCOM medio elevado;25 operacoes REST herdadas e responsabilidade relacionada a persistencia;Inconclusivo
+HEAD;34b37f7e7be433ce72d5f9455e66922a13116749;Auth;Nano Service;Candidato nos dois modelos;LOC e quantidade de classes reduzidas;Operacoes de carrinho, seguranca, sessoes e pedidos;Inconclusivo
+HEAD;34b37f7e7be433ce72d5f9455e66922a13116749;Registry;Nano Service;Candidato no modelo principal;LOC, classes e quantidade de operacoes REST reduzidas;Responsabilidade especifica de registro e descoberta de servicos;Inconclusivo
+v1.4.1;8c36e8616db4a3173cdfe3537b39d71d830c2840;Image;God Service;Candidato no modelo principal;LOC e classes elevados, WMC medio e LCOM medio acima de Q3;Responsabilidades relacionadas a imagens, cache e armazenamento. Perda da classificacao na v1.4.2 causada pela alteracao do Q3 de WMC medio sem mudancas no codigo Java de producao;Inconclusivo
