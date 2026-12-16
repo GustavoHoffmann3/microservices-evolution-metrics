@@ -1,0 +1,361 @@
+﻿tabela;coluna;arquivo_origem;coluna_origem;filtro
+metricas_por_versao.csv;nms_total;granularidade/resumo_tamanho_teastore.csv;nms_total;{}
+metricas_por_versao.csv;nms_sem_registry;granularidade/resumo_tamanho_teastore.csv;nms_sem_registry;{}
+metricas_por_versao.csv;loc_total;granularidade/resumo_tamanho_teastore.csv;loc_total;{}
+metricas_por_versao.csv;loc_sem_registry;granularidade/resumo_tamanho_teastore.csv;loc_sem_registry;{}
+metricas_por_versao.csv;loc_media;granularidade/resumo_tamanho_teastore.csv;loc_media;{}
+metricas_por_versao.csv;loc_media_sem_registry;granularidade/resumo_tamanho_teastore.csv;loc_media_sem_registry;{}
+metricas_por_versao.csv;ck_classes;ck/ck_por_versao.csv;classes;{}
+metricas_por_versao.csv;ck_wmc_soma;ck/ck_por_versao.csv;wmc_soma;{}
+metricas_por_versao.csv;ck_wmc_media;ck/ck_por_versao.csv;wmc_media;{}
+metricas_por_versao.csv;ck_wmc_mediana;ck/ck_por_versao.csv;wmc_mediana;{}
+metricas_por_versao.csv;ck_wmc_min;ck/ck_por_versao.csv;wmc_min;{}
+metricas_por_versao.csv;ck_wmc_max;ck/ck_por_versao.csv;wmc_max;{}
+metricas_por_versao.csv;ck_wmc_desvio_padrao;ck/ck_por_versao.csv;wmc_desvio_padrao;{}
+metricas_por_versao.csv;ck_dit_soma;ck/ck_por_versao.csv;dit_soma;{}
+metricas_por_versao.csv;ck_dit_media;ck/ck_por_versao.csv;dit_media;{}
+metricas_por_versao.csv;ck_dit_mediana;ck/ck_por_versao.csv;dit_mediana;{}
+metricas_por_versao.csv;ck_dit_min;ck/ck_por_versao.csv;dit_min;{}
+metricas_por_versao.csv;ck_dit_max;ck/ck_por_versao.csv;dit_max;{}
+metricas_por_versao.csv;ck_dit_desvio_padrao;ck/ck_por_versao.csv;dit_desvio_padrao;{}
+metricas_por_versao.csv;ck_noc_soma;ck/ck_por_versao.csv;noc_soma;{}
+metricas_por_versao.csv;ck_noc_media;ck/ck_por_versao.csv;noc_media;{}
+metricas_por_versao.csv;ck_noc_mediana;ck/ck_por_versao.csv;noc_mediana;{}
+metricas_por_versao.csv;ck_noc_min;ck/ck_por_versao.csv;noc_min;{}
+metricas_por_versao.csv;ck_noc_max;ck/ck_por_versao.csv;noc_max;{}
+metricas_por_versao.csv;ck_noc_desvio_padrao;ck/ck_por_versao.csv;noc_desvio_padrao;{}
+metricas_por_versao.csv;ck_cbo_soma;ck/ck_por_versao.csv;cbo_soma;{}
+metricas_por_versao.csv;ck_cbo_media;ck/ck_por_versao.csv;cbo_media;{}
+metricas_por_versao.csv;ck_cbo_mediana;ck/ck_por_versao.csv;cbo_mediana;{}
+metricas_por_versao.csv;ck_cbo_min;ck/ck_por_versao.csv;cbo_min;{}
+metricas_por_versao.csv;ck_cbo_max;ck/ck_por_versao.csv;cbo_max;{}
+metricas_por_versao.csv;ck_cbo_desvio_padrao;ck/ck_por_versao.csv;cbo_desvio_padrao;{}
+metricas_por_versao.csv;ck_rfc_soma;ck/ck_por_versao.csv;rfc_soma;{}
+metricas_por_versao.csv;ck_rfc_media;ck/ck_por_versao.csv;rfc_media;{}
+metricas_por_versao.csv;ck_rfc_mediana;ck/ck_por_versao.csv;rfc_mediana;{}
+metricas_por_versao.csv;ck_rfc_min;ck/ck_por_versao.csv;rfc_min;{}
+metricas_por_versao.csv;ck_rfc_max;ck/ck_por_versao.csv;rfc_max;{}
+metricas_por_versao.csv;ck_rfc_desvio_padrao;ck/ck_por_versao.csv;rfc_desvio_padrao;{}
+metricas_por_versao.csv;ck_lcom_soma;ck/ck_por_versao.csv;lcom_soma;{}
+metricas_por_versao.csv;ck_lcom_media;ck/ck_por_versao.csv;lcom_media;{}
+metricas_por_versao.csv;ck_lcom_mediana;ck/ck_por_versao.csv;lcom_mediana;{}
+metricas_por_versao.csv;ck_lcom_min;ck/ck_por_versao.csv;lcom_min;{}
+metricas_por_versao.csv;ck_lcom_max;ck/ck_por_versao.csv;lcom_max;{}
+metricas_por_versao.csv;ck_lcom_desvio_padrao;ck/ck_por_versao.csv;lcom_desvio_padrao;{}
+metricas_por_versao.csv;ned_limite_minimo;granularidade/ned_evolucao_teastore.csv;limite_minimo;"{""modelo"": ""com_registry""}"
+metricas_por_versao.csv;ned_limite_maximo;granularidade/ned_evolucao_teastore.csv;limite_maximo;"{""modelo"": ""com_registry""}"
+metricas_por_versao.csv;ned_total_servicos;granularidade/ned_evolucao_teastore.csv;total_servicos;"{""modelo"": ""com_registry""}"
+metricas_por_versao.csv;ned_total_classes;granularidade/ned_evolucao_teastore.csv;total_classes;"{""modelo"": ""com_registry""}"
+metricas_por_versao.csv;ned_servicos_nao_extremos;granularidade/ned_evolucao_teastore.csv;servicos_nao_extremos;"{""modelo"": ""com_registry""}"
+metricas_por_versao.csv;ned_servicos_extremos;granularidade/ned_evolucao_teastore.csv;servicos_extremos;"{""modelo"": ""com_registry""}"
+metricas_por_versao.csv;ned_classes_nao_extremas;granularidade/ned_evolucao_teastore.csv;classes_nao_extremas;"{""modelo"": ""com_registry""}"
+metricas_por_versao.csv;ned_classes_extremas;granularidade/ned_evolucao_teastore.csv;classes_extremas;"{""modelo"": ""com_registry""}"
+metricas_por_versao.csv;ned_ned;granularidade/ned_evolucao_teastore.csv;ned;"{""modelo"": ""com_registry""}"
+metricas_por_versao.csv;ned_sem_registry_limite_minimo;granularidade/ned_evolucao_teastore.csv;limite_minimo;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;ned_sem_registry_limite_maximo;granularidade/ned_evolucao_teastore.csv;limite_maximo;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;ned_sem_registry_total_servicos;granularidade/ned_evolucao_teastore.csv;total_servicos;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;ned_sem_registry_total_classes;granularidade/ned_evolucao_teastore.csv;total_classes;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;ned_sem_registry_servicos_nao_extremos;granularidade/ned_evolucao_teastore.csv;servicos_nao_extremos;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;ned_sem_registry_servicos_extremos;granularidade/ned_evolucao_teastore.csv;servicos_extremos;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;ned_sem_registry_classes_nao_extremas;granularidade/ned_evolucao_teastore.csv;classes_nao_extremas;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;ned_sem_registry_classes_extremas;granularidade/ned_evolucao_teastore.csv;classes_extremas;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;ned_sem_registry_ned;granularidade/ned_evolucao_teastore.csv;ned;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;total_rest;granularidade/opn_evolucao_teastore.csv;total_rest;{}
+metricas_por_versao.csv;total_rest_sem_registry;granularidade/opn_evolucao_teastore.csv;total_rest_sem_registry;{}
+metricas_por_versao.csv;opn_rest_provisorio;granularidade/opn_evolucao_teastore.csv;opn_rest_provisorio;{}
+metricas_por_versao.csv;opn_rest_sem_registry_provisorio;granularidade/opn_evolucao_teastore.csv;opn_rest_sem_registry_provisorio;{}
+metricas_por_versao.csv;arq_microsservicos;arquitetura/arquitetura_por_versao.csv;microsservicos;"{""modelo"": ""arquitetural""}"
+metricas_por_versao.csv;arq_dependencias;arquitetura/arquitetura_por_versao.csv;dependencias;"{""modelo"": ""arquitetural""}"
+metricas_por_versao.csv;arq_cyclic_dependency;arquitetura/arquitetura_por_versao.csv;cyclic_dependency;"{""modelo"": ""arquitetural""}"
+metricas_por_versao.csv;arq_services_in_cycles;arquitetura/arquitetura_por_versao.csv;services_in_cycles;"{""modelo"": ""arquitetural""}"
+metricas_por_versao.csv;arq_percentage_services_in_cycles;arquitetura/arquitetura_por_versao.csv;percentage_services_in_cycles;"{""modelo"": ""arquitetural""}"
+metricas_por_versao.csv;arq_non_trivial_scc;arquitetura/arquitetura_por_versao.csv;non_trivial_scc;"{""modelo"": ""arquitetural""}"
+metricas_por_versao.csv;arq_largest_scc;arquitetura/arquitetura_por_versao.csv;largest_scc;"{""modelo"": ""arquitetural""}"
+metricas_por_versao.csv;arq_largest_non_trivial_scc;arquitetura/arquitetura_por_versao.csv;largest_non_trivial_scc;"{""modelo"": ""arquitetural""}"
+metricas_por_versao.csv;arq_hub_like_dependency;arquitetura/arquitetura_por_versao.csv;hub_like_dependency;"{""modelo"": ""arquitetural""}"
+metricas_por_versao.csv;arq_unstable_dependency_arestas;arquitetura/arquitetura_por_versao.csv;unstable_dependency_arestas;"{""modelo"": ""arquitetural""}"
+metricas_por_versao.csv;arq_unstable_dependency_servicos;arquitetura/arquitetura_por_versao.csv;unstable_dependency_servicos;"{""modelo"": ""arquitetural""}"
+metricas_por_versao.csv;arq_propagation_cost;arquitetura/arquitetura_por_versao.csv;propagation_cost;"{""modelo"": ""arquitetural""}"
+metricas_por_versao.csv;smell_quantidade_servicos;arquitetura/resumo_granularidade_smells.csv;quantidade_servicos;"{""modelo"": ""todos_servicos""}"
+metricas_por_versao.csv;smell_quantidade_candidatos_god;arquitetura/resumo_granularidade_smells.csv;quantidade_candidatos_god;"{""modelo"": ""todos_servicos""}"
+metricas_por_versao.csv;smell_quantidade_candidatos_nano;arquitetura/resumo_granularidade_smells.csv;quantidade_candidatos_nano;"{""modelo"": ""todos_servicos""}"
+metricas_por_versao.csv;smell_candidatos_god;arquitetura/resumo_granularidade_smells.csv;candidatos_god;"{""modelo"": ""todos_servicos""}"
+metricas_por_versao.csv;smell_candidatos_nano;arquitetura/resumo_granularidade_smells.csv;candidatos_nano;"{""modelo"": ""todos_servicos""}"
+metricas_por_versao.csv;smell_sem_registry_quantidade_servicos;arquitetura/resumo_granularidade_smells.csv;quantidade_servicos;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;smell_sem_registry_quantidade_candidatos_god;arquitetura/resumo_granularidade_smells.csv;quantidade_candidatos_god;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;smell_sem_registry_quantidade_candidatos_nano;arquitetura/resumo_granularidade_smells.csv;quantidade_candidatos_nano;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;smell_sem_registry_candidatos_god;arquitetura/resumo_granularidade_smells.csv;candidatos_god;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;smell_sem_registry_candidatos_nano;arquitetura/resumo_granularidade_smells.csv;candidatos_nano;"{""modelo"": ""sem_registry""}"
+metricas_por_versao.csv;dados_microsservicos;arquitetura/classificacao_independencia_dados.csv;microsservicos;{}
+metricas_por_versao.csv;dados_servicos_acesso_direto;arquitetura/classificacao_independencia_dados.csv;servicos_acesso_direto;{}
+metricas_por_versao.csv;dados_consumidores_rest;arquitetura/classificacao_independencia_dados.csv;consumidores_rest;{}
+metricas_por_versao.csv;dados_pontos_chamada_rest;arquitetura/classificacao_independencia_dados.csv;pontos_chamada_rest;{}
+metricas_por_versao.csv;dados_entidades_jpa;arquitetura/classificacao_independencia_dados.csv;entidades_jpa;{}
+metricas_por_versao.csv;dados_configuracoes_persistence;arquitetura/classificacao_independencia_dados.csv;configuracoes_persistence;{}
+metricas_por_versao.csv;dados_poms_analisados;arquitetura/classificacao_independencia_dados.csv;poms_analisados;{}
+metricas_por_versao.csv;dados_dependencias_maven_candidatas;arquitetura/classificacao_independencia_dados.csv;dependencias_maven_candidatas;{}
+metricas_por_versao.csv;dados_persistencia_centralizada;arquitetura/classificacao_independencia_dados.csv;persistencia_centralizada;{}
+metricas_por_versao.csv;dados_shared_database;arquitetura/classificacao_independencia_dados.csv;shared_database;{}
+metricas_por_versao.csv;dados_shared_database_estado;arquitetura/classificacao_independencia_dados.csv;shared_database_estado;{}
+metricas_por_versao.csv;dados_shared_persistence;arquitetura/classificacao_independencia_dados.csv;shared_persistence;{}
+metricas_por_versao.csv;dados_shared_persistence_estado;arquitetura/classificacao_independencia_dados.csv;shared_persistence_estado;{}
+metricas_por_versao.csv;dados_cross_service_data_access;arquitetura/classificacao_independencia_dados.csv;cross_service_data_access;{}
+metricas_por_versao.csv;dados_cross_service_data_access_estado;arquitetura/classificacao_independencia_dados.csv;cross_service_data_access_estado;{}
+metricas_por_servico.csv;arquivos_java;granularidade/loc_evolucao_teastore.csv;arquivos_java;{}
+metricas_por_servico.csv;linhas_vazias;granularidade/loc_evolucao_teastore.csv;linhas_vazias;{}
+metricas_por_servico.csv;linhas_comentario;granularidade/loc_evolucao_teastore.csv;linhas_comentario;{}
+metricas_por_servico.csv;loc;granularidade/loc_evolucao_teastore.csv;loc;{}
+metricas_por_servico.csv;number_of_classes;granularidade/classes_evolucao_teastore.csv;number_of_classes;{}
+metricas_por_servico.csv;interfaces;granularidade/classes_evolucao_teastore.csv;interfaces;{}
+metricas_por_servico.csv;enums;granularidade/classes_evolucao_teastore.csv;enums;{}
+metricas_por_servico.csv;servlets;granularidade/classes_evolucao_teastore.csv;servlets;{}
+metricas_por_servico.csv;number_of_entities;granularidade/entities_evolucao_teastore.csv;number_of_entities;{}
+metricas_por_servico.csv;rest_declaradas;granularidade/wsic_evolucao_teastore.csv;rest_declaradas;{}
+metricas_por_servico.csv;rest_herdadas;granularidade/wsic_evolucao_teastore.csv;rest_herdadas;{}
+metricas_por_servico.csv;wsic_rest;granularidade/wsic_evolucao_teastore.csv;wsic_rest;{}
+metricas_por_servico.csv;ck_classes;ck/ck_por_servico.csv;classes;{}
+metricas_por_servico.csv;ck_wmc_soma;ck/ck_por_servico.csv;wmc_soma;{}
+metricas_por_servico.csv;ck_wmc_media;ck/ck_por_servico.csv;wmc_media;{}
+metricas_por_servico.csv;ck_wmc_mediana;ck/ck_por_servico.csv;wmc_mediana;{}
+metricas_por_servico.csv;ck_wmc_min;ck/ck_por_servico.csv;wmc_min;{}
+metricas_por_servico.csv;ck_wmc_max;ck/ck_por_servico.csv;wmc_max;{}
+metricas_por_servico.csv;ck_wmc_desvio_padrao;ck/ck_por_servico.csv;wmc_desvio_padrao;{}
+metricas_por_servico.csv;ck_dit_soma;ck/ck_por_servico.csv;dit_soma;{}
+metricas_por_servico.csv;ck_dit_media;ck/ck_por_servico.csv;dit_media;{}
+metricas_por_servico.csv;ck_dit_mediana;ck/ck_por_servico.csv;dit_mediana;{}
+metricas_por_servico.csv;ck_dit_min;ck/ck_por_servico.csv;dit_min;{}
+metricas_por_servico.csv;ck_dit_max;ck/ck_por_servico.csv;dit_max;{}
+metricas_por_servico.csv;ck_dit_desvio_padrao;ck/ck_por_servico.csv;dit_desvio_padrao;{}
+metricas_por_servico.csv;ck_noc_soma;ck/ck_por_servico.csv;noc_soma;{}
+metricas_por_servico.csv;ck_noc_media;ck/ck_por_servico.csv;noc_media;{}
+metricas_por_servico.csv;ck_noc_mediana;ck/ck_por_servico.csv;noc_mediana;{}
+metricas_por_servico.csv;ck_noc_min;ck/ck_por_servico.csv;noc_min;{}
+metricas_por_servico.csv;ck_noc_max;ck/ck_por_servico.csv;noc_max;{}
+metricas_por_servico.csv;ck_noc_desvio_padrao;ck/ck_por_servico.csv;noc_desvio_padrao;{}
+metricas_por_servico.csv;ck_cbo_soma;ck/ck_por_servico.csv;cbo_soma;{}
+metricas_por_servico.csv;ck_cbo_media;ck/ck_por_servico.csv;cbo_media;{}
+metricas_por_servico.csv;ck_cbo_mediana;ck/ck_por_servico.csv;cbo_mediana;{}
+metricas_por_servico.csv;ck_cbo_min;ck/ck_por_servico.csv;cbo_min;{}
+metricas_por_servico.csv;ck_cbo_max;ck/ck_por_servico.csv;cbo_max;{}
+metricas_por_servico.csv;ck_cbo_desvio_padrao;ck/ck_por_servico.csv;cbo_desvio_padrao;{}
+metricas_por_servico.csv;ck_rfc_soma;ck/ck_por_servico.csv;rfc_soma;{}
+metricas_por_servico.csv;ck_rfc_media;ck/ck_por_servico.csv;rfc_media;{}
+metricas_por_servico.csv;ck_rfc_mediana;ck/ck_por_servico.csv;rfc_mediana;{}
+metricas_por_servico.csv;ck_rfc_min;ck/ck_por_servico.csv;rfc_min;{}
+metricas_por_servico.csv;ck_rfc_max;ck/ck_por_servico.csv;rfc_max;{}
+metricas_por_servico.csv;ck_rfc_desvio_padrao;ck/ck_por_servico.csv;rfc_desvio_padrao;{}
+metricas_por_servico.csv;ck_lcom_soma;ck/ck_por_servico.csv;lcom_soma;{}
+metricas_por_servico.csv;ck_lcom_media;ck/ck_por_servico.csv;lcom_media;{}
+metricas_por_servico.csv;ck_lcom_mediana;ck/ck_por_servico.csv;lcom_mediana;{}
+metricas_por_servico.csv;ck_lcom_min;ck/ck_por_servico.csv;lcom_min;{}
+metricas_por_servico.csv;ck_lcom_max;ck/ck_por_servico.csv;lcom_max;{}
+metricas_por_servico.csv;ck_lcom_desvio_padrao;ck/ck_por_servico.csv;lcom_desvio_padrao;{}
+metricas_por_servico.csv;idade_arquivos_java;evolucao/code_age_por_servico.csv;arquivos_java;{}
+metricas_por_servico.csv;idade_linhas_analisadas;evolucao/code_age_por_servico.csv;linhas_analisadas;{}
+metricas_por_servico.csv;idade_code_age_medio;evolucao/code_age_por_servico.csv;code_age_medio;{}
+metricas_por_servico.csv;idade_code_age_mediano;evolucao/code_age_por_servico.csv;code_age_mediano;{}
+metricas_por_servico.csv;idade_code_age_minimo;evolucao/code_age_por_servico.csv;code_age_minimo;{}
+metricas_por_servico.csv;idade_code_age_maximo;evolucao/code_age_por_servico.csv;code_age_maximo;{}
+metricas_por_servico.csv;idade_desvio_padrao;evolucao/code_age_por_servico.csv;desvio_padrao;{}
+metricas_por_servico.csv;idade_idades_negativas;evolucao/code_age_por_servico.csv;idades_negativas;{}
+metricas_por_servico.csv;arq_in_degree;arquitetura/arquitetura_por_servico.csv;in_degree;"{""modelo"": ""arquitetural""}"
+metricas_por_servico.csv;arq_out_degree;arquitetura/arquitetura_por_servico.csv;out_degree;"{""modelo"": ""arquitetural""}"
+metricas_por_servico.csv;arq_degree_total;arquitetura/arquitetura_por_servico.csv;degree_total;"{""modelo"": ""arquitetural""}"
+metricas_por_servico.csv;arq_instabilidade;arquitetura/arquitetura_por_servico.csv;instabilidade;"{""modelo"": ""arquitetural""}"
+metricas_por_servico.csv;arq_em_ciclo;arquitetura/arquitetura_por_servico.csv;em_ciclo;"{""modelo"": ""arquitetural""}"
+metricas_por_servico.csv;arq_hub_like;arquitetura/arquitetura_por_servico.csv;hub_like;"{""modelo"": ""arquitetural""}"
+metricas_por_servico.csv;arq_dependencias_instaveis;arquitetura/arquitetura_por_servico.csv;dependencias_instaveis;"{""modelo"": ""arquitetural""}"
+metricas_por_servico.csv;arq_percentual_dependencias_instaveis;arquitetura/arquitetura_por_servico.csv;percentual_dependencias_instaveis;"{""modelo"": ""arquitetural""}"
+metricas_por_servico.csv;arq_candidato_unstable_dependency;arquitetura/arquitetura_por_servico.csv;candidato_unstable_dependency;"{""modelo"": ""arquitetural""}"
+metricas_por_servico.csv;arq_servicos_alcancaveis;arquitetura/arquitetura_por_servico.csv;servicos_alcancaveis;"{""modelo"": ""arquitetural""}"
+metricas_por_servico.csv;arq_servicos_dependentes_indiretos_ou_diretos;arquitetura/arquitetura_por_servico.csv;servicos_dependentes_indiretos_ou_diretos;"{""modelo"": ""arquitetural""}"
+metricas_por_servico.csv;smell_loc;arquitetura/candidatos_granularidade.csv;loc;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_classes;arquitetura/candidatos_granularidade.csv;classes;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_wsic;arquitetura/candidatos_granularidade.csv;wsic;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_wmc_total;arquitetura/candidatos_granularidade.csv;wmc_total;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_wmc_medio;arquitetura/candidatos_granularidade.csv;wmc_medio;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_lcom_medio;arquitetura/candidatos_granularidade.csv;lcom_medio;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_grau_total;arquitetura/candidatos_granularidade.csv;grau_total;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_rest_declaradas;arquitetura/candidatos_granularidade.csv;rest_declaradas;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_rest_herdadas;arquitetura/candidatos_granularidade.csv;rest_herdadas;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_in_degree;arquitetura/candidatos_granularidade.csv;in_degree;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_out_degree;arquitetura/candidatos_granularidade.csv;out_degree;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_indicadores_altos;arquitetura/candidatos_granularidade.csv;indicadores_altos;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_indicadores_baixos;arquitetura/candidatos_granularidade.csv;indicadores_baixos;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_complementares_god;arquitetura/candidatos_granularidade.csv;complementares_god;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_complementares_nano;arquitetura/candidatos_granularidade.csv;complementares_nano;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_quantidade_complementares_god;arquitetura/candidatos_granularidade.csv;quantidade_complementares_god;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_quantidade_complementares_nano;arquitetura/candidatos_granularidade.csv;quantidade_complementares_nano;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_outliers_altos;arquitetura/candidatos_granularidade.csv;outliers_altos;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_outliers_baixos;arquitetura/candidatos_granularidade.csv;outliers_baixos;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_candidato_god_service;arquitetura/candidatos_granularidade.csv;candidato_god_service;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;smell_candidato_nano_service;arquitetura/candidatos_granularidade.csv;candidato_nano_service;"{""modelo"": ""todos_servicos""}"
+metricas_por_servico.csv;dados_arquivos_java;arquitetura/independencia_dados_por_servico.csv;arquivos_java;{}
+metricas_por_servico.csv;dados_arquivos_jpa_jdbc;arquitetura/independencia_dados_por_servico.csv;arquivos_jpa_jdbc;{}
+metricas_por_servico.csv;dados_arquivos_operacoes_diretas;arquitetura/independencia_dados_por_servico.csv;arquivos_operacoes_diretas;{}
+metricas_por_servico.csv;dados_entidades_jpa;arquitetura/independencia_dados_por_servico.csv;entidades_jpa;{}
+metricas_por_servico.csv;dados_configuracoes_persistence;arquitetura/independencia_dados_por_servico.csv;configuracoes_persistence;{}
+metricas_por_servico.csv;dados_importacoes_persistence_externo;arquitetura/independencia_dados_por_servico.csv;importacoes_persistence_externo;{}
+metricas_por_servico.csv;dados_chamadas_rest_persistence;arquitetura/independencia_dados_por_servico.csv;chamadas_rest_persistence;{}
+metricas_por_servico.csv;dados_candidato_acesso_direto;arquitetura/independencia_dados_por_servico.csv;candidato_acesso_direto;{}
+metricas_por_servico.csv;dados_consumidor_rest_identificado;arquitetura/independencia_dados_por_servico.csv;consumidor_rest_identificado;{}
+metricas_por_servico.csv;centralidade_completo_degree;centrality/evolucao_teastore/<versao>/centrality/centrality_completo.csv;degree;"{""modelo"": ""completo""}"
+metricas_por_servico.csv;centralidade_completo_in_degree;centrality/evolucao_teastore/<versao>/centrality/centrality_completo.csv;in_degree;"{""modelo"": ""completo""}"
+metricas_por_servico.csv;centralidade_completo_out_degree;centrality/evolucao_teastore/<versao>/centrality/centrality_completo.csv;out_degree;"{""modelo"": ""completo""}"
+metricas_por_servico.csv;centralidade_completo_betweenness;centrality/evolucao_teastore/<versao>/centrality/centrality_completo.csv;betweenness;"{""modelo"": ""completo""}"
+metricas_por_servico.csv;centralidade_completo_closeness_entrada;centrality/evolucao_teastore/<versao>/centrality/centrality_completo.csv;closeness_entrada;"{""modelo"": ""completo""}"
+metricas_por_servico.csv;centralidade_completo_closeness_saida;centrality/evolucao_teastore/<versao>/centrality/centrality_completo.csv;closeness_saida;"{""modelo"": ""completo""}"
+metricas_por_servico.csv;centralidade_completo_eigenvector;centrality/evolucao_teastore/<versao>/centrality/centrality_completo.csv;eigenvector;"{""modelo"": ""completo""}"
+metricas_por_servico.csv;centralidade_completo_eigenvector_status;centrality/evolucao_teastore/<versao>/centrality/centrality_completo.csv;eigenvector_status;"{""modelo"": ""completo""}"
+metricas_por_servico.csv;centralidade_funcional_degree;centrality/evolucao_teastore/<versao>/centrality/centrality_funcional.csv;degree;"{""modelo"": ""funcional""}"
+metricas_por_servico.csv;centralidade_funcional_in_degree;centrality/evolucao_teastore/<versao>/centrality/centrality_funcional.csv;in_degree;"{""modelo"": ""funcional""}"
+metricas_por_servico.csv;centralidade_funcional_out_degree;centrality/evolucao_teastore/<versao>/centrality/centrality_funcional.csv;out_degree;"{""modelo"": ""funcional""}"
+metricas_por_servico.csv;centralidade_funcional_betweenness;centrality/evolucao_teastore/<versao>/centrality/centrality_funcional.csv;betweenness;"{""modelo"": ""funcional""}"
+metricas_por_servico.csv;centralidade_funcional_closeness_entrada;centrality/evolucao_teastore/<versao>/centrality/centrality_funcional.csv;closeness_entrada;"{""modelo"": ""funcional""}"
+metricas_por_servico.csv;centralidade_funcional_closeness_saida;centrality/evolucao_teastore/<versao>/centrality/centrality_funcional.csv;closeness_saida;"{""modelo"": ""funcional""}"
+metricas_por_servico.csv;centralidade_funcional_eigenvector;centrality/evolucao_teastore/<versao>/centrality/centrality_funcional.csv;eigenvector;"{""modelo"": ""funcional""}"
+metricas_por_servico.csv;centralidade_funcional_eigenvector_status;centrality/evolucao_teastore/<versao>/centrality/centrality_funcional.csv;eigenvector_status;"{""modelo"": ""funcional""}"
+metricas_por_intervalo.csv;data_anterior;evolucao/historico_por_intervalo.csv;data_anterior;{}
+metricas_por_intervalo.csv;data;evolucao/historico_por_intervalo.csv;data;{}
+metricas_por_intervalo.csv;duracao_dias;evolucao/historico_por_intervalo.csv;duracao_dias;{}
+metricas_por_intervalo.csv;commits_repositorio;evolucao/historico_por_intervalo.csv;commits_repositorio;{}
+metricas_por_intervalo.csv;commits_servicos;evolucao/historico_por_intervalo.csv;commits_servicos;{}
+metricas_por_intervalo.csv;commits_com_conteudo;evolucao/historico_por_intervalo.csv;commits_com_conteudo;{}
+metricas_por_intervalo.csv;code_churn;evolucao/historico_por_intervalo.csv;code_churn;{}
+metricas_por_intervalo.csv;cross_service_commits;evolucao/historico_por_intervalo.csv;cross_service_commits;{}
+metricas_por_intervalo.csv;cross_service_changes;evolucao/historico_por_intervalo.csv;cross_service_changes;{}
+metricas_por_intervalo.csv;cross_service_changes_conteudo;evolucao/historico_por_intervalo.csv;cross_service_changes_conteudo;{}
+metricas_por_intervalo.csv;change_set_size_medio;evolucao/historico_por_intervalo.csv;change_set_size_medio;{}
+metricas_por_intervalo.csv;crescimento_loc_inicial;evolucao/growth_rate_por_intervalo.csv;loc_inicial;{}
+metricas_por_intervalo.csv;crescimento_loc_anterior;evolucao/growth_rate_por_intervalo.csv;loc_anterior;{}
+metricas_por_intervalo.csv;crescimento_loc_atual;evolucao/growth_rate_por_intervalo.csv;loc_atual;{}
+metricas_por_intervalo.csv;crescimento_variacao_loc;evolucao/growth_rate_por_intervalo.csv;variacao_loc;{}
+metricas_por_intervalo.csv;crescimento_growth_rate;evolucao/growth_rate_por_intervalo.csv;growth_rate;{}
+metricas_por_intervalo.csv;crescimento_crescimento_acumulado;evolucao/growth_rate_por_intervalo.csv;crescimento_acumulado;{}
+metricas_servico_por_intervalo.csv;data_anterior;evolucao/historico_por_servico.csv;data_anterior;{}
+metricas_servico_por_intervalo.csv;data;evolucao/historico_por_servico.csv;data;{}
+metricas_servico_por_intervalo.csv;duracao_dias;evolucao/historico_por_servico.csv;duracao_dias;{}
+metricas_servico_por_intervalo.csv;commits_repositorio;evolucao/historico_por_servico.csv;commits_repositorio;{}
+metricas_servico_por_intervalo.csv;number_of_commits;evolucao/historico_por_servico.csv;number_of_commits;{}
+metricas_servico_por_intervalo.csv;commits_com_conteudo;evolucao/historico_por_servico.csv;commits_com_conteudo;{}
+metricas_servico_por_intervalo.csv;number_of_contributors;evolucao/historico_por_servico.csv;number_of_contributors;{}
+metricas_servico_por_intervalo.csv;contributors_sem_bots;evolucao/historico_por_servico.csv;contributors_sem_bots;{}
+metricas_servico_por_intervalo.csv;adicionadas;evolucao/historico_por_servico.csv;adicionadas;{}
+metricas_servico_por_intervalo.csv;removidas;evolucao/historico_por_servico.csv;removidas;{}
+metricas_servico_por_intervalo.csv;code_churn;evolucao/historico_por_servico.csv;code_churn;{}
+metricas_servico_por_intervalo.csv;change_frequency;evolucao/historico_por_servico.csv;change_frequency;{}
+metricas_servico_por_intervalo.csv;arquivos_alterados_acumulados;evolucao/historico_por_servico.csv;arquivos_alterados_acumulados;{}
+metricas_servico_por_intervalo.csv;crescimento_loc_inicial;evolucao/service_growth_rate.csv;loc_inicial;{}
+metricas_servico_por_intervalo.csv;crescimento_loc_anterior;evolucao/service_growth_rate.csv;loc_anterior;{}
+metricas_servico_por_intervalo.csv;crescimento_loc_atual;evolucao/service_growth_rate.csv;loc_atual;{}
+metricas_servico_por_intervalo.csv;crescimento_variacao_loc;evolucao/service_growth_rate.csv;variacao_loc;{}
+metricas_servico_por_intervalo.csv;crescimento_service_growth_rate;evolucao/service_growth_rate.csv;service_growth_rate;{}
+metricas_servico_por_intervalo.csv;crescimento_crescimento_acumulado;evolucao/service_growth_rate.csv;crescimento_acumulado;{}
+metricas_por_versao.csv;data_snapshot;evolucao/historico_por_intervalo.csv;data / data_anterior;{}
+metricas_por_versao.csv;idade_linhas_analisadas_total;evolucao/code_age_por_servico.csv;soma de linhas_analisadas;{}
+metricas_por_versao.csv;idade_code_age_medio_ponderado;evolucao/code_age_por_servico.csv;sum(linhas_analisadas * code_age_medio) / sum(linhas_analisadas);{}
+metricas_por_par_servicos.csv;versao_anterior;evolucao/change_coupling_teastore.csv;versao_anterior;{}
+metricas_por_par_servicos.csv;versao;evolucao/change_coupling_teastore.csv;versao;{}
+metricas_por_par_servicos.csv;commit_anterior;evolucao/change_coupling_teastore.csv;commit_anterior;{}
+metricas_por_par_servicos.csv;commit;evolucao/change_coupling_teastore.csv;commit;{}
+metricas_por_par_servicos.csv;data_anterior;evolucao/change_coupling_teastore.csv;data_anterior;{}
+metricas_por_par_servicos.csv;data;evolucao/change_coupling_teastore.csv;data;{}
+metricas_por_par_servicos.csv;duracao_dias;evolucao/change_coupling_teastore.csv;duracao_dias;{}
+metricas_por_par_servicos.csv;commits_repositorio;evolucao/change_coupling_teastore.csv;commits_repositorio;{}
+metricas_por_par_servicos.csv;servico_a;evolucao/change_coupling_teastore.csv;servico_a;{}
+metricas_por_par_servicos.csv;servico_b;evolucao/change_coupling_teastore.csv;servico_b;{}
+metricas_por_par_servicos.csv;commits_a;evolucao/change_coupling_teastore.csv;commits_a;{}
+metricas_por_par_servicos.csv;commits_b;evolucao/change_coupling_teastore.csv;commits_b;{}
+metricas_por_par_servicos.csv;change_coupling;evolucao/change_coupling_teastore.csv;change_coupling;{}
+metricas_por_par_servicos.csv;change_coupling_jaccard;evolucao/change_coupling_teastore.csv;change_coupling_jaccard;{}
+metricas_por_commit.csv;versao;evolucao/historico_por_commit.csv;versao;{}
+metricas_por_commit.csv;commit;evolucao/historico_por_commit.csv;commit;{}
+metricas_por_commit.csv;data;evolucao/historico_por_commit.csv;data;{}
+metricas_por_commit.csv;autor_id;evolucao/historico_por_commit.csv;autor_id;{}
+metricas_por_commit.csv;bot_conhecido;evolucao/historico_por_commit.csv;bot_conhecido;{}
+metricas_por_commit.csv;servicos;evolucao/historico_por_commit.csv;servicos;{}
+metricas_por_commit.csv;quantidade_servicos;evolucao/historico_por_commit.csv;quantidade_servicos;{}
+metricas_por_commit.csv;change_set_size;evolucao/historico_por_commit.csv;change_set_size;{}
+metricas_por_commit.csv;adicionadas;evolucao/historico_por_commit.csv;adicionadas;{}
+metricas_por_commit.csv;removidas;evolucao/historico_por_commit.csv;removidas;{}
+metricas_por_commit.csv;code_churn;evolucao/historico_por_commit.csv;code_churn;{}
+metricas_por_commit.csv;cross_service;evolucao/historico_por_commit.csv;cross_service;{}
+metricas_por_commit.csv;cross_service_conteudo;evolucao/historico_por_commit.csv;cross_service_conteudo;{}
+metricas_por_commit.csv;commit_release;granularidade/resumo_tamanho_teastore.csv;commit da versao;{}
+metricas_por_commit.csv;versao_anterior;granularidade/resumo_tamanho_teastore.csv;versao precedente;{}
+metricas_por_classe.csv;versao;ck/ck_por_classe.csv;versao;{}
+metricas_por_classe.csv;commit;ck/ck_por_classe.csv;commit;{}
+metricas_por_classe.csv;servico;ck/ck_por_classe.csv;servico;{}
+metricas_por_classe.csv;arquivo;ck/ck_por_classe.csv;arquivo;{}
+metricas_por_classe.csv;classe;ck/ck_por_classe.csv;classe;{}
+metricas_por_classe.csv;tipo;ck/ck_por_classe.csv;tipo;{}
+metricas_por_classe.csv;wmc;ck/ck_por_classe.csv;wmc;{}
+metricas_por_classe.csv;dit;ck/ck_por_classe.csv;dit;{}
+metricas_por_classe.csv;noc;ck/ck_por_classe.csv;noc;{}
+metricas_por_classe.csv;cbo;ck/ck_por_classe.csv;cbo;{}
+metricas_por_classe.csv;rfc;ck/ck_por_classe.csv;rfc;{}
+metricas_por_classe.csv;lcom;ck/ck_por_classe.csv;lcom;{}
+metricas_por_classe.csv;lcom_normalizado;ck/ck_por_classe.csv;lcom_normalizado;{}
+arquitetura_modelos_por_versao.csv;versao;arquitetura/arquitetura_por_versao.csv;versao;{}
+arquitetura_modelos_por_versao.csv;commit;arquitetura/arquitetura_por_versao.csv;commit;{}
+arquitetura_modelos_por_versao.csv;modelo;arquitetura/arquitetura_por_versao.csv;modelo;{}
+arquitetura_modelos_por_versao.csv;microsservicos;arquitetura/arquitetura_por_versao.csv;microsservicos;{}
+arquitetura_modelos_por_versao.csv;dependencias;arquitetura/arquitetura_por_versao.csv;dependencias;{}
+arquitetura_modelos_por_versao.csv;cyclic_dependency;arquitetura/arquitetura_por_versao.csv;cyclic_dependency;{}
+arquitetura_modelos_por_versao.csv;services_in_cycles;arquitetura/arquitetura_por_versao.csv;services_in_cycles;{}
+arquitetura_modelos_por_versao.csv;percentage_services_in_cycles;arquitetura/arquitetura_por_versao.csv;percentage_services_in_cycles;{}
+arquitetura_modelos_por_versao.csv;non_trivial_scc;arquitetura/arquitetura_por_versao.csv;non_trivial_scc;{}
+arquitetura_modelos_por_versao.csv;largest_scc;arquitetura/arquitetura_por_versao.csv;largest_scc;{}
+arquitetura_modelos_por_versao.csv;largest_non_trivial_scc;arquitetura/arquitetura_por_versao.csv;largest_non_trivial_scc;{}
+arquitetura_modelos_por_versao.csv;hub_like_dependency;arquitetura/arquitetura_por_versao.csv;hub_like_dependency;{}
+arquitetura_modelos_por_versao.csv;unstable_dependency_arestas;arquitetura/arquitetura_por_versao.csv;unstable_dependency_arestas;{}
+arquitetura_modelos_por_versao.csv;unstable_dependency_servicos;arquitetura/arquitetura_por_versao.csv;unstable_dependency_servicos;{}
+arquitetura_modelos_por_versao.csv;propagation_cost;arquitetura/arquitetura_por_versao.csv;propagation_cost;{}
+arquitetura_modelos_por_servico.csv;versao;arquitetura/arquitetura_por_servico.csv;versao;{}
+arquitetura_modelos_por_servico.csv;commit;arquitetura/arquitetura_por_servico.csv;commit;{}
+arquitetura_modelos_por_servico.csv;modelo;arquitetura/arquitetura_por_servico.csv;modelo;{}
+arquitetura_modelos_por_servico.csv;servico;arquitetura/arquitetura_por_servico.csv;servico;{}
+arquitetura_modelos_por_servico.csv;in_degree;arquitetura/arquitetura_por_servico.csv;in_degree;{}
+arquitetura_modelos_por_servico.csv;out_degree;arquitetura/arquitetura_por_servico.csv;out_degree;{}
+arquitetura_modelos_por_servico.csv;degree_total;arquitetura/arquitetura_por_servico.csv;degree_total;{}
+arquitetura_modelos_por_servico.csv;instabilidade;arquitetura/arquitetura_por_servico.csv;instabilidade;{}
+arquitetura_modelos_por_servico.csv;em_ciclo;arquitetura/arquitetura_por_servico.csv;em_ciclo;{}
+arquitetura_modelos_por_servico.csv;hub_like;arquitetura/arquitetura_por_servico.csv;hub_like;{}
+arquitetura_modelos_por_servico.csv;dependencias_instaveis;arquitetura/arquitetura_por_servico.csv;dependencias_instaveis;{}
+arquitetura_modelos_por_servico.csv;percentual_dependencias_instaveis;arquitetura/arquitetura_por_servico.csv;percentual_dependencias_instaveis;{}
+arquitetura_modelos_por_servico.csv;candidato_unstable_dependency;arquitetura/arquitetura_por_servico.csv;candidato_unstable_dependency;{}
+arquitetura_modelos_por_servico.csv;servicos_alcancaveis;arquitetura/arquitetura_por_servico.csv;servicos_alcancaveis;{}
+arquitetura_modelos_por_servico.csv;servicos_dependentes_indiretos_ou_diretos;arquitetura/arquitetura_por_servico.csv;servicos_dependentes_indiretos_ou_diretos;{}
+granularidade_smells_modelos.csv;versao;arquitetura/candidatos_granularidade.csv;versao;{}
+granularidade_smells_modelos.csv;commit;arquitetura/candidatos_granularidade.csv;commit;{}
+granularidade_smells_modelos.csv;modelo;arquitetura/candidatos_granularidade.csv;modelo;{}
+granularidade_smells_modelos.csv;servico;arquitetura/candidatos_granularidade.csv;servico;{}
+granularidade_smells_modelos.csv;loc;arquitetura/candidatos_granularidade.csv;loc;{}
+granularidade_smells_modelos.csv;classes;arquitetura/candidatos_granularidade.csv;classes;{}
+granularidade_smells_modelos.csv;wsic;arquitetura/candidatos_granularidade.csv;wsic;{}
+granularidade_smells_modelos.csv;wmc_total;arquitetura/candidatos_granularidade.csv;wmc_total;{}
+granularidade_smells_modelos.csv;wmc_medio;arquitetura/candidatos_granularidade.csv;wmc_medio;{}
+granularidade_smells_modelos.csv;lcom_medio;arquitetura/candidatos_granularidade.csv;lcom_medio;{}
+granularidade_smells_modelos.csv;grau_total;arquitetura/candidatos_granularidade.csv;grau_total;{}
+granularidade_smells_modelos.csv;rest_declaradas;arquitetura/candidatos_granularidade.csv;rest_declaradas;{}
+granularidade_smells_modelos.csv;rest_herdadas;arquitetura/candidatos_granularidade.csv;rest_herdadas;{}
+granularidade_smells_modelos.csv;in_degree;arquitetura/candidatos_granularidade.csv;in_degree;{}
+granularidade_smells_modelos.csv;out_degree;arquitetura/candidatos_granularidade.csv;out_degree;{}
+granularidade_smells_modelos.csv;indicadores_altos;arquitetura/candidatos_granularidade.csv;indicadores_altos;{}
+granularidade_smells_modelos.csv;indicadores_baixos;arquitetura/candidatos_granularidade.csv;indicadores_baixos;{}
+granularidade_smells_modelos.csv;complementares_god;arquitetura/candidatos_granularidade.csv;complementares_god;{}
+granularidade_smells_modelos.csv;complementares_nano;arquitetura/candidatos_granularidade.csv;complementares_nano;{}
+granularidade_smells_modelos.csv;quantidade_complementares_god;arquitetura/candidatos_granularidade.csv;quantidade_complementares_god;{}
+granularidade_smells_modelos.csv;quantidade_complementares_nano;arquitetura/candidatos_granularidade.csv;quantidade_complementares_nano;{}
+granularidade_smells_modelos.csv;outliers_altos;arquitetura/candidatos_granularidade.csv;outliers_altos;{}
+granularidade_smells_modelos.csv;outliers_baixos;arquitetura/candidatos_granularidade.csv;outliers_baixos;{}
+granularidade_smells_modelos.csv;candidato_god_service;arquitetura/candidatos_granularidade.csv;candidato_god_service;{}
+granularidade_smells_modelos.csv;candidato_nano_service;arquitetura/candidatos_granularidade.csv;candidato_nano_service;{}
+evidencias_qualitativas_smells.csv;versao;arquitetura/evidencias_granularidade_smells.csv;versao;{}
+evidencias_qualitativas_smells.csv;commit;arquitetura/evidencias_granularidade_smells.csv;commit;{}
+evidencias_qualitativas_smells.csv;servico;arquitetura/evidencias_granularidade_smells.csv;servico;{}
+evidencias_qualitativas_smells.csv;smell;arquitetura/evidencias_granularidade_smells.csv;smell;{}
+evidencias_qualitativas_smells.csv;classificacao_quantitativa;arquitetura/evidencias_granularidade_smells.csv;classificacao_quantitativa;{}
+evidencias_qualitativas_smells.csv;evidencias;arquitetura/evidencias_granularidade_smells.csv;evidencias;{}
+evidencias_qualitativas_smells.csv;contrapontos;arquitetura/evidencias_granularidade_smells.csv;contrapontos;{}
+evidencias_qualitativas_smells.csv;classificacao_qualitativa;arquitetura/evidencias_granularidade_smells.csv;classificacao_qualitativa;{}

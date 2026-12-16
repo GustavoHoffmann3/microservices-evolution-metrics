@@ -106,15 +106,25 @@ As métricas estão organizadas nas seguintes categorias:
 - Evolução e histórico Git.
 - Arquitetura e independência de dados.
 
-## Próximas métricas
+## Resultados consolidados — TeaStore
 
-- Evolução e histórico Git: análise de commits, alterações de código, contribuidores e evolução do tamanho dos microsserviços.
-- CK: análise estrutural do código orientado a objetos.
-- Arquitetura e independência de dados: identificação de ciclos, dependências arquiteturais, problemas de granularidade e compartilhamento de dados.
+As métricas extraídas das 20 versões do TeaStore estão organizadas em `resultados/TeaStore/consolidado/`.
 
-Os scripts devem ser organizados em `ferramentas/TeaStore/`, separados por categoria, e os resultados consolidados em `resultados/TeaStore/`.
+Os principais arquivos para análise são:
 
-Para outros projetos, será criada uma subpasta correspondente ao nome do projeto, mantendo o mesmo padrão de organização.
+- `metricas_por_versao.csv`: evolução geral do sistema.
+- `metricas_por_servico.csv`: métricas individuais dos microsserviços.
+- `metricas_por_intervalo.csv`: alterações entre versões consecutivas.
+- `metricas_servico_por_intervalo.csv`: evolução individual dos serviços.
+- `metricas_por_par_servicos.csv`: Change Coupling.
+- `metricas_por_commit.csv`: alterações por commit.
+- `metricas_por_classe.csv`: métricas CK individuais.
+
+O diretório também contém os resultados dos modelos arquiteturais alternativos, evidências qualitativas, dicionários e arquivos de validação.
+
+A metodologia de consolidação está descrita em `documentacao/TeaStore-consolidacao.md`.
+
+O script responsável pela consolidação está disponível em `ferramentas/TeaStore/consolidacao/`.
 
 ## Referências
 

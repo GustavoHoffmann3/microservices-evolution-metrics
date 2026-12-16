@@ -1,0 +1,91 @@
+﻿teste;fonte;registros;estado
+chaves_e_cobertura;resumo_tamanho;20;OK
+chaves_e_cobertura;ck/ck_por_versao.csv;20;OK
+chaves_e_cobertura;granularidade/ned_evolucao_teastore.csv{'modelo': 'com_registry'};20;OK
+chaves_e_cobertura;granularidade/ned_evolucao_teastore.csv{'modelo': 'sem_registry'};20;OK
+chaves_e_cobertura;granularidade/opn_evolucao_teastore.csv;20;OK
+chaves_e_cobertura;arquitetura/arquitetura_por_versao.csv{'modelo': 'arquitetural'};20;OK
+chaves_e_cobertura;arquitetura/resumo_granularidade_smells.csv{'modelo': 'todos_servicos'};20;OK
+chaves_e_cobertura;arquitetura/resumo_granularidade_smells.csv{'modelo': 'sem_registry'};20;OK
+chaves_e_cobertura;arquitetura/classificacao_independencia_dados.csv;20;OK
+chaves_e_cobertura;granularidade/loc_evolucao_teastore.csv;120;OK
+chaves_e_cobertura;granularidade/classes_evolucao_teastore.csv;120;OK
+chaves_e_cobertura;granularidade/entities_evolucao_teastore.csv;120;OK
+chaves_e_cobertura;granularidade/wsic_evolucao_teastore.csv;120;OK
+chaves_e_cobertura;ck/ck_por_servico.csv;120;OK
+chaves_e_cobertura;evolucao/code_age_por_servico.csv;120;OK
+chaves_e_cobertura;arquitetura/arquitetura_por_servico.csv{'modelo': 'arquitetural'};120;OK
+chaves_e_cobertura;arquitetura/candidatos_granularidade.csv{'modelo': 'todos_servicos'};120;OK
+chaves_e_cobertura;arquitetura/independencia_dados_por_servico.csv;120;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.0.0/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.0.1/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.0.2/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.1.0/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.2.0/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.2.1/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.0/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.1/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.2/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.3/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.4/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.5/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.6/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.7/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.8/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.9/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.4.0/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.4.1/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.4.2/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/HEAD/centrality/centrality_completo.csv;6;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.0.0/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.0.1/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.0.2/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.1.0/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.2.0/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.2.1/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.0/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.1/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.2/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.3/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.4/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.5/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.6/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.7/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.8/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.3.9/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.4.0/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.4.1/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/v1.4.2/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;centrality/evolucao_teastore/HEAD/centrality/centrality_funcional.csv;5;OK
+chaves_e_cobertura;evolucao/historico_por_intervalo.csv;19;OK
+chaves_e_cobertura;evolucao/growth_rate_por_intervalo.csv;19;OK
+chaves_e_cobertura;evolucao/historico_por_servico.csv;114;OK
+chaves_e_cobertura;evolucao/service_growth_rate.csv;114;OK
+datas_e_code_age_ponderado;"historico_por_intervalo.csv; code_age_por_servico.csv";20;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.0.0;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.0.1;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.0.2;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.1.0;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.2.0;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.2.1;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.3.0;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.3.1;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.3.2;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.3.3;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.3.4;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.3.5;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.3.6;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.3.7;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.3.8;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.3.9;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.4.0;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.4.1;6;OK
+totais_loc_classes_wsic_entidades_candidatos;v1.4.2;6;OK
+totais_loc_classes_wsic_entidades_candidatos;HEAD;6;OK
+crescimento_vs_loc;service_growth_rate.csv;114;OK
+chaves_e_cobertura;change_coupling;285;OK
+commits_historicos;historico_por_commit.csv;71;OK
+tipos_ck_e_classes;ck_por_classe.csv;2431;OK
+chaves_e_cobertura;arquitetura/arquitetura_por_versao.csv;80;OK
+chaves_e_cobertura;arquitetura/arquitetura_por_servico.csv;460;OK
+chaves_e_cobertura;arquitetura/candidatos_granularidade.csv;220;OK
