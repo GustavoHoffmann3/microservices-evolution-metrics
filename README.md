@@ -126,6 +126,29 @@ A metodologia de consolidação está descrita em `documentacao/TeaStore-consoli
 
 O script responsável pela consolidação está disponível em `ferramentas/TeaStore/consolidacao/`.
 
+## Extração de métricas em novos projetos
+
+O TeaStore é utilizado como projeto piloto e
+referência metodológica para a análise de
+outros sistemas baseados em microsserviços.
+
+A documentação para novas extrações está
+disponível nos seguintes arquivos:
+
+- [Instruções para agentes](AGENTS.md)
+- [Metodologia geral](documentacao/metodologia-geral.md)
+- [Protocolo de extração](documentacao/protocolo-extracao.md)
+- [Catálogo de métricas](catalogo/dicionario_metricas.csv)
+- [Modelo de configuração](configuracoes/modelo_projeto.json)
+
+Toda nova extração deve preservar os critérios
+metodológicos estabelecidos no projeto piloto,
+registrando eventuais adaptações e limitações.
+
+Os resultados são organizados por projeto,
+versão, microsserviço e categoria de métricas,
+conforme o nível de análise aplicável.
+
 ## Referências
 
 - TeaStore: https://github.com/DescartesResearch/TeaStore

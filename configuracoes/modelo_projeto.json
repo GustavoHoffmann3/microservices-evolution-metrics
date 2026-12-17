@@ -1,0 +1,21 @@
+{
+    "projeto": "",
+    "repositorio": "",
+    "branch": "",
+    "caminho_repositorio_local": "",
+    "linguagens": [],
+    "frameworks": [],
+    "sistema_build": [],
+    "versoes": [],
+    "microsservicos": [],
+    "bibliotecas_compartilhadas": [],
+    "componentes_infraestrutura": [],
+    "caminhos_excluidos": [],
+    "modelos_dependencias": [],
+    "ferramentas": {},
+    "metricas_nao_aplicaveis": [],
+    "metricas_parcialmente_validadas": [],
+    "limitacoes": [],
+    "observacoes": [],
+    "status": "pendente"
+}
