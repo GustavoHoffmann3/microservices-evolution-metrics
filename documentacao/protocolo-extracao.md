@@ -1,8 +1,8 @@
-\# Protocolo de extração de métricas
+﻿# Protocolo de extração de métricas
 
 
 
-\## Etapa 1 - Estudo da extração de referência
+## Etapa 1 - Estudo da extração de referência
 
 
 
@@ -10,19 +10,19 @@ Antes de iniciar qualquer extração:
 
 
 
-1\. Ler o arquivo `AGENTS.md`.
+1. Ler o arquivo `AGENTS.md`.
 
-2\. Ler a metodologia geral.
+2. Ler a metodologia geral.
 
-3\. Consultar o dicionário oficial de métricas.
+3. Consultar o dicionário oficial de métricas.
 
-4\. Analisar os scripts do TeaStore.
+4. Analisar os scripts do TeaStore.
 
-5\. Analisar as documentações específicas das ferramentas.
+5. Analisar as documentações específicas das ferramentas.
 
-6\. Verificar a estrutura dos resultados consolidados.
+6. Verificar a estrutura dos resultados consolidados.
 
-7\. Identificar as dependências e ferramentas necessárias.
+7. Identificar as dependências e ferramentas necessárias.
 
 
 
@@ -30,7 +30,7 @@ Não desenvolver um novo método de cálculo quando já existir um procedimento 
 
 
 
-\## Etapa 2 - Análise do novo projeto
+## Etapa 2 - Análise do novo projeto
 
 
 
@@ -38,31 +38,31 @@ Identificar:
 
 
 
-\- URL do repositório;
+- URL do repositório;
 
-\- Branch de referência;
+- Branch de referência;
 
-\- Linguagens utilizadas;
+- Linguagens utilizadas;
 
-\- Frameworks;
+- Frameworks;
 
-\- Sistema de compilação;
+- Sistema de compilação;
 
-\- Estrutura dos diretórios;
+- Estrutura dos diretórios;
 
-\- Microsserviços;
+- Microsserviços;
 
-\- Bibliotecas compartilhadas;
+- Bibliotecas compartilhadas;
 
-\- Componentes de infraestrutura;
+- Componentes de infraestrutura;
 
-\- Mecanismos de comunicação;
+- Mecanismos de comunicação;
 
-\- Bancos de dados;
+- Bancos de dados;
 
-\- Tags e versões disponíveis;
+- Tags e versões disponíveis;
 
-\- Particularidades arquiteturais.
+- Particularidades arquiteturais.
 
 
 
@@ -74,7 +74,7 @@ Verificar se a estrutura do projeto mudou ao longo das versões.
 
 
 
-\## Etapa 3 - Planejamento da extração
+## Etapa 3 - Planejamento da extração
 
 
 
@@ -82,25 +82,25 @@ Produzir um relatório de planejamento informando:
 
 
 
-\- Versões propostas para análise;
+- Versões propostas para análise;
 
-\- Microsserviços identificados;
+- Microsserviços identificados;
 
-\- Escopo de código-fonte;
+- Escopo de código-fonte;
 
-\- Métricas aplicáveis;
+- Métricas aplicáveis;
 
-\- Ferramentas necessárias;
+- Ferramentas necessárias;
 
-\- Métricas com possíveis limitações;
+- Métricas com possíveis limitações;
 
-\- Adaptações necessárias nos scripts;
+- Adaptações necessárias nos scripts;
 
-\- Estratégia de identificação das dependências;
+- Estratégia de identificação das dependências;
 
-\- Resultados esperados em termos de arquivos, não de valores;
+- Resultados esperados em termos de arquivos, não de valores;
 
-\- Procedimentos de validação.
+- Procedimentos de validação.
 
 
 
@@ -108,7 +108,7 @@ Aguardar aprovação antes de implementar alterações metodológicas ou iniciar
 
 
 
-\## Etapa 4 - Preparação do ambiente
+## Etapa 4 - Preparação do ambiente
 
 
 
@@ -128,19 +128,19 @@ Registrar:
 
 
 
-\- Versão do Python;
+- Versão do Python;
 
-\- Versão do Java;
+- Versão do Java;
 
-\- Versão do Git;
+- Versão do Git;
 
-\- Versão do cloc;
+- Versão do cloc;
 
-\- Versão do CK;
+- Versão do CK;
 
-\- Versão das bibliotecas Python;
+- Versão das bibliotecas Python;
 
-\- Outras ferramentas utilizadas.
+- Outras ferramentas utilizadas.
 
 
 
@@ -152,7 +152,7 @@ Não instalar ferramentas ou alterar configurações globais sem autorização.
 
 
 
-\## Etapa 5 - Preparação dos scripts
+## Etapa 5 - Preparação dos scripts
 
 
 
@@ -172,7 +172,7 @@ Os novos scripts devem ser organizados em:
 
 
 
-`ferramentas/NOME\_DO\_PROJETO/`
+`ferramentas/NOME_DO_PROJETO/`
 
 
 
@@ -180,17 +180,17 @@ Separar por categoria:
 
 
 
-\- centrality;
+- centrality;
 
-\- granularidade;
+- granularidade;
 
-\- evolucao;
+- evolucao;
 
-\- ck;
+- ck;
 
-\- arquitetura;
+- arquitetura;
 
-\- consolidacao.
+- consolidacao.
 
 
 
@@ -202,7 +202,7 @@ Criar testes controlados para validar os procedimentos adaptados.
 
 
 
-\## Etapa 6 - Extração piloto
+## Etapa 6 - Extração piloto
 
 
 
@@ -218,7 +218,7 @@ Salvar os resultados em:
 
 
 
-`execucoes/NOME\_DO\_PROJETO/`
+`execucoes/NOME_DO_PROJETO/`
 
 
 
@@ -226,23 +226,23 @@ Verificar:
 
 
 
-\- Identificação correta dos serviços;
+- Identificação correta dos serviços;
 
-\- Quantidade de arquivos analisados;
+- Quantidade de arquivos analisados;
 
-\- Escopo do código-fonte;
+- Escopo do código-fonte;
 
-\- Correspondência entre versão e commit;
+- Correspondência entre versão e commit;
 
-\- Correção das fórmulas;
+- Correção das fórmulas;
 
-\- Consistência dos resultados;
+- Consistência dos resultados;
 
-\- Ausência de registros duplicados;
+- Ausência de registros duplicados;
 
-\- Preservação das evidências;
+- Preservação das evidências;
 
-\- Tratamento de métricas não aplicáveis.
+- Tratamento de métricas não aplicáveis.
 
 
 
@@ -254,7 +254,7 @@ Apresentar os resultados do piloto e aguardar aprovação antes da extração co
 
 
 
-\## Etapa 7 - Extração completa
+## Etapa 7 - Extração completa
 
 
 
@@ -262,19 +262,19 @@ Após a aprovação do piloto:
 
 
 
-1\. Executar a extração em todas as versões selecionadas.
+1. Executar a extração em todas as versões selecionadas.
 
-2\. Registrar o hash de cada versão.
+2. Registrar o hash de cada versão.
 
-3\. Gerar resultados individuais por métrica.
+3. Gerar resultados individuais por métrica.
 
-4\. Preservar os logs de execução.
+4. Preservar os logs de execução.
 
-5\. Registrar falhas e limitações.
+5. Registrar falhas e limitações.
 
-6\. Executar as validações automatizadas.
+6. Executar as validações automatizadas.
 
-7\. Identificar resultados que necessitam de revisão manual.
+7. Identificar resultados que necessitam de revisão manual.
 
 
 
@@ -286,7 +286,7 @@ Não inventar valores para completar arquivos CSV.
 
 
 
-\## Etapa 8 - Organização dos resultados
+## Etapa 8 - Organização dos resultados
 
 
 
@@ -294,7 +294,7 @@ Salvar os resultados finais em:
 
 
 
-`resultados/NOME\_DO\_PROJETO/`
+`resultados/NOME_DO_PROJETO/`
 
 
 
@@ -314,11 +314,11 @@ Documentar as particularidades em:
 
 
 
-`documentacao/NOME\_DO\_PROJETO-metodologia.md`
+`documentacao/NOME_DO_PROJETO-metodologia.md`
 
 
 
-\## Etapa 9 - Consolidação
+## Etapa 9 - Consolidação
 
 
 
@@ -330,21 +330,21 @@ Consolidar os resultados conforme os níveis de análise disponíveis:
 
 
 
-\- Projeto e versão;
+- Projeto e versão;
 
-\- Microsserviço e versão;
+- Microsserviço e versão;
 
-\- Intervalo entre versões;
+- Intervalo entre versões;
 
-\- Microsserviço e intervalo;
+- Microsserviço e intervalo;
 
-\- Par de microsserviços;
+- Par de microsserviços;
 
-\- Commit;
+- Commit;
 
-\- Classe;
+- Classe;
 
-\- Modelo arquitetural.
+- Modelo arquitetural.
 
 
 
@@ -356,7 +356,7 @@ Salvar os arquivos consolidados em:
 
 
 
-`resultados/NOME\_DO\_PROJETO/consolidado/`
+`resultados/NOME_DO_PROJETO/consolidado/`
 
 
 
@@ -368,7 +368,7 @@ Não replicar artificialmente registros de métricas que não pertencem a determ
 
 
 
-\## Etapa 10 - Validação final
+## Etapa 10 - Validação final
 
 
 
@@ -376,23 +376,23 @@ Verificar:
 
 
 
-\- Correspondência entre versões e commits;
+- Correspondência entre versões e commits;
 
-\- Consistência entre categorias de métricas;
+- Consistência entre categorias de métricas;
 
-\- Quantidade esperada de registros;
+- Quantidade esperada de registros;
 
-\- Ausência de duplicidades;
+- Ausência de duplicidades;
 
-\- Integridade dos arquivos CSV e JSON;
+- Integridade dos arquivos CSV e JSON;
 
-\- Consistência entre registros individuais e agregados;
+- Consistência entre registros individuais e agregados;
 
-\- Valores ausentes devidamente identificados;
+- Valores ausentes devidamente identificados;
 
-\- Aplicabilidade e limitações;
+- Aplicabilidade e limitações;
 
-\- Conformidade com a metodologia.
+- Conformidade com a metodologia.
 
 
 
@@ -404,7 +404,7 @@ Não utilizar como quantidade esperada os valores específicos do TeaStore.
 
 
 
-\## Etapa 11 - Relatório final
+## Etapa 11 - Relatório final
 
 
 
@@ -412,31 +412,32 @@ Apresentar:
 
 
 
-\- Projeto analisado;
+- Projeto analisado;
 
-\- Versões analisadas;
+- Versões analisadas;
 
-\- Microsserviços identificados;
+- Microsserviços identificados;
 
-\- Métricas extraídas;
+- Métricas extraídas;
 
-\- Métricas parcialmente extraídas;
+- Métricas parcialmente extraídas;
 
-\- Métricas não aplicáveis;
+- Métricas não aplicáveis;
 
-\- Problemas encontrados;
+- Problemas encontrados;
 
-\- Adaptações realizadas;
+- Adaptações realizadas;
 
-\- Validações executadas;
+- Validações executadas;
 
-\- Arquivos produzidos;
+- Arquivos produzidos;
 
-\- Comandos necessários para reproduzir a extração;
+- Comandos necessários para reproduzir a extração;
 
-\- Questões que exigem revisão manual.
+- Questões que exigem revisão manual.
 
 
 
 Não realizar commits ou push para o GitHub sem autorização.
+
 

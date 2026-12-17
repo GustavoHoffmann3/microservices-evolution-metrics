@@ -1,8 +1,8 @@
-\# Metodologia geral de extração de métricas
+﻿# Metodologia geral de extração de métricas
 
 
 
-\## 1. Objetivo
+## 1. Objetivo
 
 
 
@@ -18,7 +18,7 @@ Os demais projetos devem ser analisados utilizando critérios equivalentes, de m
 
 
 
-\## 2. Referências metodológicas
+## 2. Referências metodológicas
 
 
 
@@ -26,17 +26,17 @@ Devem ser utilizados como referência:
 
 
 
-\- O catálogo oficial localizado em `catalogo/dicionario\_metricas.csv`;
+- O catálogo oficial localizado em `catalogo/dicionario_metricas.csv`;
 
-\- Os scripts existentes em `ferramentas/TeaStore/`;
+- Os scripts existentes em `ferramentas/TeaStore/`;
 
-\- As documentações metodológicas do TeaStore;
+- As documentações metodológicas do TeaStore;
 
-\- Os resultados existentes em `resultados/TeaStore/`;
+- Os resultados existentes em `resultados/TeaStore/`;
 
-\- Os arquivos de dependências e ambientes em `ambientes/`;
+- Os arquivos de dependências e ambientes em `ambientes/`;
 
-\- Os arquivos consolidados do TeaStore.
+- Os arquivos consolidados do TeaStore.
 
 
 
@@ -48,7 +48,7 @@ Adaptações necessárias para outros projetos devem ser justificadas e document
 
 
 
-\## 3. Identificação dos microsserviços
+## 3. Identificação dos microsserviços
 
 
 
@@ -60,21 +60,21 @@ Utilizar evidências como:
 
 
 
-\- Estrutura de diretórios;
+- Estrutura de diretórios;
 
-\- Documentação oficial;
+- Documentação oficial;
 
-\- Arquivos Docker Compose;
+- Arquivos Docker Compose;
 
-\- Dockerfiles;
+- Dockerfiles;
 
-\- Arquivos Kubernetes;
+- Arquivos Kubernetes;
 
-\- Arquivos Maven ou Gradle;
+- Arquivos Maven ou Gradle;
 
-\- Configurações de comunicação;
+- Configurações de comunicação;
 
-\- Código-fonte dos serviços.
+- Código-fonte dos serviços.
 
 
 
@@ -82,17 +82,17 @@ Distinguir microsserviços de:
 
 
 
-\- Bibliotecas compartilhadas;
+- Bibliotecas compartilhadas;
 
-\- Bancos de dados;
+- Bancos de dados;
 
-\- Ferramentas de monitoramento;
+- Ferramentas de monitoramento;
 
-\- Dependências externas;
+- Dependências externas;
 
-\- Módulos de testes;
+- Módulos de testes;
 
-\- Componentes auxiliares.
+- Componentes auxiliares.
 
 
 
@@ -104,7 +104,7 @@ A identificação deve considerar possíveis alterações na composição dos mi
 
 
 
-\## 4. Seleção das versões
+## 4. Seleção das versões
 
 
 
@@ -120,15 +120,15 @@ Para cada versão, registrar:
 
 
 
-\- Identificador da versão;
+- Identificador da versão;
 
-\- Hash completo do commit;
+- Hash completo do commit;
 
-\- Data correspondente;
+- Data correspondente;
 
-\- Ordem cronológica;
+- Ordem cronológica;
 
-\- Serviços existentes.
+- Serviços existentes.
 
 
 
@@ -144,7 +144,7 @@ A seleção das versões deverá ser aprovada antes da execução completa.
 
 
 
-\## 5. Escopo do código-fonte
+## 5. Escopo do código-fonte
 
 
 
@@ -156,17 +156,17 @@ Excluir, conforme o escopo definido para cada métrica:
 
 
 
-\- Código de testes;
+- Código de testes;
 
-\- Arquivos gerados automaticamente;
+- Arquivos gerados automaticamente;
 
-\- Dependências de terceiros;
+- Dependências de terceiros;
 
-\- Diretórios de compilação;
+- Diretórios de compilação;
 
-\- Bibliotecas externas;
+- Bibliotecas externas;
 
-\- Arquivos que não pertencem ao escopo da métrica.
+- Arquivos que não pertencem ao escopo da métrica.
 
 
 
@@ -178,7 +178,7 @@ As regras devem ser compatíveis com aquelas utilizadas no TeaStore.
 
 
 
-\## 6. Métricas de granularidade
+## 6. Métricas de granularidade
 
 
 
@@ -190,19 +190,19 @@ Preservar os critérios utilizados para:
 
 
 
-\- Lines of Code (LOC);
+- Lines of Code (LOC);
 
-\- Number of Classes;
+- Number of Classes;
 
-\- Number of Microservices;
+- Number of Microservices;
 
-\- Weighted Service Interface Count (WSIC);
+- Weighted Service Interface Count (WSIC);
 
-\- Number of Entities;
+- Number of Entities;
 
-\- Operations per Nanoscopic service ou outras definições de OPN conforme o catálogo oficial;
+- Operation Number (OPN), conforme a definição do catálogo oficial, preservando a distinção entre valores provisórios e validados;
 
-\- Non-Extreme Distribution (NED).
+- Non-Extreme Distribution (NED).
 
 
 
@@ -222,7 +222,7 @@ Métricas parcialmente validadas devem permanecer identificadas como tal.
 
 
 
-\## 7. Métricas CK
+## 7. Métricas CK
 
 
 
@@ -234,15 +234,15 @@ Preservar:
 
 
 
-\- A versão da ferramenta;
+- A versão da ferramenta;
 
-\- Os parâmetros de execução;
+- Os parâmetros de execução;
 
-\- O escopo do código analisado;
+- O escopo do código analisado;
 
-\- Os critérios de seleção das classes;
+- Os critérios de seleção das classes;
 
-\- As fórmulas de agregação.
+- As fórmulas de agregação.
 
 
 
@@ -262,7 +262,7 @@ Não substituir uma métrica por outra de significado diferente sem aprovação 
 
 
 
-\## 8. Dependências e centralidade
+## 8. Dependências e centralidade
 
 
 
@@ -278,11 +278,11 @@ Identificar separadamente dependências:
 
 
 
-\- Funcionais;
+- Funcionais;
 
-\- De inicialização;
+- De inicialização;
 
-\- De infraestrutura.
+- De infraestrutura.
 
 
 
@@ -306,7 +306,7 @@ Quando uma métrica não puder ser calculada adequadamente para determinado graf
 
 
 
-\## 9. Métricas de histórico e evolução
+## 9. Métricas de histórico e evolução
 
 
 
@@ -318,23 +318,23 @@ Considerar métricas relacionadas a:
 
 
 
-\- Quantidade de commits;
+- Quantidade de commits;
 
-\- Quantidade de contribuidores;
+- Quantidade de contribuidores;
 
-\- Code churn;
+- Code churn;
 
-\- Frequência de mudanças;
+- Frequência de mudanças;
 
-\- Change coupling;
+- Change coupling;
 
-\- Code age;
+- Code age;
 
-\- Change set size;
+- Change set size;
 
-\- Cross-service changes;
+- Cross-service changes;
 
-\- Crescimento do código-fonte.
+- Crescimento do código-fonte.
 
 
 
@@ -354,7 +354,7 @@ Métricas dependentes de uma versão anterior não devem receber zero na primeir
 
 
 
-\## 10. Métricas de arquitetura
+## 10. Métricas de arquitetura
 
 
 
@@ -366,15 +366,15 @@ Preservar os critérios de análise de:
 
 
 
-\- Cyclic Dependency;
+- Cyclic Dependency;
 
-\- Hub-Like Dependency;
+- Hub-Like Dependency;
 
-\- Unstable Dependency;
+- Unstable Dependency;
 
-\- Propagation Cost;
+- Propagation Cost;
 
-\- Demais indicadores arquiteturais definidos no catálogo.
+- Demais indicadores arquiteturais definidos no catálogo.
 
 
 
@@ -386,7 +386,7 @@ Não confundir ausência de dependências com falha na identificação das depen
 
 
 
-\## 11. Identificação de problemas arquiteturais
+## 11. Identificação de problemas arquiteturais
 
 
 
@@ -398,17 +398,17 @@ Preservar:
 
 
 
-\- Métricas utilizadas;
+- Métricas utilizadas;
 
-\- Quartis inclusivos;
+- Quartis inclusivos;
 
-\- Limiares relativos;
+- Limiares relativos;
 
-\- Critérios de classificação;
+- Critérios de classificação;
 
-\- Modelos de análise de sensibilidade;
+- Modelos de análise de sensibilidade;
 
-\- Indicadores complementares.
+- Indicadores complementares.
 
 
 
@@ -432,7 +432,7 @@ Não assumir que a ausência de evidências suficientes representa ausência con
 
 
 
-\## 12. Tratamento de limitações
+## 12. Tratamento de limitações
 
 
 
@@ -440,17 +440,17 @@ Distinguir:
 
 
 
-\- Métrica extraída e validada;
+- Métrica extraída e validada;
 
-\- Métrica extraída parcialmente;
+- Métrica extraída parcialmente;
 
-\- Métrica não aplicável;
+- Métrica não aplicável;
 
-\- Métrica inconclusiva;
+- Métrica inconclusiva;
 
-\- Falha de extração;
+- Falha de extração;
 
-\- Candidato identificado por heurística.
+- Candidato identificado por heurística.
 
 
 
@@ -462,7 +462,7 @@ Toda decisão metodológica que alterar o procedimento utilizado no TeaStore dev
 
 
 
-\## 13. Reprodutibilidade
+## 13. Reprodutibilidade
 
 
 
@@ -470,25 +470,25 @@ Registrar para cada extração:
 
 
 
-\- Projeto analisado;
+- Projeto analisado;
 
-\- Versões e commits;
+- Versões e commits;
 
-\- Ferramentas utilizadas;
+- Ferramentas utilizadas;
 
-\- Versões das ferramentas;
+- Versões das ferramentas;
 
-\- Parâmetros de execução;
+- Parâmetros de execução;
 
-\- Escopo da análise;
+- Escopo da análise;
 
-\- Data da execução;
+- Data da execução;
 
-\- Limitações;
+- Limitações;
 
-\- Evidências;
+- Evidências;
 
-\- Resultados das validações.
+- Resultados das validações.
 
 
 
@@ -496,7 +496,7 @@ Manter os scripts necessários para reproduzir os resultados.
 
 
 
-\## 14. Padronização dos resultados
+## 14. Padronização dos resultados
 
 
 
@@ -512,15 +512,15 @@ Utilizar arquivos CSV com:
 
 
 
-\- Codificação UTF-8 com BOM;
+- Codificação UTF-8 com BOM;
 
-\- Separador ponto e vírgula;
+- Separador ponto e vírgula;
 
-\- Ponto como separador decimal;
+- Ponto como separador decimal;
 
-\- Campos vazios para valores indisponíveis;
+- Campos vazios para valores indisponíveis;
 
-\- Identificação consistente do projeto, versão e serviço, conforme o nível de análise.
+- Identificação consistente do projeto, versão e serviço, conforme o nível de análise.
 
 
 
@@ -532,7 +532,7 @@ Resultados específicos de ferramentas devem ser preservados quando necessários
 
 
 
-\## 15. Integridade científica
+## 15. Integridade científica
 
 
 
@@ -553,4 +553,5 @@ Não alterar definições científicas, fórmulas ou limiares sem aprovação.
 
 
 Toda métrica deve ser produzida por um procedimento verificável e reproduzível.
+
 
