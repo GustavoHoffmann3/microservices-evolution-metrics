@@ -113,3 +113,109 @@ deste AGENTS.md.
 Em caso de divergência metodológica, registrar
 o problema e solicitar esclarecimento antes de
 alterar o procedimento de extração.
+
+## Relatórios de execução e rastreabilidade
+
+Durante todo o processo de análise e extração, manter registros persistentes das atividades realizadas.
+
+Não limitar os relatórios às respostas apresentadas na conversa com o usuário.
+
+Para cada projeto analisado, registrar:
+
+- Etapas executadas;
+- Comandos executados;
+- Ferramentas e versões utilizadas;
+- Arquivos criados;
+- Arquivos modificados;
+- Motivos das alterações;
+- Scripts reutilizados;
+- Adaptações implementadas;
+- Testes realizados;
+- Resultados dos testes;
+- Erros encontrados;
+- Tentativas de correção;
+- Decisões metodológicas;
+- Evidências coletadas;
+- Limitações identificadas;
+- Etapas pendentes.
+
+Atualizar os relatórios progressivamente, após cada etapa relevante, para preservar o histórico mesmo que a execução seja interrompida.
+
+Os relatórios devem permitir que outro pesquisador compreenda e reproduza o processo de extração.
+
+## Tratamento de erros
+
+Quando ocorrer um erro durante a execução:
+
+1. Registrar o comando e o erro encontrado.
+2. Investigar a causa do problema.
+3. Consultar os scripts, documentações e configurações existentes.
+4. Verificar se existe uma solução compatível com a metodologia.
+5. Implementar a correção, quando possível e dentro do escopo autorizado.
+6. Executar novamente o procedimento afetado.
+7. Validar o resultado obtido após a correção.
+8. Registrar a causa, a solução e o resultado final.
+
+Priorizar a resolução autônoma de problemas técnicos.
+
+Não interromper toda a extração por causa de uma falha isolada quando outras métricas puderem ser coletadas independentemente.
+
+Não alterar fórmulas, definições, critérios científicos ou o código-fonte do projeto analisado para contornar erros.
+
+Solicitar aprovação quando uma solução exigir mudanças metodológicas, alterações globais no ambiente ou ações destrutivas.
+
+Quando não for possível solucionar um problema, documentar as tentativas realizadas, as evidências disponíveis e os motivos que impediram sua resolução.
+
+## Registro de aplicabilidade das métricas
+
+Avaliar individualmente todas as métricas presentes no catálogo oficial.
+
+Para cada métrica, registrar sua situação utilizando uma das seguintes classificações:
+
+- Extraída e validada;
+- Extraída, aguardando validação;
+- Extraída parcialmente;
+- Não aplicável;
+- Inconclusiva;
+- Falha de extração;
+- Pendente.
+
+Para métricas baseadas em heurísticas, registrar adicionalmente a natureza experimental dos resultados e a necessidade de revisão qualitativa.
+
+Quando uma métrica não puder ser extraída ou validada, registrar:
+
+- Nome da métrica;
+- Categoria;
+- Versão ou intervalo afetado;
+- Microsserviço afetado, quando aplicável;
+- Ferramenta utilizada;
+- Procedimento tentado;
+- Motivo da impossibilidade;
+- Erros encontrados;
+- Evidências disponíveis;
+- Possíveis alternativas;
+- Necessidade de revisão manual.
+
+Não confundir uma métrica não aplicável com falha técnica de extração.
+
+Não preencher valores indisponíveis com zero.
+
+Não omitir métricas do relatório final por não terem sido coletadas.
+
+## Preservação dos relatórios
+
+Armazenar os relatórios permanentes em:
+
+`documentacao/NOME_PROJETO/`
+
+Armazenar os logs e arquivos temporários de execução em:
+
+`execucoes/NOME_PROJETO/`
+
+Armazenar os resultados finais das métricas em:
+
+`resultados/NOME_PROJETO/`
+
+Preservar as evidências essenciais para auditoria junto aos resultados ou à documentação permanente, mesmo quando os logs completos permanecerem em diretórios locais ignorados pelo Git.
+
+Produzir
