@@ -1,0 +1,22 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\controller\RebookController.java;RebookController
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\entity\Contacts.java;Contacts
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\entity\Order.java;Order
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\entity\OrderTicketsInfo.java;OrderTicketsInfo
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\entity\PaymentDifferenceInfo.java;PaymentDifferenceInfo
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\entity\RebookInfo.java;RebookInfo
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\entity\Seat.java;Seat
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\entity\Ticket.java;Ticket
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\entity\Trip.java;Trip
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\entity\TripAllDetail.java;TripAllDetail
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\entity\TripAllDetailInfo.java;TripAllDetailInfo
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\entity\TripId.java;TripId
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\entity\TripResponse.java;TripResponse
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\entity\VerifyResult.java;VerifyResult
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\RebookApplication.java;RebookApplication
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;interface;ts-rebook-service\src\main\java\rebook\service\RebookService.java;RebookService
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;class;ts-rebook-service\src\main\java\rebook\service\RebookServiceImpl.java;RebookServiceImpl
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;rest;rebook.controller.RebookController;rebook.controller.RebookController#home()@GetMapping:26
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;rest;rebook.controller.RebookController;rebook.controller.RebookController#payDifference(RebookInfo, HttpHeaders)@PostMapping:31
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-rebook-service;rest;rebook.controller.RebookController;rebook.controller.RebookController#rebook(RebookInfo, HttpHeaders)@PostMapping:37

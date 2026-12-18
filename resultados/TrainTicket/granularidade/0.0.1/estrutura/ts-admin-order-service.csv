@@ -1,0 +1,20 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\AdminOrderApplication.java;AdminOrderApplication
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\controller\AdminOrderController.java;AdminOrderController
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\domain\bean\DeleteOrderInfo.java;DeleteOrderInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\domain\bean\Order.java;Order
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\domain\request\AddOrderRequest.java;AddOrderRequest
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\domain\request\DeleteOrderRequest.java;DeleteOrderRequest
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\domain\request\UpdateOrderRequest.java;UpdateOrderRequest
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\domain\response\AddOrderResult.java;AddOrderResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\domain\response\DeleteOrderResult.java;DeleteOrderResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\domain\response\GetAllOrderResult.java;GetAllOrderResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\domain\response\QueryOrderResult.java;QueryOrderResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\domain\response\UpdateOrderResult.java;UpdateOrderResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;interface;ts-admin-order-service\src\main\java\adminorder\service\AdminOrderService.java;AdminOrderService
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\service\AdminOrderServiceImpl.java;AdminOrderServiceImpl
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#addOrder(AddOrderRequest, HttpHeaders)@RequestMapping:32
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#deleteOrder(DeleteOrderRequest, HttpHeaders)@RequestMapping:42
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#getAllOrders(String, HttpHeaders)@RequestMapping:27
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#home(HttpHeaders)@RequestMapping:21
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#updateOrder(UpdateOrderRequest, HttpHeaders)@RequestMapping:37

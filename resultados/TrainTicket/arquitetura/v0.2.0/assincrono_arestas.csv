@@ -1,0 +1,4 @@
+﻿projeto;versao;commit;escopo;modelo;origem;destino
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;todos;assincrono;ts-delivery-service;ts-food-service
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;todos;assincrono;ts-notification-service;ts-preserve-other-service
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;todos;assincrono;ts-notification-service;ts-preserve-service

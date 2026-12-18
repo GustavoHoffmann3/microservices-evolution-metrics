@@ -1,0 +1,17 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;class;ts-payment-service\src\main\java\com\trainticket\config\SecurityConfig.java;SecurityConfig
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;class;ts-payment-service\src\main\java\com\trainticket\controller\PaymentController.java;PaymentController
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;class;ts-payment-service\src\main\java\com\trainticket\entity\Money.java;Money
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;Document;ts-payment-service\src\main\java\com\trainticket\entity\Money.java;Money
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;class;ts-payment-service\src\main\java\com\trainticket\entity\Payment.java;Payment
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;Document;ts-payment-service\src\main\java\com\trainticket\entity\Payment.java;Payment
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;class;ts-payment-service\src\main\java\com\trainticket\init\InitData.java;InitData
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;class;ts-payment-service\src\main\java\com\trainticket\PaymentApplication.java;PaymentApplication
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;interface;ts-payment-service\src\main\java\com\trainticket\repository\AddMoneyRepository.java;AddMoneyRepository
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;interface;ts-payment-service\src\main\java\com\trainticket\repository\PaymentRepository.java;PaymentRepository
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;interface;ts-payment-service\src\main\java\com\trainticket\service\PaymentService.java;PaymentService
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;class;ts-payment-service\src\main\java\com\trainticket\service\PaymentServiceImpl.java;PaymentServiceImpl
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;rest;com.trainticket.controller.PaymentController;com.trainticket.controller.PaymentController#addMoney(Payment, HttpHeaders)@PostMapping:33
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;rest;com.trainticket.controller.PaymentController;com.trainticket.controller.PaymentController#home()@GetMapping:23
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;rest;com.trainticket.controller.PaymentController;com.trainticket.controller.PaymentController#pay(Payment, HttpHeaders)@PostMapping:28
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-payment-service;rest;com.trainticket.controller.PaymentController;com.trainticket.controller.PaymentController#query(HttpHeaders)@GetMapping:38

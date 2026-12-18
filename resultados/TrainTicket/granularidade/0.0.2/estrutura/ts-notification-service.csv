@@ -1,0 +1,16 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;class;ts-notification-service\src\main\java\notification\config\EmailConfig.java;EmailConfig
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;class;ts-notification-service\src\main\java\notification\config\EmailProperties.java;EmailProperties
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;class;ts-notification-service\src\main\java\notification\config\SecurityConfig.java;SecurityConfig
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;class;ts-notification-service\src\main\java\notification\controller\NotificationController.java;NotificationController
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;class;ts-notification-service\src\main\java\notification\entity\Mail.java;Mail
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;class;ts-notification-service\src\main\java\notification\entity\NotifyInfo.java;NotifyInfo
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;class;ts-notification-service\src\main\java\notification\NotificationApplication.java;NotificationApplication
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;class;ts-notification-service\src\main\java\notification\service\MailService.java;MailService
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;interface;ts-notification-service\src\main\java\notification\service\NotificationService.java;NotificationService
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;class;ts-notification-service\src\main\java\notification\service\NotificationServiceImpl.java;NotificationServiceImpl
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;rest;notification.controller.NotificationController;notification.controller.NotificationController#home()@GetMapping:19
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;rest;notification.controller.NotificationController;notification.controller.NotificationController#order_cancel_success(NotifyInfo, HttpHeaders)@PostMapping:39
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;rest;notification.controller.NotificationController;notification.controller.NotificationController#order_changed_success(NotifyInfo, HttpHeaders)@PostMapping:34
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;rest;notification.controller.NotificationController;notification.controller.NotificationController#order_create_success(NotifyInfo, HttpHeaders)@PostMapping:29
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-notification-service;rest;notification.controller.NotificationController;notification.controller.NotificationController#preserve_success(NotifyInfo, HttpHeaders)@PostMapping:24

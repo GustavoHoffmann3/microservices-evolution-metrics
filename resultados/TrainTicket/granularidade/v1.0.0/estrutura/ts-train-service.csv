@@ -1,0 +1,18 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;class;ts-train-service\src\main\java\train\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;class;ts-train-service\src\main\java\train\controller\TrainController.java;TrainController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;class;ts-train-service\src\main\java\train\entity\TrainType.java;TrainType
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;Entity;ts-train-service\src\main\java\train\entity\TrainType.java;TrainType
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;class;ts-train-service\src\main\java\train\init\InitData.java;InitData
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;interface;ts-train-service\src\main\java\train\repository\TrainTypeRepository.java;TrainTypeRepository
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;interface;ts-train-service\src\main\java\train\service\TrainService.java;TrainService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;class;ts-train-service\src\main\java\train\service\TrainServiceImpl.java;TrainServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;class;ts-train-service\src\main\java\train\TrainApplication.java;TrainApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;rest;train.controller.TrainController;train.controller.TrainController#create(TrainType, HttpHeaders)@PostMapping:34
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;rest;train.controller.TrainController;train.controller.TrainController#delete(String, HttpHeaders)@DeleteMapping:94
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;rest;train.controller.TrainController;train.controller.TrainController#home(HttpHeaders)@GetMapping:28
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;rest;train.controller.TrainController;train.controller.TrainController#query(HttpHeaders)@GetMapping:106
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;rest;train.controller.TrainController;train.controller.TrainController#retrieve(String, HttpHeaders)@GetMapping:46
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;rest;train.controller.TrainController;train.controller.TrainController#retrieveByName(List, HttpHeaders)@PostMapping:70
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;rest;train.controller.TrainController;train.controller.TrainController#retrieveByName(String, HttpHeaders)@GetMapping:58
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-service;rest;train.controller.TrainController;train.controller.TrainController#update(TrainType, HttpHeaders)@PutMapping:82

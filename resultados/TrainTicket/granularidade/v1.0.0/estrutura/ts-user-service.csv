@@ -1,0 +1,19 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;class;ts-user-service\src\main\java\user\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;class;ts-user-service\src\main\java\user\controller\UserController.java;UserController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;class;ts-user-service\src\main\java\user\dto\AuthDto.java;AuthDto
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;class;ts-user-service\src\main\java\user\dto\UserDto.java;UserDto
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;class;ts-user-service\src\main\java\user\entity\User.java;User
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;Entity;ts-user-service\src\main\java\user\entity\User.java;User
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;class;ts-user-service\src\main\java\user\init\InitUser.java;InitUser
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;interface;ts-user-service\src\main\java\user\repository\UserRepository.java;UserRepository
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;class;ts-user-service\src\main\java\user\service\impl\UserServiceImpl.java;UserServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;interface;ts-user-service\src\main\java\user\service\UserService.java;UserService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;class;ts-user-service\src\main\java\user\UserApplication.java;UserApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;rest;user.controller.UserController;user.controller.UserController#deleteUserById(String, HttpHeaders)@DeleteMapping:59
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;rest;user.controller.UserController;user.controller.UserController#getAllUser(HttpHeaders)@GetMapping:35
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;rest;user.controller.UserController;user.controller.UserController#getUserByUserId(String, HttpHeaders)@GetMapping:46
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;rest;user.controller.UserController;user.controller.UserController#getUserByUserName(String, HttpHeaders)@GetMapping:41
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;rest;user.controller.UserController;user.controller.UserController#registerUser(UserDto, HttpHeaders)@PostMapping:52
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;rest;user.controller.UserController;user.controller.UserController#testHello()@GetMapping:30
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-user-service;rest;user.controller.UserController;user.controller.UserController#updateUser(UserDto, HttpHeaders)@PutMapping:67

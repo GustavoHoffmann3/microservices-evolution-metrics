@@ -1,4 +1,4 @@
-﻿# Protocolo de extração de métricas
+# Protocolo de extração de métricas
 
 
 
@@ -441,3 +441,10 @@ Apresentar:
 Não realizar commits ou push para o GitHub sem autorização.
 
 
+
+
+## Preservação após a validação
+
+Publicar o método, limitações, decisões, resultados, validações, referências de terceiros e comandos necessários para reprodução. Guardar dados por versão, escopo e modelo na categoria definitiva do projeto. Manter pareceres manuais por hash, assinaturas de referência e evidências exclusivas. Distinguir validade do procedimento e disponibilidade matemática dos valores.
+
+Guardar os registros operacionais, logs e versões preliminares em `execucoes/NOME_PROJETO/`. Mover etapas encerradas para `arquivo_historico/` nessa pasta após consolidar as decisões nos documentos científicos. Manter ambas fora do Git. Antes de arquivar uma cópia, confirmar igualdade de SHA-256 e equivalência semântica. Atualizar caminhos e validar em árvore sem arquivos locais. Registrar inventário anterior e posterior, destinos, testes e correspondência de medidas em `execucoes/organizacao_repositorio/`. Pedir revisão antes de publicar.

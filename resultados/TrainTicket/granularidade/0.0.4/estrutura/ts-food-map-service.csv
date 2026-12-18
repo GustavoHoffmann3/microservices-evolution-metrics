@@ -1,0 +1,22 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;class;ts-food-map-service\src\main\java\food\config\SecurityConfig.java;SecurityConfig
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;class;ts-food-map-service\src\main\java\food\controller\FoodStoreController.java;FoodStoreController
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;class;ts-food-map-service\src\main\java\food\controller\TrainFoodController.java;TrainFoodController
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;class;ts-food-map-service\src\main\java\food\entity\Food.java;Food
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;class;ts-food-map-service\src\main\java\food\entity\FoodStore.java;FoodStore
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;Document;ts-food-map-service\src\main\java\food\entity\FoodStore.java;FoodStore
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;class;ts-food-map-service\src\main\java\food\entity\TrainFood.java;TrainFood
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;Document;ts-food-map-service\src\main\java\food\entity\TrainFood.java;TrainFood
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;class;ts-food-map-service\src\main\java\food\FoodMapApplication.java;FoodMapApplication
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;class;ts-food-map-service\src\main\java\food\init\InitData.java;InitData
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;interface;ts-food-map-service\src\main\java\food\repository\FoodStoreRepository.java;FoodStoreRepository
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;interface;ts-food-map-service\src\main\java\food\repository\TrainFoodRepository.java;TrainFoodRepository
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;interface;ts-food-map-service\src\main\java\food\service\FoodMapService.java;FoodMapService
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;class;ts-food-map-service\src\main\java\food\service\FoodMapServiceImpl.java;FoodMapServiceImpl
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;rest;food.controller.FoodStoreController;food.controller.FoodStoreController#getAllFoodStores(HttpHeaders)@GetMapping:30
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;rest;food.controller.FoodStoreController;food.controller.FoodStoreController#getFoodStoresByStationIds(List)@PostMapping:44
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;rest;food.controller.FoodStoreController;food.controller.FoodStoreController#getFoodStoresOfStation(String, HttpHeaders)@GetMapping:37
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;rest;food.controller.FoodStoreController;food.controller.FoodStoreController#home()@GetMapping:24
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;rest;food.controller.TrainFoodController;food.controller.TrainFoodController#getAllTrainFood(HttpHeaders)@GetMapping:28
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;rest;food.controller.TrainFoodController;food.controller.TrainFoodController#getTrainFoodOfTrip(String, HttpHeaders)@GetMapping:35
+TrainTicket;0.0.4;97fe13cc7423654a60250b200c8cea4296c4e073;java;ts-food-map-service;rest;food.controller.TrainFoodController;food.controller.TrainFoodController#home()@GetMapping:22

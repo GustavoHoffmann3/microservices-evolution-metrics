@@ -1,0 +1,12 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\CancelApplication.java;CancelApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\controller\CancelController.java;CancelController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\entity\GetAccountByIdInfo.java;GetAccountByIdInfo
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\entity\GetAccountByIdResult.java;GetAccountByIdResult
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\entity\GetOrderByIdInfo.java;GetOrderByIdInfo
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-cancel-service;interface;ts-cancel-service\src\main\java\cancel\service\CancelService.java;CancelService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\service\CancelServiceImpl.java;CancelServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-cancel-service;rest;cancel.controller.CancelController;cancel.controller.CancelController#calculate(String, HttpHeaders)@GetMapping:33
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-cancel-service;rest;cancel.controller.CancelController;cancel.controller.CancelController#cancelTicket(String, String, HttpHeaders)@GetMapping:40
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-cancel-service;rest;cancel.controller.CancelController;cancel.controller.CancelController#home(HttpHeaders)@GetMapping:27

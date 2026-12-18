@@ -1,0 +1,22 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;class;ts-route-service\src\main\java\route\controller\RouteController.java;RouteController
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;class;ts-route-service\src\main\java\route\domain\CreateAndModifyRouteInfo.java;CreateAndModifyRouteInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;class;ts-route-service\src\main\java\route\domain\CreateAndModifyRouteResult.java;CreateAndModifyRouteResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;class;ts-route-service\src\main\java\route\domain\DeleteRouteInfo.java;DeleteRouteInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;class;ts-route-service\src\main\java\route\domain\DeleteRouteResult.java;DeleteRouteResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;class;ts-route-service\src\main\java\route\domain\GetRouteByIdResult.java;GetRouteByIdResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;class;ts-route-service\src\main\java\route\domain\GetRouteByStartAndTerminalInfo.java;GetRouteByStartAndTerminalInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;class;ts-route-service\src\main\java\route\domain\GetRoutesListlResult.java;GetRoutesListlResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;class;ts-route-service\src\main\java\route\domain\Route.java;Route
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;Document;ts-route-service\src\main\java\route\domain\Route.java;Route
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;class;ts-route-service\src\main\java\route\init\InitData.java;InitData
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;interface;ts-route-service\src\main\java\route\repository\RouteRepository.java;RouteRepository
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;class;ts-route-service\src\main\java\route\RouteApplication.java;RouteApplication
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;interface;ts-route-service\src\main\java\route\service\RouteService.java;RouteService
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;class;ts-route-service\src\main\java\route\service\RouteServiceImpl.java;RouteServiceImpl
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;rest;route.controller.RouteController;route.controller.RouteController#createAndModifyRoute(CreateAndModifyRouteInfo, HttpHeaders)@RequestMapping:20
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;rest;route.controller.RouteController;route.controller.RouteController#deleteRoute(DeleteRouteInfo, HttpHeaders)@RequestMapping:25
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;rest;route.controller.RouteController;route.controller.RouteController#home()@RequestMapping:15
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;rest;route.controller.RouteController;route.controller.RouteController#queryAll(HttpHeaders)@RequestMapping:35
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;rest;route.controller.RouteController;route.controller.RouteController#queryById(String, HttpHeaders)@RequestMapping:30
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-route-service;rest;route.controller.RouteController;route.controller.RouteController#queryByStartAndTerminal(GetRouteByStartAndTerminalInfo, HttpHeaders)@RequestMapping:40

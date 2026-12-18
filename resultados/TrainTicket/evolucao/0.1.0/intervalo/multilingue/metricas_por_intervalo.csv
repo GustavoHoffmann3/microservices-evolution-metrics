@@ -1,0 +1,2 @@
+﻿projeto;data_anterior;data_final;versao_anterior;versao;commit_anterior;commit_final;escopo;duracao_dias;commits_repositorio;commits_servicos;cross_service_commits;cross_service_changes;change_set_size_medio;code_churn;number_of_contributors;revisoes_pendentes
+TrainTicket;2020-05-19T11:56:12+08:00;2021-04-20T21:23:06+08:00;0.0.4;0.1.0;97fe13cc7423654a60250b200c8cea4296c4e073;d7e18261b023002ffbdcaa011ebae6ddadef72c6;multilingue;336.39368055555553;17;6;4;0.6666666666666666;17.166666666666668;716;2;0

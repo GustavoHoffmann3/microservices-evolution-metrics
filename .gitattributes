@@ -1,0 +1,5 @@
+# Preservar bytes dos artefatos com SHA-256 sem mudar o comportamento do TeaStore.
+/resultados/TrainTicket/** -text
+/documentacao/TrainTicket/auditoria/** -text
+/configuracoes/TrainTicket.json -text
+/ferramentas/TrainTicket/** -text

@@ -1,0 +1,2 @@
+﻿projeto;data_anterior;data_final;versao_anterior;versao;commit_anterior;commit_final;escopo;duracao_dias;commits_repositorio;commits_servicos;cross_service_commits;cross_service_changes;change_set_size_medio;code_churn;number_of_contributors;revisoes_pendentes
+TrainTicket;2022-08-09T16:20:49+08:00;2022-11-01T16:21:39+08:00;v1.0.0;HEAD;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;313886e99befb94be6cd45f085c98e0019f59829;java;84.00057870370371;3;1;1;1.0;9.0;28;1;0

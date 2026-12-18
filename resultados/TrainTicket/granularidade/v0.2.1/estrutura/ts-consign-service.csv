@@ -1,0 +1,18 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;class;ts-consign-service\src\main\java\consign\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;class;ts-consign-service\src\main\java\consign\ConsignApplication.java;ConsignApplication
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;class;ts-consign-service\src\main\java\consign\controller\ConsignController.java;ConsignController
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;class;ts-consign-service\src\main\java\consign\entity\Consign.java;Consign
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;class;ts-consign-service\src\main\java\consign\entity\ConsignRecord.java;ConsignRecord
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;Document;ts-consign-service\src\main\java\consign\entity\ConsignRecord.java;ConsignRecord
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;class;ts-consign-service\src\main\java\consign\entity\GetPriceDomain.java;GetPriceDomain
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;class;ts-consign-service\src\main\java\consign\entity\InsertConsignRecordResult.java;InsertConsignRecordResult
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;interface;ts-consign-service\src\main\java\consign\repository\ConsignRepository.java;ConsignRepository
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;interface;ts-consign-service\src\main\java\consign\service\ConsignService.java;ConsignService
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;class;ts-consign-service\src\main\java\consign\service\ConsignServiceImpl.java;ConsignServiceImpl
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;rest;consign.controller.ConsignController;consign.controller.ConsignController#findByAccountId(String, HttpHeaders)@GetMapping:46
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;rest;consign.controller.ConsignController;consign.controller.ConsignController#findByConsignee(String, HttpHeaders)@GetMapping:60
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;rest;consign.controller.ConsignController;consign.controller.ConsignController#findByOrderId(String, HttpHeaders)@GetMapping:53
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;rest;consign.controller.ConsignController;consign.controller.ConsignController#home(HttpHeaders)@GetMapping:28
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;rest;consign.controller.ConsignController;consign.controller.ConsignController#insertConsign(Consign, HttpHeaders)@PostMapping:33
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-consign-service;rest;consign.controller.ConsignController;consign.controller.ConsignController#updateConsign(Consign, HttpHeaders)@PutMapping:40

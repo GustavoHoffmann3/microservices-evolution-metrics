@@ -1,0 +1,2 @@
+﻿projeto;versao;commit;escopo;modelo;microsservicos;dependencias;cyclic_dependency;services_in_cycles;percentage_services_in_cycles;non_trivial_scc;largest_scc;largest_non_trivial_scc;hub_like_dependency;unstable_dependency_arestas;unstable_dependency_servicos;propagation_cost
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;todos;sincrono_assincrono;41;102;2;3;7.317073170731707;1;3;3;5;2;1;14.812611540749554

@@ -1,0 +1,14 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-ticketinfo-service;class;ts-ticketinfo-service\src\main\java\ticketinfo\controller\TicketInfoController.java;TicketInfoController
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-ticketinfo-service;class;ts-ticketinfo-service\src\main\java\ticketinfo\domain\QueryForStationId.java;QueryForStationId
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-ticketinfo-service;class;ts-ticketinfo-service\src\main\java\ticketinfo\domain\QueryForTravel.java;QueryForTravel
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-ticketinfo-service;class;ts-ticketinfo-service\src\main\java\ticketinfo\domain\ResultForTravel.java;ResultForTravel
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-ticketinfo-service;class;ts-ticketinfo-service\src\main\java\ticketinfo\domain\TrainType.java;TrainType
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-ticketinfo-service;class;ts-ticketinfo-service\src\main\java\ticketinfo\domain\Trip.java;Trip
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-ticketinfo-service;class;ts-ticketinfo-service\src\main\java\ticketinfo\domain\TripId.java;TripId
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-ticketinfo-service;interface;ts-ticketinfo-service\src\main\java\ticketinfo\service\TicketInfoService.java;TicketInfoService
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-ticketinfo-service;class;ts-ticketinfo-service\src\main\java\ticketinfo\service\TicketInfoServiceImpl.java;TicketInfoServiceImpl
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-ticketinfo-service;class;ts-ticketinfo-service\src\main\java\ticketinfo\TicketInfoApplication.java;TicketInfoApplication
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-ticketinfo-service;rest;ticketinfo.controller.TicketInfoController;ticketinfo.controller.TicketInfoController#home()@RequestMapping:21
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-ticketinfo-service;rest;ticketinfo.controller.TicketInfoController;ticketinfo.controller.TicketInfoController#queryForStationId(QueryForStationId, HttpHeaders)@RequestMapping:31
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-ticketinfo-service;rest;ticketinfo.controller.TicketInfoController;ticketinfo.controller.TicketInfoController#queryForTravel(QueryForTravel, HttpHeaders)@RequestMapping:26

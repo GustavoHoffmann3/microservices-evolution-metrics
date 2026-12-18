@@ -1,0 +1,28 @@
+{
+  "versoes": [
+    "0.1.0",
+    "v0.1.0"
+  ],
+  "metricas_por_versao": "4e307f2790ce0e0656dcafeb986f87647f18f10d3a8da3a823fa88757b558039",
+  "metricas_por_versao_n": 6,
+  "metricas_por_servico": "2ebefcc5623472d5d03a58b30b432920c691edb4d1d6fe7e0ed06f13f061ca29",
+  "metricas_por_servico_n": 238,
+  "metricas_por_classe": "6c5eede2de1a4f1d3a59a9096bc94210ae886593a4f38bc5dc12fc13f4fc3c74",
+  "metricas_por_classe_n": 1238,
+  "metricas_por_intervalo": "f582458bed0568e01d0cf8c2d87ed3c59e0477c342bf59b076e4a13e00145c00",
+  "metricas_por_intervalo_n": 2,
+  "metricas_servico_por_intervalo": "b79c2d7953a206d161f391c372601362470ee9b519351df4a64d8937817e38b5",
+  "metricas_servico_por_intervalo_n": 78,
+  "metricas_por_par_servicos": "9114b5902a049313818d3d81e65a6cbd83b3231af6fcf4b61273756514f7e9a5",
+  "metricas_por_par_servicos_n": 1486,
+  "metricas_por_commit": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metricas_por_commit_n": 0,
+  "arquitetura_por_versao": "c3c9274648aee6fe7c449ada908a8061f582847acadd2c4a1d9a6a5b7041b929",
+  "arquitetura_por_versao_n": 14,
+  "arquitetura_por_servico": "458dfeafdd76d0ed670ae6bbc47df9eace35e1399499c214aef1f7f331a065cb",
+  "arquitetura_por_servico_n": 576,
+  "centrality": "661bd808a3493193b1b9740236d3683d4716211086e5b05386e44b212808ecfa",
+  "centrality_n": 576,
+  "cobertura": "451e68475f7e569a6d504abb10ea3c9874da30cb55166311489be2125d6b18ec",
+  "cobertura_n": 260
+}

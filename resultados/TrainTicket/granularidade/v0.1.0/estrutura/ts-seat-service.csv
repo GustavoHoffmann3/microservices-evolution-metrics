@@ -1,0 +1,15 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;class;ts-seat-service\src\main\java\seat\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;class;ts-seat-service\src\main\java\seat\controller\SeatController.java;SeatController
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;class;ts-seat-service\src\main\java\seat\entity\Config.java;Config
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;class;ts-seat-service\src\main\java\seat\entity\LeftTicketInfo.java;LeftTicketInfo
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;class;ts-seat-service\src\main\java\seat\entity\Route.java;Route
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;class;ts-seat-service\src\main\java\seat\entity\Seat.java;Seat
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;class;ts-seat-service\src\main\java\seat\entity\Ticket.java;Ticket
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;class;ts-seat-service\src\main\java\seat\entity\TrainType.java;TrainType
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;class;ts-seat-service\src\main\java\seat\SeatApplication.java;SeatApplication
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;interface;ts-seat-service\src\main\java\seat\service\SeatService.java;SeatService
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;class;ts-seat-service\src\main\java\seat\service\SeatServiceImpl.java;SeatServiceImpl
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;rest;seat.controller.SeatController;seat.controller.SeatController#create(Seat, HttpHeaders)@PostMapping:35
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;rest;seat.controller.SeatController;seat.controller.SeatController#getLeftTicketOfInterval(Seat, HttpHeaders)@PostMapping:49
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-seat-service;rest;seat.controller.SeatController;seat.controller.SeatController#home()@GetMapping:22

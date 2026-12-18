@@ -1,0 +1,10 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-basic-service;class;ts-basic-service\src\main\java\fdse\microservice\BasicApplication.java;BasicApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-basic-service;class;ts-basic-service\src\main\java\fdse\microservice\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-basic-service;class;ts-basic-service\src\main\java\fdse\microservice\controller\BasicController.java;BasicController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-basic-service;interface;ts-basic-service\src\main\java\fdse\microservice\service\BasicService.java;BasicService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-basic-service;class;ts-basic-service\src\main\java\fdse\microservice\service\BasicServiceImpl.java;BasicServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-basic-service;rest;fdse.microservice.controller.BasicController;fdse.microservice.controller.BasicController#home(HttpHeaders)@GetMapping:30
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-basic-service;rest;fdse.microservice.controller.BasicController;fdse.microservice.controller.BasicController#queryForStationId(String, HttpHeaders)@GetMapping:49
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-basic-service;rest;fdse.microservice.controller.BasicController;fdse.microservice.controller.BasicController#queryForTravel(Travel, HttpHeaders)@PostMapping:35
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-basic-service;rest;fdse.microservice.controller.BasicController;fdse.microservice.controller.BasicController#queryForTravels(List, HttpHeaders)@PostMapping:42

@@ -1,0 +1,15 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;class;ts-wait-order-service\src\main\java\waitorder\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;class;ts-wait-order-service\src\main\java\waitorder\controller\WaitListOrderController.java;WaitListOrderController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;class;ts-wait-order-service\src\main\java\waitorder\entity\WaitListOrder.java;WaitListOrder
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;Entity;ts-wait-order-service\src\main\java\waitorder\entity\WaitListOrder.java;WaitListOrder
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;class;ts-wait-order-service\src\main\java\waitorder\entity\WaitListOrderVO.java;WaitListOrderVO
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;interface;ts-wait-order-service\src\main\java\waitorder\repository\WaitListOrderRepository.java;WaitListOrderRepository
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;class;ts-wait-order-service\src\main\java\waitorder\service\Impl\WaitListOrderServiceImpl.java;WaitListOrderServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;interface;ts-wait-order-service\src\main\java\waitorder\service\WaitListOrderService.java;WaitListOrderService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;class;ts-wait-order-service\src\main\java\waitorder\utils\PollThread.java;PollThread
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;class;ts-wait-order-service\src\main\java\waitorder\WaitOrderApplication.java;WaitOrderApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;rest;waitorder.controller.WaitListOrderController;waitorder.controller.WaitListOrderController#createNewOrder(WaitListOrderVO, HttpHeaders)@PostMapping:33
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;rest;waitorder.controller.WaitListOrderController;waitorder.controller.WaitListOrderController#getAllOrders(HttpHeaders)@GetMapping:39
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;rest;waitorder.controller.WaitListOrderController;waitorder.controller.WaitListOrderController#getWaitListOrders(HttpHeaders)@GetMapping:45
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-wait-order-service;rest;waitorder.controller.WaitListOrderController;waitorder.controller.WaitListOrderController#home()@GetMapping:28

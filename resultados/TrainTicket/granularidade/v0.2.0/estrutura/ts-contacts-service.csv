@@ -1,0 +1,18 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;class;ts-contacts-service\src\main\java\contacts\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;class;ts-contacts-service\src\main\java\contacts\ContactsApplication.java;ContactsApplication
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;class;ts-contacts-service\src\main\java\contacts\controller\ContactsController.java;ContactsController
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;class;ts-contacts-service\src\main\java\contacts\entity\Contacts.java;Contacts
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;Document;ts-contacts-service\src\main\java\contacts\entity\Contacts.java;Contacts
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;class;ts-contacts-service\src\main\java\contacts\init\InitData.java;InitData
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;interface;ts-contacts-service\src\main\java\contacts\repository\ContactsRepository.java;ContactsRepository
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;interface;ts-contacts-service\src\main\java\contacts\service\ContactsService.java;ContactsService
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;class;ts-contacts-service\src\main\java\contacts\service\ContactsServiceImpl.java;ContactsServiceImpl
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;rest;contacts.controller.ContactsController;contacts.controller.ContactsController#createNewContacts(Contacts, HttpHeaders)@PostMapping:42
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;rest;contacts.controller.ContactsController;contacts.controller.ContactsController#createNewContactsAdmin(Contacts, HttpHeaders)@PostMapping:50
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;rest;contacts.controller.ContactsController;contacts.controller.ContactsController#deleteContacts(String, HttpHeaders)@DeleteMapping:59
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;rest;contacts.controller.ContactsController;contacts.controller.ContactsController#findContactsByAccountId(String, HttpHeaders)@GetMapping:73
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;rest;contacts.controller.ContactsController;contacts.controller.ContactsController#getAllContacts(HttpHeaders)@GetMapping:35
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;rest;contacts.controller.ContactsController;contacts.controller.ContactsController#getContactsByContactsId(String, HttpHeaders)@GetMapping:81
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;rest;contacts.controller.ContactsController;contacts.controller.ContactsController#home()@GetMapping:29
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-contacts-service;rest;contacts.controller.ContactsController;contacts.controller.ContactsController#modifyContacts(Contacts, HttpHeaders)@PutMapping:66

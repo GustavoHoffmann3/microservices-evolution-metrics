@@ -1,0 +1,7 @@
+﻿projeto;versao;commit;servico;arquivos;linhas;idade_dias
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;ts-order-service;10;1175;1166.7116602935382
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;ts-admin-order-service;5;400;1086.8063601273147
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;ts-avatar-service;3;119;486.81841435185186
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;ts-news-service;2;58;1670.5037503991061
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;ts-ticket-office-service;4;370;1351.654216966967
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;ts-voucher-service;1;167;1110.6832993734752

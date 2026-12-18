@@ -1,0 +1,9 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-verification-code-service;class;ts-verification-code-service\src\main\java\verifycode\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-verification-code-service;class;ts-verification-code-service\src\main\java\verifycode\controller\VerifyCodeController.java;VerifyCodeController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-verification-code-service;class;ts-verification-code-service\src\main\java\verifycode\service\impl\VerifyCodeServiceImpl.java;VerifyCodeServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-verification-code-service;interface;ts-verification-code-service\src\main\java\verifycode\service\VerifyCodeService.java;VerifyCodeService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-verification-code-service;class;ts-verification-code-service\src\main\java\verifycode\util\CookieUtil.java;CookieUtil
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-verification-code-service;class;ts-verification-code-service\src\main\java\verifycode\VerifyCodeApplication.java;VerifyCodeApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-verification-code-service;rest;verifycode.controller.VerifyCodeController;verifycode.controller.VerifyCodeController#imageCode(HttpHeaders, HttpServletRequest, HttpServletResponse)@GetMapping:29
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-verification-code-service;rest;verifycode.controller.VerifyCodeController;verifycode.controller.VerifyCodeController#verifyCode(String, HttpServletRequest, HttpServletResponse, HttpHeaders)@GetMapping:48

@@ -1,0 +1,15 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;class;ts-station-food-service\src\main\java\food\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;class;ts-station-food-service\src\main\java\food\controller\StationFoodController.java;StationFoodController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;class;ts-station-food-service\src\main\java\food\entity\StationFoodStore.java;StationFoodStore
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;Entity;ts-station-food-service\src\main\java\food\entity\StationFoodStore.java;StationFoodStore
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;class;ts-station-food-service\src\main\java\food\init\InitData.java;InitData
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;interface;ts-station-food-service\src\main\java\food\repository\StationFoodRepository.java;StationFoodRepository
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;interface;ts-station-food-service\src\main\java\food\service\StationFoodService.java;StationFoodService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;class;ts-station-food-service\src\main\java\food\service\StationFoodServiceImpl.java;StationFoodServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;class;ts-station-food-service\src\main\java\food\StationFoodApplication.java;StationFoodApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;rest;food.controller.StationFoodController;food.controller.StationFoodController#getAllFoodStores(HttpHeaders)@GetMapping:30
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;rest;food.controller.StationFoodController;food.controller.StationFoodController#getFoodListByStationFoodStoreId(String, HttpHeaders)@GetMapping:49
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;rest;food.controller.StationFoodController;food.controller.StationFoodController#getFoodStoresByStationNames(List)@PostMapping:44
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;rest;food.controller.StationFoodController;food.controller.StationFoodController#getFoodStoresOfStation(String, HttpHeaders)@GetMapping:37
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-station-food-service;rest;food.controller.StationFoodController;food.controller.StationFoodController#home()@GetMapping:24

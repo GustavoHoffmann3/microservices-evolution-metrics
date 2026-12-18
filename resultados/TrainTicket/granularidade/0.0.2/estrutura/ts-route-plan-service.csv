@@ -1,0 +1,19 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\config\SecurityConfig.java;SecurityConfig
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\controller\RoutePlanController.java;RoutePlanController
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\entity\Route.java;Route
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\entity\RoutePlanInfo.java;RoutePlanInfo
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\entity\RoutePlanResultUnit.java;RoutePlanResultUnit
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\entity\Trip.java;Trip
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\entity\TripAllDetail.java;TripAllDetail
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\entity\TripAllDetailInfo.java;TripAllDetailInfo
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\entity\TripId.java;TripId
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\entity\TripInfo.java;TripInfo
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\entity\TripResponse.java;TripResponse
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\RoutePlanApplication.java;RoutePlanApplication
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;interface;ts-route-plan-service\src\main\java\plan\service\RoutePlanService.java;RoutePlanService
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\service\RoutePlanServiceImpl.java;RoutePlanServiceImpl
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;rest;plan.controller.RoutePlanController;plan.controller.RoutePlanController#getCheapestRoutes(RoutePlanInfo, HttpHeaders)@PostMapping:25
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;rest;plan.controller.RoutePlanController;plan.controller.RoutePlanController#getMinStopStations(RoutePlanInfo, HttpHeaders)@PostMapping:39
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;rest;plan.controller.RoutePlanController;plan.controller.RoutePlanController#getQuickestRoutes(RoutePlanInfo, HttpHeaders)@PostMapping:32
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-route-plan-service;rest;plan.controller.RoutePlanController;plan.controller.RoutePlanController#home()@GetMapping:20

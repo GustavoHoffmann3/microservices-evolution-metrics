@@ -1,0 +1,15 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\controller\ExecuteControlller.java;ExecuteControlller
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\domain\GetOrderByIdInfo.java;GetOrderByIdInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\domain\GetOrderResult.java;GetOrderResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\domain\ModifyOrderStatusInfo.java;ModifyOrderStatusInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\domain\ModifyOrderStatusResult.java;ModifyOrderStatusResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\domain\Order.java;Order
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\domain\TicketExecuteInfo.java;TicketExecuteInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\domain\TicketExecuteResult.java;TicketExecuteResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\ExecuteApplication.java;ExecuteApplication
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;interface;ts-execute-service\src\main\java\execute\serivce\ExecuteService.java;ExecuteService
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\serivce\ExecuteServiceImpl.java;ExecuteServiceImpl
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;rest;execute.controller.ExecuteControlller;execute.controller.ExecuteControlller#collectTicket(TicketExecuteInfo, HttpHeaders)@RequestMapping:29
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;rest;execute.controller.ExecuteControlller;execute.controller.ExecuteControlller#executeTicket(TicketExecuteInfo, HttpHeaders)@RequestMapping:22
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-execute-service;rest;execute.controller.ExecuteControlller;execute.controller.ExecuteControlller#home(HttpHeaders)@RequestMapping:16

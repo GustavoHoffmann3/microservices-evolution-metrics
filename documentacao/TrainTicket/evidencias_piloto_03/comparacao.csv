@@ -1,0 +1,16 @@
+﻿projeto;tabela;itens;igual;delta_min;delta_max
+TrainTicket;produção Git;517;True;;
+TrainTicket;funcional;94;True;;
+TrainTicket;funcional_normalizado;94;True;;
+TrainTicket;arquitetural;94;True;;
+TrainTicket;completo;94;True;;
+TrainTicket;assincrono;0;True;;
+TrainTicket;sincrono_assincrono;94;True;;
+TrainTicket;com_dashboard;132;True;;
+TrainTicket;java/metricas_por_servico;37;True;;
+TrainTicket;java/Code Age;37;;15.100671296296241;15.100671296296468
+TrainTicket;java/metricas_por_versao;1;True;;
+TrainTicket;java/metricas_por_classe;619;True;;
+TrainTicket;multilingue/metricas_por_servico;41;True;;
+TrainTicket;multilingue/Code Age;41;;15.100671296296241;15.100671296296468
+TrainTicket;multilingue/metricas_por_versao;1;True;;

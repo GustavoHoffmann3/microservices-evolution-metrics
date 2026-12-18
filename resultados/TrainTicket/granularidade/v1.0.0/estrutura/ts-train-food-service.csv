@@ -1,0 +1,13 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-food-service;class;ts-train-food-service\src\main\java\trainFood\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-food-service;class;ts-train-food-service\src\main\java\trainFood\controller\TrainFoodController.java;TrainFoodController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-food-service;class;ts-train-food-service\src\main\java\trainFood\entity\TrainFood.java;TrainFood
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-food-service;Entity;ts-train-food-service\src\main\java\trainFood\entity\TrainFood.java;TrainFood
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-food-service;class;ts-train-food-service\src\main\java\trainFood\init\InitData.java;InitData
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-food-service;interface;ts-train-food-service\src\main\java\trainFood\repository\TrainFoodRepository.java;TrainFoodRepository
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-food-service;interface;ts-train-food-service\src\main\java\trainFood\service\TrainFoodService.java;TrainFoodService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-food-service;class;ts-train-food-service\src\main\java\trainFood\service\TrainFoodServiceImpl.java;TrainFoodServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-food-service;class;ts-train-food-service\src\main\java\trainFood\TrainFoodApplication.java;TrainFoodApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-food-service;rest;trainFood.controller.TrainFoodController;trainFood.controller.TrainFoodController#getAllTrainFood(HttpHeaders)@GetMapping:28
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-food-service;rest;trainFood.controller.TrainFoodController;trainFood.controller.TrainFoodController#getTrainFoodOfTrip(String, HttpHeaders)@GetMapping:35
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-train-food-service;rest;trainFood.controller.TrainFoodController;trainFood.controller.TrainFoodController#home()@GetMapping:22

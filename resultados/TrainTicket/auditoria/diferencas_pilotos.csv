@@ -1,0 +1,1359 @@
+﻿projeto;piloto;tabela;chave;coluna;anterior;atual
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|HEAD|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;arquitetural|v1.0.0|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|HEAD|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;assincrono|v1.0.0|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Betweenness Centrality;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Betweenness Centrality;categoria;;Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Betweenness Centrality;commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Betweenness Centrality;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Betweenness Centrality;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Betweenness Centrality;metrica;;Betweenness Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Betweenness Centrality;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Betweenness Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Betweenness Centrality;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Betweenness Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Betweenness Centrality;versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Closeness Centrality;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Closeness Centrality;categoria;;Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Closeness Centrality;commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Closeness Centrality;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Closeness Centrality;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Closeness Centrality;metrica;;Closeness Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Closeness Centrality;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Closeness Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Closeness Centrality;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Closeness Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Closeness Centrality;versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Cyclic Dependency (contagem de ciclos);analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Cyclic Dependency (contagem de ciclos);categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Cyclic Dependency (contagem de ciclos);commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Cyclic Dependency (contagem de ciclos);elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Cyclic Dependency (contagem de ciclos);escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Cyclic Dependency (contagem de ciclos);metrica;;Cyclic Dependency (contagem de ciclos)
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Cyclic Dependency (contagem de ciclos);nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Cyclic Dependency (contagem de ciclos);observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Cyclic Dependency (contagem de ciclos);projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Cyclic Dependency (contagem de ciclos);situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Cyclic Dependency (contagem de ciclos);versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Degree Centrality;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Degree Centrality;categoria;;Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Degree Centrality;commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Degree Centrality;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Degree Centrality;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Degree Centrality;metrica;;Degree Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Degree Centrality;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Degree Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Degree Centrality;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Degree Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Degree Centrality;versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Eigenvector Centrality;analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Eigenvector Centrality;ausentes;;ts-admin-basic-info-service|ts-admin-order-service|ts-admin-route-service|ts-admin-travel-service|ts-admin-user-service|ts-assurance-service|ts-auth-service|ts-avatar-service|ts-basic-service|ts-cancel-service|ts-config-service|ts-consign-price-service|ts-consign-service|ts-contacts-service|ts-delivery-service|ts-execute-service|ts-food-delivery-service|ts-food-service|ts-gateway-service|ts-inside-payment-service|ts-news-service|ts-notification-service|ts-order-other-service|ts-order-service|ts-payment-service|ts-preserve-other-service|ts-preserve-service|ts-price-service|ts-rebook-service|ts-route-plan-service|ts-route-service|ts-seat-service|ts-security-service|ts-station-food-service|ts-station-service|ts-ticket-office-service|ts-train-food-service|ts-train-service|ts-travel-plan-service|ts-travel-service|ts-travel2-service|ts-ui-dashboard|ts-user-service|ts-verification-code-service|ts-voucher-service|ts-wait-order-service
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Eigenvector Centrality;categoria;;Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Eigenvector Centrality;commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Eigenvector Centrality;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Eigenvector Centrality;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Eigenvector Centrality;metrica;;Eigenvector Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Eigenvector Centrality;nao_analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Eigenvector Centrality;observacao;;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Eigenvector Centrality;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Eigenvector Centrality;situacao;;Não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Eigenvector Centrality;versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Hub-Like Dependency;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Hub-Like Dependency;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Hub-Like Dependency;commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Hub-Like Dependency;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Hub-Like Dependency;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Hub-Like Dependency;metrica;;Hub-Like Dependency
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Hub-Like Dependency;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Hub-Like Dependency;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Hub-Like Dependency;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Hub-Like Dependency;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Hub-Like Dependency;versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|In-Degree Centrality;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|In-Degree Centrality;categoria;;Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|In-Degree Centrality;commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|In-Degree Centrality;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|In-Degree Centrality;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|In-Degree Centrality;metrica;;In-Degree Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|In-Degree Centrality;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|In-Degree Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|In-Degree Centrality;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|In-Degree Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|In-Degree Centrality;versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Largest Strongly Connected Component;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Largest Strongly Connected Component;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Largest Strongly Connected Component;commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Largest Strongly Connected Component;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Largest Strongly Connected Component;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Largest Strongly Connected Component;metrica;;Largest Strongly Connected Component
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Largest Strongly Connected Component;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Largest Strongly Connected Component;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Largest Strongly Connected Component;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Largest Strongly Connected Component;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Largest Strongly Connected Component;versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Non-trivial Strongly Connected Components;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Non-trivial Strongly Connected Components;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Non-trivial Strongly Connected Components;commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Non-trivial Strongly Connected Components;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Non-trivial Strongly Connected Components;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Non-trivial Strongly Connected Components;metrica;;Non-trivial Strongly Connected Components
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Non-trivial Strongly Connected Components;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Non-trivial Strongly Connected Components;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Non-trivial Strongly Connected Components;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Non-trivial Strongly Connected Components;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Non-trivial Strongly Connected Components;versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Out-Degree Centrality;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Out-Degree Centrality;categoria;;Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Out-Degree Centrality;commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Out-Degree Centrality;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Out-Degree Centrality;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Out-Degree Centrality;metrica;;Out-Degree Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Out-Degree Centrality;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Out-Degree Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Out-Degree Centrality;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Out-Degree Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Out-Degree Centrality;versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Percentage of Services in Cycles;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Percentage of Services in Cycles;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Percentage of Services in Cycles;commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Percentage of Services in Cycles;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Percentage of Services in Cycles;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Percentage of Services in Cycles;metrica;;Percentage of Services in Cycles
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Percentage of Services in Cycles;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Percentage of Services in Cycles;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Percentage of Services in Cycles;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Percentage of Services in Cycles;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Percentage of Services in Cycles;versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Propagation Cost;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Propagation Cost;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Propagation Cost;commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Propagation Cost;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Propagation Cost;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Propagation Cost;metrica;;Propagation Cost
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Propagation Cost;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Propagation Cost;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Propagation Cost;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Propagation Cost;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Propagation Cost;versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Services in Cycles;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Services in Cycles;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Services in Cycles;commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Services in Cycles;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Services in Cycles;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Services in Cycles;metrica;;Services in Cycles
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Services in Cycles;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Services in Cycles;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Services in Cycles;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Services in Cycles;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Services in Cycles;versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Unstable Dependency;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Unstable Dependency;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Unstable Dependency;commit;;313886e99befb94be6cd45f085c98e0019f59829
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Unstable Dependency;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Unstable Dependency;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Unstable Dependency;metrica;;Unstable Dependency
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Unstable Dependency;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Unstable Dependency;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Unstable Dependency;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Unstable Dependency;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|HEAD|Unstable Dependency;versao;;HEAD
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;categoria;;Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;metrica;;Betweenness Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Closeness Centrality;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Closeness Centrality;categoria;;Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Closeness Centrality;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Closeness Centrality;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Closeness Centrality;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Closeness Centrality;metrica;;Closeness Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Closeness Centrality;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Closeness Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Closeness Centrality;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Closeness Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Closeness Centrality;versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);metrica;;Cyclic Dependency (contagem de ciclos)
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Degree Centrality;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Degree Centrality;categoria;;Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Degree Centrality;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Degree Centrality;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Degree Centrality;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Degree Centrality;metrica;;Degree Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Degree Centrality;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Degree Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Degree Centrality;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Degree Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Degree Centrality;versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;ausentes;;ts-admin-basic-info-service|ts-admin-order-service|ts-admin-route-service|ts-admin-travel-service|ts-admin-user-service|ts-assurance-service|ts-auth-service|ts-avatar-service|ts-basic-service|ts-cancel-service|ts-config-service|ts-consign-price-service|ts-consign-service|ts-contacts-service|ts-delivery-service|ts-execute-service|ts-food-delivery-service|ts-food-service|ts-gateway-service|ts-inside-payment-service|ts-news-service|ts-notification-service|ts-order-other-service|ts-order-service|ts-payment-service|ts-preserve-other-service|ts-preserve-service|ts-price-service|ts-rebook-service|ts-route-plan-service|ts-route-service|ts-seat-service|ts-security-service|ts-station-food-service|ts-station-service|ts-ticket-office-service|ts-train-food-service|ts-train-service|ts-travel-plan-service|ts-travel-service|ts-travel2-service|ts-ui-dashboard|ts-user-service|ts-verification-code-service|ts-voucher-service|ts-wait-order-service
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;categoria;;Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;metrica;;Eigenvector Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;nao_analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;observacao;;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;situacao;;Não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;metrica;;Hub-Like Dependency
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;categoria;;Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;metrica;;In-Degree Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;metrica;;Largest Strongly Connected Component
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;metrica;;Non-trivial Strongly Connected Components
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;categoria;;Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;metrica;;Out-Degree Centrality
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;metrica;;Percentage of Services in Cycles
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Propagation Cost;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Propagation Cost;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Propagation Cost;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Propagation Cost;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Propagation Cost;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Propagation Cost;metrica;;Propagation Cost
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Propagation Cost;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Propagation Cost;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Propagation Cost;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Propagation Cost;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Propagation Cost;versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Services in Cycles;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Services in Cycles;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Services in Cycles;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Services in Cycles;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Services in Cycles;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Services in Cycles;metrica;;Services in Cycles
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Services in Cycles;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Services in Cycles;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Services in Cycles;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Services in Cycles;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Services in Cycles;versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Unstable Dependency;analisados;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Unstable Dependency;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Unstable Dependency;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Unstable Dependency;elegiveis;;46
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Unstable Dependency;escopo;;com_dashboard
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Unstable Dependency;metrica;;Unstable Dependency
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Unstable Dependency;nao_analisados;;0
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Unstable Dependency;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Unstable Dependency;projeto;;TrainTicket
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Unstable Dependency;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;com_dashboard|v1.0.0|Unstable Dependency;versao;;v1.0.0
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|HEAD|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;completo|v1.0.0|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|HEAD|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional|v1.0.0|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|HEAD|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;funcional_normalizado|v1.0.0|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|Change Coupling;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|Change Frequency;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|Change Set Size;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|Code Churn;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|Cross-Service Changes;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|God Service;analisados;0;41
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|God Service;ausentes;ts-admin-basic-info-service|ts-admin-order-service|ts-admin-route-service|ts-admin-travel-service|ts-admin-user-service|ts-assurance-service|ts-auth-service|ts-basic-service|ts-cancel-service|ts-config-service|ts-consign-price-service|ts-consign-service|ts-contacts-service|ts-delivery-service|ts-execute-service|ts-food-delivery-service|ts-food-service|ts-gateway-service|ts-inside-payment-service|ts-notification-service|ts-order-other-service|ts-order-service|ts-payment-service|ts-preserve-other-service|ts-preserve-service|ts-price-service|ts-rebook-service|ts-route-plan-service|ts-route-service|ts-seat-service|ts-security-service|ts-station-food-service|ts-station-service|ts-train-food-service|ts-train-service|ts-travel-plan-service|ts-travel-service|ts-travel2-service|ts-user-service|ts-verification-code-service|ts-wait-order-service;
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|God Service;nao_analisados;41;0
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|God Service;observacao;travel: 10 classes nomeadas, 9 class CK. Quartis bloqueados;candidatos
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|God Service;situacao;Inconclusiva;Extraída parcialmente
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|Nano Service;analisados;0;41
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|Nano Service;ausentes;ts-admin-basic-info-service|ts-admin-order-service|ts-admin-route-service|ts-admin-travel-service|ts-admin-user-service|ts-assurance-service|ts-auth-service|ts-basic-service|ts-cancel-service|ts-config-service|ts-consign-price-service|ts-consign-service|ts-contacts-service|ts-delivery-service|ts-execute-service|ts-food-delivery-service|ts-food-service|ts-gateway-service|ts-inside-payment-service|ts-notification-service|ts-order-other-service|ts-order-service|ts-payment-service|ts-preserve-other-service|ts-preserve-service|ts-price-service|ts-rebook-service|ts-route-plan-service|ts-route-service|ts-seat-service|ts-security-service|ts-station-food-service|ts-station-service|ts-train-food-service|ts-train-service|ts-travel-plan-service|ts-travel-service|ts-travel2-service|ts-user-service|ts-verification-code-service|ts-wait-order-service;
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|Nano Service;nao_analisados;41;0
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|Nano Service;observacao;travel: 10 classes nomeadas, 9 class CK. Quartis bloqueados;candidatos
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|Nano Service;situacao;Inconclusiva;Extraída parcialmente
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|Number of Commits;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|Number of Contributors;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;java|HEAD|Service Growth Rate;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;java|v1.0.0|God Service;analisados;0;41
+TrainTicket;piloto_01/reexecucao;cobertura;java|v1.0.0|God Service;ausentes;ts-admin-basic-info-service|ts-admin-order-service|ts-admin-route-service|ts-admin-travel-service|ts-admin-user-service|ts-assurance-service|ts-auth-service|ts-basic-service|ts-cancel-service|ts-config-service|ts-consign-price-service|ts-consign-service|ts-contacts-service|ts-delivery-service|ts-execute-service|ts-food-delivery-service|ts-food-service|ts-gateway-service|ts-inside-payment-service|ts-notification-service|ts-order-other-service|ts-order-service|ts-payment-service|ts-preserve-other-service|ts-preserve-service|ts-price-service|ts-rebook-service|ts-route-plan-service|ts-route-service|ts-seat-service|ts-security-service|ts-station-food-service|ts-station-service|ts-train-food-service|ts-train-service|ts-travel-plan-service|ts-travel-service|ts-travel2-service|ts-user-service|ts-verification-code-service|ts-wait-order-service;
+TrainTicket;piloto_01/reexecucao;cobertura;java|v1.0.0|God Service;nao_analisados;41;0
+TrainTicket;piloto_01/reexecucao;cobertura;java|v1.0.0|God Service;observacao;travel: 10 classes nomeadas, 9 class CK. Quartis bloqueados;candidatos
+TrainTicket;piloto_01/reexecucao;cobertura;java|v1.0.0|God Service;situacao;Inconclusiva;Extraída parcialmente
+TrainTicket;piloto_01/reexecucao;cobertura;java|v1.0.0|Nano Service;analisados;0;41
+TrainTicket;piloto_01/reexecucao;cobertura;java|v1.0.0|Nano Service;ausentes;ts-admin-basic-info-service|ts-admin-order-service|ts-admin-route-service|ts-admin-travel-service|ts-admin-user-service|ts-assurance-service|ts-auth-service|ts-basic-service|ts-cancel-service|ts-config-service|ts-consign-price-service|ts-consign-service|ts-contacts-service|ts-delivery-service|ts-execute-service|ts-food-delivery-service|ts-food-service|ts-gateway-service|ts-inside-payment-service|ts-notification-service|ts-order-other-service|ts-order-service|ts-payment-service|ts-preserve-other-service|ts-preserve-service|ts-price-service|ts-rebook-service|ts-route-plan-service|ts-route-service|ts-seat-service|ts-security-service|ts-station-food-service|ts-station-service|ts-train-food-service|ts-train-service|ts-travel-plan-service|ts-travel-service|ts-travel2-service|ts-user-service|ts-verification-code-service|ts-wait-order-service;
+TrainTicket;piloto_01/reexecucao;cobertura;java|v1.0.0|Nano Service;nao_analisados;41;0
+TrainTicket;piloto_01/reexecucao;cobertura;java|v1.0.0|Nano Service;observacao;travel: 10 classes nomeadas, 9 class CK. Quartis bloqueados;candidatos
+TrainTicket;piloto_01/reexecucao;cobertura;java|v1.0.0|Nano Service;situacao;Inconclusiva;Extraída parcialmente
+TrainTicket;piloto_01/reexecucao;cobertura;multilingue|HEAD|Change Coupling;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;multilingue|HEAD|Change Frequency;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;multilingue|HEAD|Change Set Size;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;multilingue|HEAD|Code Churn;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;multilingue|HEAD|Cross-Service Changes;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;multilingue|HEAD|Number of Commits;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;multilingue|HEAD|Number of Contributors;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;multilingue|HEAD|Service Growth Rate;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_01/reexecucao;cobertura;outros frameworks|HEAD|WSIC (Weighted Service Interface Count);analisados;4;0
+TrainTicket;piloto_01/reexecucao;cobertura;outros frameworks|HEAD|WSIC (Weighted Service Interface Count);ausentes;;ts-avatar-service|ts-news-service|ts-ticket-office-service|ts-voucher-service
+TrainTicket;piloto_01/reexecucao;cobertura;outros frameworks|HEAD|WSIC (Weighted Service Interface Count);nao_analisados;0;4
+TrainTicket;piloto_01/reexecucao;cobertura;outros frameworks|HEAD|WSIC (Weighted Service Interface Count);situacao;Extraída parcialmente;Inconclusiva
+TrainTicket;piloto_01/reexecucao;cobertura;outros frameworks|v1.0.0|WSIC (Weighted Service Interface Count);analisados;4;0
+TrainTicket;piloto_01/reexecucao;cobertura;outros frameworks|v1.0.0|WSIC (Weighted Service Interface Count);ausentes;;ts-avatar-service|ts-news-service|ts-ticket-office-service|ts-voucher-service
+TrainTicket;piloto_01/reexecucao;cobertura;outros frameworks|v1.0.0|WSIC (Weighted Service Interface Count);nao_analisados;0;4
+TrainTicket;piloto_01/reexecucao;cobertura;outros frameworks|v1.0.0|WSIC (Weighted Service Interface Count);situacao;Extraída parcialmente;Inconclusiva
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|HEAD|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_01/reexecucao;cobertura;sincrono_assincrono|v1.0.0|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_01/reexecucao;cobertura;temporal|HEAD|Centrality Change Proneness (CCP);observacao;Requer série e validação independente;Consultar ccp.csv por modelo
+TrainTicket;piloto_01/reexecucao;cobertura;temporal|HEAD|Centrality Change Proneness (CCP);situacao;Pendente;Inconclusiva
+TrainTicket;piloto_01/reexecucao;cobertura;temporal|v1.0.0|Centrality Change Proneness (CCP);observacao;Requer série e validação independente;Consultar ccp.csv por modelo
+TrainTicket;piloto_01/reexecucao;cobertura;temporal|v1.0.0|Centrality Change Proneness (CCP);situacao;Pendente;Inconclusiva
+TrainTicket;piloto_01/reexecucao;cobertura;todos|HEAD|Cross-Service Data Access;observacao;Triagem estática, consultar persistencia.csv;Triagem de padrões estáticos
+TrainTicket;piloto_01/reexecucao;cobertura;todos|HEAD|Shared Database;observacao;Triagem estática, consultar persistencia.csv;Perfis estáticos, verificar persistencia.csv
+TrainTicket;piloto_01/reexecucao;cobertura;todos|HEAD|Shared Database;situacao;Extraída parcialmente;Inconclusiva
+TrainTicket;piloto_01/reexecucao;cobertura;todos|HEAD|Shared Persistence;observacao;Triagem estática, consultar persistencia.csv;Triagem de padrões estáticos
+TrainTicket;piloto_01/reexecucao;cobertura;todos|v1.0.0|Cross-Service Data Access;observacao;Triagem estática, consultar persistencia.csv;Triagem de padrões estáticos
+TrainTicket;piloto_01/reexecucao;cobertura;todos|v1.0.0|Shared Database;observacao;Triagem estática, consultar persistencia.csv;Perfis estáticos, verificar persistencia.csv
+TrainTicket;piloto_01/reexecucao;cobertura;todos|v1.0.0|Shared Database;situacao;Extraída parcialmente;Inconclusiva
+TrainTicket;piloto_01/reexecucao;cobertura;todos|v1.0.0|Shared Persistence;observacao;Triagem estática, consultar persistencia.csv;Triagem de padrões estáticos
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v0.2.1|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;arquitetural|v1.0.0|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v0.2.1|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;assincrono|v1.0.0|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Betweenness Centrality;analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Betweenness Centrality;categoria;;Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Betweenness Centrality;commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Betweenness Centrality;elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Betweenness Centrality;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Betweenness Centrality;metrica;;Betweenness Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Betweenness Centrality;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Betweenness Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Betweenness Centrality;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Betweenness Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Betweenness Centrality;versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Closeness Centrality;analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Closeness Centrality;categoria;;Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Closeness Centrality;commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Closeness Centrality;elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Closeness Centrality;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Closeness Centrality;metrica;;Closeness Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Closeness Centrality;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Closeness Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Closeness Centrality;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Closeness Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Closeness Centrality;versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Cyclic Dependency (contagem de ciclos);analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Cyclic Dependency (contagem de ciclos);categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Cyclic Dependency (contagem de ciclos);commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Cyclic Dependency (contagem de ciclos);elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Cyclic Dependency (contagem de ciclos);escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Cyclic Dependency (contagem de ciclos);metrica;;Cyclic Dependency (contagem de ciclos)
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Cyclic Dependency (contagem de ciclos);nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Cyclic Dependency (contagem de ciclos);observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Cyclic Dependency (contagem de ciclos);projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Cyclic Dependency (contagem de ciclos);situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Cyclic Dependency (contagem de ciclos);versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Degree Centrality;analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Degree Centrality;categoria;;Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Degree Centrality;commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Degree Centrality;elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Degree Centrality;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Degree Centrality;metrica;;Degree Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Degree Centrality;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Degree Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Degree Centrality;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Degree Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Degree Centrality;versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Eigenvector Centrality;analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Eigenvector Centrality;ausentes;;ts-admin-basic-info-service|ts-admin-order-service|ts-admin-route-service|ts-admin-travel-service|ts-admin-user-service|ts-assurance-service|ts-auth-service|ts-avatar-service|ts-basic-service|ts-cancel-service|ts-config-service|ts-consign-price-service|ts-consign-service|ts-contacts-service|ts-delivery-service|ts-execute-service|ts-food-map-service|ts-food-service|ts-inside-payment-service|ts-news-service|ts-notification-service|ts-order-other-service|ts-order-service|ts-payment-service|ts-preserve-other-service|ts-preserve-service|ts-price-service|ts-rebook-service|ts-route-plan-service|ts-route-service|ts-seat-service|ts-security-service|ts-station-service|ts-ticket-office-service|ts-ticketinfo-service|ts-train-service|ts-travel-plan-service|ts-travel-service|ts-travel2-service|ts-ui-dashboard|ts-user-service|ts-verification-code-service|ts-voucher-service
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Eigenvector Centrality;categoria;;Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Eigenvector Centrality;commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Eigenvector Centrality;elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Eigenvector Centrality;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Eigenvector Centrality;metrica;;Eigenvector Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Eigenvector Centrality;nao_analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Eigenvector Centrality;observacao;;não aplicável
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Eigenvector Centrality;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Eigenvector Centrality;situacao;;Não aplicável
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Eigenvector Centrality;versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Hub-Like Dependency;analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Hub-Like Dependency;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Hub-Like Dependency;commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Hub-Like Dependency;elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Hub-Like Dependency;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Hub-Like Dependency;metrica;;Hub-Like Dependency
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Hub-Like Dependency;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Hub-Like Dependency;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Hub-Like Dependency;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Hub-Like Dependency;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Hub-Like Dependency;versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|In-Degree Centrality;analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|In-Degree Centrality;categoria;;Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|In-Degree Centrality;commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|In-Degree Centrality;elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|In-Degree Centrality;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|In-Degree Centrality;metrica;;In-Degree Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|In-Degree Centrality;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|In-Degree Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|In-Degree Centrality;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|In-Degree Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|In-Degree Centrality;versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Largest Strongly Connected Component;analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Largest Strongly Connected Component;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Largest Strongly Connected Component;commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Largest Strongly Connected Component;elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Largest Strongly Connected Component;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Largest Strongly Connected Component;metrica;;Largest Strongly Connected Component
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Largest Strongly Connected Component;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Largest Strongly Connected Component;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Largest Strongly Connected Component;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Largest Strongly Connected Component;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Largest Strongly Connected Component;versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Non-trivial Strongly Connected Components;analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Non-trivial Strongly Connected Components;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Non-trivial Strongly Connected Components;commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Non-trivial Strongly Connected Components;elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Non-trivial Strongly Connected Components;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Non-trivial Strongly Connected Components;metrica;;Non-trivial Strongly Connected Components
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Non-trivial Strongly Connected Components;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Non-trivial Strongly Connected Components;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Non-trivial Strongly Connected Components;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Non-trivial Strongly Connected Components;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Non-trivial Strongly Connected Components;versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Out-Degree Centrality;analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Out-Degree Centrality;categoria;;Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Out-Degree Centrality;commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Out-Degree Centrality;elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Out-Degree Centrality;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Out-Degree Centrality;metrica;;Out-Degree Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Out-Degree Centrality;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Out-Degree Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Out-Degree Centrality;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Out-Degree Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Out-Degree Centrality;versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Percentage of Services in Cycles;analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Percentage of Services in Cycles;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Percentage of Services in Cycles;commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Percentage of Services in Cycles;elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Percentage of Services in Cycles;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Percentage of Services in Cycles;metrica;;Percentage of Services in Cycles
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Percentage of Services in Cycles;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Percentage of Services in Cycles;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Percentage of Services in Cycles;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Percentage of Services in Cycles;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Percentage of Services in Cycles;versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Propagation Cost;analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Propagation Cost;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Propagation Cost;commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Propagation Cost;elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Propagation Cost;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Propagation Cost;metrica;;Propagation Cost
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Propagation Cost;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Propagation Cost;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Propagation Cost;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Propagation Cost;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Propagation Cost;versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Services in Cycles;analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Services in Cycles;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Services in Cycles;commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Services in Cycles;elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Services in Cycles;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Services in Cycles;metrica;;Services in Cycles
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Services in Cycles;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Services in Cycles;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Services in Cycles;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Services in Cycles;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Services in Cycles;versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Unstable Dependency;analisados;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Unstable Dependency;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Unstable Dependency;commit;;350f62000e6658e0e543730580c599d8558253e7
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Unstable Dependency;elegiveis;;43
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Unstable Dependency;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Unstable Dependency;metrica;;Unstable Dependency
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Unstable Dependency;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Unstable Dependency;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Unstable Dependency;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Unstable Dependency;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v0.2.1|Unstable Dependency;versao;;v0.2.1
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;categoria;;Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;metrica;;Betweenness Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Betweenness Centrality;versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Closeness Centrality;analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Closeness Centrality;categoria;;Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Closeness Centrality;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Closeness Centrality;elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Closeness Centrality;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Closeness Centrality;metrica;;Closeness Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Closeness Centrality;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Closeness Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Closeness Centrality;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Closeness Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Closeness Centrality;versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);metrica;;Cyclic Dependency (contagem de ciclos)
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Cyclic Dependency (contagem de ciclos);versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Degree Centrality;analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Degree Centrality;categoria;;Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Degree Centrality;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Degree Centrality;elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Degree Centrality;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Degree Centrality;metrica;;Degree Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Degree Centrality;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Degree Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Degree Centrality;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Degree Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Degree Centrality;versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;ausentes;;ts-admin-basic-info-service|ts-admin-order-service|ts-admin-route-service|ts-admin-travel-service|ts-admin-user-service|ts-assurance-service|ts-auth-service|ts-avatar-service|ts-basic-service|ts-cancel-service|ts-config-service|ts-consign-price-service|ts-consign-service|ts-contacts-service|ts-delivery-service|ts-execute-service|ts-food-delivery-service|ts-food-service|ts-gateway-service|ts-inside-payment-service|ts-news-service|ts-notification-service|ts-order-other-service|ts-order-service|ts-payment-service|ts-preserve-other-service|ts-preserve-service|ts-price-service|ts-rebook-service|ts-route-plan-service|ts-route-service|ts-seat-service|ts-security-service|ts-station-food-service|ts-station-service|ts-ticket-office-service|ts-train-food-service|ts-train-service|ts-travel-plan-service|ts-travel-service|ts-travel2-service|ts-ui-dashboard|ts-user-service|ts-verification-code-service|ts-voucher-service|ts-wait-order-service
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;categoria;;Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;metrica;;Eigenvector Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;nao_analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;observacao;;não aplicável
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;situacao;;Não aplicável
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Eigenvector Centrality;versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;metrica;;Hub-Like Dependency
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Hub-Like Dependency;versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;categoria;;Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;metrica;;In-Degree Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|In-Degree Centrality;versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;metrica;;Largest Strongly Connected Component
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Largest Strongly Connected Component;versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;metrica;;Non-trivial Strongly Connected Components
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Non-trivial Strongly Connected Components;versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;categoria;;Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;metrica;;Out-Degree Centrality
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Out-Degree Centrality;versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;metrica;;Percentage of Services in Cycles
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Percentage of Services in Cycles;versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Propagation Cost;analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Propagation Cost;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Propagation Cost;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Propagation Cost;elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Propagation Cost;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Propagation Cost;metrica;;Propagation Cost
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Propagation Cost;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Propagation Cost;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Propagation Cost;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Propagation Cost;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Propagation Cost;versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Services in Cycles;analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Services in Cycles;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Services in Cycles;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Services in Cycles;elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Services in Cycles;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Services in Cycles;metrica;;Services in Cycles
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Services in Cycles;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Services in Cycles;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Services in Cycles;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Services in Cycles;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Services in Cycles;versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Unstable Dependency;analisados;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Unstable Dependency;categoria;;Arquitetura e independência de dados
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Unstable Dependency;commit;;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Unstable Dependency;elegiveis;;46
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Unstable Dependency;escopo;;com_dashboard
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Unstable Dependency;metrica;;Unstable Dependency
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Unstable Dependency;nao_analisados;;0
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Unstable Dependency;observacao;;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Unstable Dependency;projeto;;TrainTicket
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Unstable Dependency;situacao;;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;com_dashboard|v1.0.0|Unstable Dependency;versao;;v1.0.0
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v0.2.1|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;completo|v1.0.0|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v0.2.1|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional|v1.0.0|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v0.2.1|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;funcional_normalizado|v1.0.0|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;java|v1.0.0|Change Coupling;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;java|v1.0.0|Change Frequency;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;java|v1.0.0|Change Set Size;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;java|v1.0.0|Code Churn;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;java|v1.0.0|Cross-Service Changes;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;java|v1.0.0|Number of Commits;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;java|v1.0.0|Number of Contributors;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;java|v1.0.0|Service Growth Rate;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;multilingue|v1.0.0|Change Coupling;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;multilingue|v1.0.0|Change Frequency;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;multilingue|v1.0.0|Change Set Size;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;multilingue|v1.0.0|Code Churn;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;multilingue|v1.0.0|Cross-Service Changes;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;multilingue|v1.0.0|Number of Commits;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;multilingue|v1.0.0|Number of Contributors;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;multilingue|v1.0.0|Service Growth Rate;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v0.2.1|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Betweenness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Betweenness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Closeness Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Closeness Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Cyclic Dependency (contagem de ciclos);observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Cyclic Dependency (contagem de ciclos);situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Eigenvector Centrality;observacao;Sem conexão forte;não aplicável
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Hub-Like Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Hub-Like Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|In-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|In-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Largest Strongly Connected Component;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Largest Strongly Connected Component;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Non-trivial Strongly Connected Components;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Non-trivial Strongly Connected Components;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Out-Degree Centrality;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Out-Degree Centrality;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Percentage of Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Percentage of Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Propagation Cost;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Propagation Cost;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Services in Cycles;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Services in Cycles;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Unstable Dependency;observacao;grafo parcial, sem validação de cobertura;Grafo revisto, completude pendente
+TrainTicket;piloto_02;cobertura;sincrono_assincrono|v1.0.0|Unstable Dependency;situacao;Extraída parcialmente;Extraída, aguardando validação
+TrainTicket;piloto_02;cobertura;temporal|v0.2.1|Centrality Change Proneness (CCP);observacao;Requer série e validação independente;Consultar ccp.csv por modelo
+TrainTicket;piloto_02;cobertura;temporal|v0.2.1|Centrality Change Proneness (CCP);situacao;Pendente;Inconclusiva
+TrainTicket;piloto_02;cobertura;temporal|v1.0.0|Centrality Change Proneness (CCP);observacao;Requer série e validação independente;Consultar ccp.csv por modelo
+TrainTicket;piloto_02;cobertura;temporal|v1.0.0|Centrality Change Proneness (CCP);situacao;Pendente;Inconclusiva
+TrainTicket;piloto_02;cobertura;todos|v0.2.1|Shared Database;observacao;Triagem de padrões estáticos;Perfis estáticos, verificar persistencia.csv
+TrainTicket;piloto_02;cobertura;todos|v0.2.1|Shared Database;situacao;Extraída parcialmente;Inconclusiva
+TrainTicket;piloto_02;cobertura;todos|v1.0.0|Shared Database;observacao;Triagem de padrões estáticos;Perfis estáticos, verificar persistencia.csv
+TrainTicket;piloto_02;cobertura;todos|v1.0.0|Shared Database;situacao;Extraída parcialmente;Inconclusiva
+TrainTicket;piloto_03;cobertura;java|v0.1.0|Change Frequency;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_03;cobertura;java|v0.1.0|Code Churn;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_03;cobertura;java|v0.1.0|Number of Commits;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_03;cobertura;java|v0.1.0|Number of Contributors;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_03;cobertura;java|v0.1.0|Service Growth Rate;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_03;cobertura;multilingue|v0.1.0|Change Frequency;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_03;cobertura;multilingue|v0.1.0|Code Churn;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_03;cobertura;multilingue|v0.1.0|Number of Commits;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_03;cobertura;multilingue|v0.1.0|Number of Contributors;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes
+TrainTicket;piloto_03;cobertura;multilingue|v0.1.0|Service Growth Rate;observacao;serviços persistentes, ver eventos e denominadores do intervalo;serviços persistentes

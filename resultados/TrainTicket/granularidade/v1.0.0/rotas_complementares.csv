@@ -1,0 +1,11 @@
+﻿projeto;versao;commit;escopo;servico;arquivo;linha;framework
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;outros frameworks;ts-avatar-service;ts-avatar-service/app.py;25;Flask
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;outros frameworks;ts-news-service;ts-news-service/src/main/main.go;51;Express/Go
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;outros frameworks;ts-ticket-office-service;ts-ticket-office-service/bin/router.js;9;Express/Go
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;outros frameworks;ts-ticket-office-service;ts-ticket-office-service/bin/router.js;22;Express/Go
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;outros frameworks;ts-ticket-office-service;ts-ticket-office-service/bin/router.js;31;Express/Go
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;outros frameworks;ts-ticket-office-service;ts-ticket-office-service/bin/router.js;39;Express/Go
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;outros frameworks;ts-ticket-office-service;ts-ticket-office-service/bin/router.js;49;Express/Go
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;outros frameworks;ts-ticket-office-service;ts-ticket-office-service/bin/router.js;58;Express/Go
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;outros frameworks;ts-ticket-office-service;ts-ticket-office-service/bin/router.js;67;Express/Go
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;outros frameworks;ts-voucher-service;ts-voucher-service/server.py;14;Tornado a conferir

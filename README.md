@@ -4,10 +4,10 @@ Repositório de pesquisa para testar a viabilidade da extração de métricas de
 
 ## Organização
 
+Os dados publicados incluem os resultados finais e as evidências necessárias para sua validação. Para os procedimentos e limites, consultar [TeaStore](documentacao/TeaStore-centrality.md), [TrainTicket](documentacao/TrainTicket/relatorio_final.md) e [origem e licenças](documentacao/terceiros/TrainTicket.md). As execuções, cópias de segurança e históricos operacionais permanecem locais.
+
 - `ferramentas/TeaStore/centrality/`: scripts Python utilizados no estudo piloto.
 - `resultados/TeaStore/centrality/`: resultados consolidados e grafos/evidências por versão (20 versões).
-- `resultados/TeaStore/piloto/`: resultados preliminares, arquitetura de referência e logs.
-- `resultados/TeaStore/experimental/`: testes complementares de Eigenvector não direcionada e CCP; **não utilizar como dados validados**.
 - `ambientes/`: versões das bibliotecas registradas com pip freeze.
 - `documentacao/`: metodologia, resultados, referências e informações de terceiros.
 - `execucoes/`: saída local de novos testes (ignorada pelo Git).
@@ -156,3 +156,14 @@ conforme o nível de análise aplicável.
 - CCP: https://link.springer.com/chapter/10.1007/978-3-032-02138-0_16
 - Replicação CCP: https://github.com/M3SOulu/ECSA2025_CentralityChangeProneness
 - Licença do TeaStore: [documentacao/terceiros](documentacao/terceiros/TeaStore.md).
+
+## TrainTicket
+
+A pesquisa analisou dez estados do [FudanSELab/train-ticket](https://github.com/FudanSELab/train-ticket) e nove intervalos consecutivos. A sequência é `0.0.1`, `0.0.2`, `0.0.3`, `0.0.4`, `0.1.0`, `v0.1.0`, `v0.2.0`, `v0.2.1`, `v1.0.0` e HEAD fixado em `313886e99befb94be6cd45f085c98e0019f59829`. As duas tags 0.1.0 representam commits distintos.
+
+Os 42 indicadores abrangem CK, granularidade e tamanho, centralidade, evolução Git, arquitetura e independência de dados. Para comparações com o TeaStore, filtrar o recorte Java e identificar o modelo arquitetural. O recorte multilíngue e os modelos de mensageria e dashboard são complementares. O parecer descreve separadamente a validade do procedimento e a disponibilidade dos valores.
+
+- [Relatório da série](documentacao/TrainTicket/relatorio_final.md) e [auditoria científica](documentacao/TrainTicket/auditoria_final.md)
+- [Compatibilidade com o TeaStore](documentacao/TrainTicket/compatibilidade_teastore.md) e [limitações](documentacao/TrainTicket/limitacoes.md)
+- [Consolidados](resultados/TrainTicket/consolidado/), [situação das 42 métricas](resultados/TrainTicket/consolidado/status_metricas.csv) e [avaliações detalhadas](resultados/TrainTicket/consolidado/status_detalhado.csv)
+- [Configuração](configuracoes/TrainTicket.json), [extratores](ferramentas/TrainTicket/), [dependências](ambientes/TrainTicket/) e [reprodução](documentacao/TrainTicket/comandos.md)

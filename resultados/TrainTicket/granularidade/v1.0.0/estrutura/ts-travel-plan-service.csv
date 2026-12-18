@@ -1,0 +1,14 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-travel-plan-service;class;ts-travel-plan-service\src\main\java\travelplan\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-travel-plan-service;class;ts-travel-plan-service\src\main\java\travelplan\controller\TravelPlanController.java;TravelPlanController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-travel-plan-service;class;ts-travel-plan-service\src\main\java\travelplan\entity\TransferTravelInfo.java;TransferTravelInfo
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-travel-plan-service;class;ts-travel-plan-service\src\main\java\travelplan\entity\TransferTravelResult.java;TransferTravelResult
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-travel-plan-service;class;ts-travel-plan-service\src\main\java\travelplan\entity\TravelAdvanceResultUnit.java;TravelAdvanceResultUnit
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-travel-plan-service;interface;ts-travel-plan-service\src\main\java\travelplan\service\TravelPlanService.java;TravelPlanService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-travel-plan-service;class;ts-travel-plan-service\src\main\java\travelplan\service\TravelPlanServiceImpl.java;TravelPlanServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-travel-plan-service;class;ts-travel-plan-service\src\main\java\travelplan\TravelPlanApplication.java;TravelPlanApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-travel-plan-service;rest;travelplan.controller.TravelPlanController;travelplan.controller.TravelPlanController#getByCheapest(TripInfo, HttpHeaders)@PostMapping:38
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-travel-plan-service;rest;travelplan.controller.TravelPlanController;travelplan.controller.TravelPlanController#getByMinStation(TripInfo, HttpHeaders)@PostMapping:50
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-travel-plan-service;rest;travelplan.controller.TravelPlanController;travelplan.controller.TravelPlanController#getByQuickest(TripInfo, HttpHeaders)@PostMapping:44
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-travel-plan-service;rest;travelplan.controller.TravelPlanController;travelplan.controller.TravelPlanController#getTransferResult(TransferTravelInfo, HttpHeaders)@PostMapping:32
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-travel-plan-service;rest;travelplan.controller.TravelPlanController;travelplan.controller.TravelPlanController#home()@GetMapping:27

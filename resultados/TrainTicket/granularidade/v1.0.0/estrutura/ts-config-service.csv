@@ -1,0 +1,16 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;class;ts-config-service\src\main\java\config\ConfigApplication.java;ConfigApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;class;ts-config-service\src\main\java\config\controller\ConfigController.java;ConfigController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;class;ts-config-service\src\main\java\config\entity\Config.java;Config
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;Entity;ts-config-service\src\main\java\config\entity\Config.java;Config
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;class;ts-config-service\src\main\java\config\init\InitData.java;InitData
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;interface;ts-config-service\src\main\java\config\repository\ConfigRepository.java;ConfigRepository
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;class;ts-config-service\src\main\java\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;interface;ts-config-service\src\main\java\config\service\ConfigService.java;ConfigService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;class;ts-config-service\src\main\java\config\service\ConfigServiceImpl.java;ConfigServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;rest;config.controller.ConfigController;config.controller.ConfigController#createConfig(Config, HttpHeaders)@PostMapping:43
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;rest;config.controller.ConfigController;config.controller.ConfigController#deleteConfig(String, HttpHeaders)@DeleteMapping:58
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;rest;config.controller.ConfigController;config.controller.ConfigController#home(HttpHeaders)@GetMapping:30
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;rest;config.controller.ConfigController;config.controller.ConfigController#queryAll(HttpHeaders)@GetMapping:36
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;rest;config.controller.ConfigController;config.controller.ConfigController#retrieve(String, HttpHeaders)@GetMapping:65
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-config-service;rest;config.controller.ConfigController;config.controller.ConfigController#updateConfig(Config, HttpHeaders)@PutMapping:50

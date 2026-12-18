@@ -1,0 +1,10 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\controller\RoutePlanController.java;RoutePlanController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\RoutePlanApplication.java;RoutePlanApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-route-plan-service;interface;ts-route-plan-service\src\main\java\plan\service\RoutePlanService.java;RoutePlanService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-route-plan-service;class;ts-route-plan-service\src\main\java\plan\service\RoutePlanServiceImpl.java;RoutePlanServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-route-plan-service;rest;plan.controller.RoutePlanController;plan.controller.RoutePlanController#getCheapestRoutes(RoutePlanInfo, HttpHeaders)@PostMapping:30
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-route-plan-service;rest;plan.controller.RoutePlanController;plan.controller.RoutePlanController#getMinStopStations(RoutePlanInfo, HttpHeaders)@PostMapping:42
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-route-plan-service;rest;plan.controller.RoutePlanController;plan.controller.RoutePlanController#getQuickestRoutes(RoutePlanInfo, HttpHeaders)@PostMapping:36
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-route-plan-service;rest;plan.controller.RoutePlanController;plan.controller.RoutePlanController#home()@GetMapping:25

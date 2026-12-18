@@ -1,0 +1,8 @@
+﻿projeto;versao;commit;escopo;modelo;microsservicos;dependencias;cyclic_dependency;services_in_cycles;percentage_services_in_cycles;non_trivial_scc;largest_scc;largest_non_trivial_scc;hub_like_dependency;unstable_dependency_arestas;unstable_dependency_servicos;propagation_cost;isolados;eigenvector
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;todos;funcional;45;92;0;0;0.0;0;1;0;6;3;1;11.703703703703704;5;não aplicável
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;todos;funcional_normalizado;45;92;0;0;0.0;0;1;0;6;3;1;11.703703703703704;5;não aplicável
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;todos;arquitetural;45;92;0;0;0.0;0;1;0;6;3;1;11.703703703703704;5;não aplicável
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;todos;completo;45;92;0;0;0.0;0;1;0;6;3;1;11.703703703703704;5;não aplicável
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;todos;assincrono;45;3;0;0;0.0;0;1;0;0;0;0;2.3703703703703702;40;não aplicável
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;todos;sincrono_assincrono;45;95;0;0;0.0;0;1;0;6;5;2;14.419753086419753;4;não aplicável
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;todos;com_dashboard;46;93;0;0;0.0;0;1;0;6;3;1;11.294896030245747;4;não aplicável

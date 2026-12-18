@@ -1,0 +1,10 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-service;class;ts-preserve-service\src\main\java\preserve\config\Queues.java;Queues
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-service;class;ts-preserve-service\src\main\java\preserve\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-service;class;ts-preserve-service\src\main\java\preserve\controller\PreserveController.java;PreserveController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-service;class;ts-preserve-service\src\main\java\preserve\mq\RabbitSend.java;RabbitSend
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-service;class;ts-preserve-service\src\main\java\preserve\PreserveApplication.java;PreserveApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-service;interface;ts-preserve-service\src\main\java\preserve\service\PreserveService.java;PreserveService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-service;class;ts-preserve-service\src\main\java\preserve\service\PreserveServiceImpl.java;PreserveServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-service;rest;preserve.controller.PreserveController;preserve.controller.PreserveController#home()@GetMapping:26
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-service;rest;preserve.controller.PreserveController;preserve.controller.PreserveController#preserve(OrderTicketsInfo, HttpHeaders)@PostMapping:32

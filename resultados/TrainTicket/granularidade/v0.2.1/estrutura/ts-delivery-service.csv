@@ -1,0 +1,7 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-delivery-service;class;ts-delivery-service\src\main\java\delivery\config\Queues.java;Queues
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-delivery-service;class;ts-delivery-service\src\main\java\delivery\DeliveryApplication.java;DeliveryApplication
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-delivery-service;class;ts-delivery-service\src\main\java\delivery\entity\Delivery.java;Delivery
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-delivery-service;Document;ts-delivery-service\src\main\java\delivery\entity\Delivery.java;Delivery
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-delivery-service;class;ts-delivery-service\src\main\java\delivery\mq\RabbitReceive.java;RabbitReceive
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-delivery-service;interface;ts-delivery-service\src\main\java\delivery\repository\DeliveryRepository.java;DeliveryRepository

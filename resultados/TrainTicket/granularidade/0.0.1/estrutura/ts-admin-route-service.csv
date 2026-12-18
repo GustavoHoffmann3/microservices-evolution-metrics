@@ -1,0 +1,18 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\AdminRouteApplication.java;AdminRouteApplication
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\controller\AdminRouteController.java;AdminRouteController
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\domain\bean\CreateAndModifyRouteInfo.java;CreateAndModifyRouteInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\domain\bean\DeleteRouteInfo.java;DeleteRouteInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\domain\bean\Route.java;Route
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;Document;ts-admin-route-service\src\main\java\adminroute\domain\bean\Route.java;Route
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\domain\request\CreateAndModifyRouteRequest.java;CreateAndModifyRouteRequest
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\domain\request\DeleteRouteRequest.java;DeleteRouteRequest
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\domain\response\CreateAndModifyRouteResult.java;CreateAndModifyRouteResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\domain\response\DeleteRouteResult.java;DeleteRouteResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\domain\response\GetRoutesListlResult.java;GetRoutesListlResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;interface;ts-admin-route-service\src\main\java\adminroute\service\AdminRouteService.java;AdminRouteService
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\service\AdminRouteServiceImpl.java;AdminRouteServiceImpl
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;rest;adminroute.controller.AdminRouteController;adminroute.controller.AdminRouteController#addRoute(CreateAndModifyRouteRequest, HttpHeaders)@RequestMapping:29
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;rest;adminroute.controller.AdminRouteController;adminroute.controller.AdminRouteController#deleteRoute(DeleteRouteRequest, HttpHeaders)@RequestMapping:34
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;rest;adminroute.controller.AdminRouteController;adminroute.controller.AdminRouteController#getAllRoutes(String, HttpHeaders)@RequestMapping:24
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-route-service;rest;adminroute.controller.AdminRouteController;adminroute.controller.AdminRouteController#home(HttpHeaders)@RequestMapping:18

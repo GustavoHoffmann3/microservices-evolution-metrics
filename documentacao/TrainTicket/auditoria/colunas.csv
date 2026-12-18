@@ -1,0 +1,701 @@
+﻿projeto;tabela;TrainTicket;TeaStore;regra;tipo_train;tipo_tea;vazios_train;vazios_tea
+TrainTicket;amostras_chamadas.csv;arquivo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_chamadas.csv;chamada_proxima;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;amostras_chamadas.csv;commit;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_chamadas.csv;consta_grafo;;exclusiva do TrainTicket;booleano;;0;
+TrainTicket;amostras_chamadas.csv;destino;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_chamadas.csv;linha;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;amostras_chamadas.csv;observacao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_chamadas.csv;origem;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_chamadas.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_chamadas.csv;versao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_conferidas.csv;anotacoes_metodo;;exclusiva do TrainTicket;texto;;38;
+TrainTicket;amostras_conferidas.csv;arquivo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_conferidas.csv;ast_operacoes;;exclusiva do TrainTicket;texto;;38;
+TrainTicket;amostras_conferidas.csv;ck;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_conferidas.csv;classes;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_conferidas.csv;commit;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_conferidas.csv;documento;;exclusiva do TrainTicket;booleano;;0;
+TrainTicket;amostras_conferidas.csv;entidade;;exclusiva do TrainTicket;booleano;;0;
+TrainTicket;amostras_conferidas.csv;linhas_sem_brancos_comentarios;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;amostras_conferidas.csv;mapeamentos_especificos;;exclusiva do TrainTicket;texto;;39;
+TrainTicket;amostras_conferidas.csv;mesmas_classes;;exclusiva do TrainTicket;booleano;;0;
+TrainTicket;amostras_conferidas.csv;mesmas_operacoes;;exclusiva do TrainTicket;booleano;;38;
+TrainTicket;amostras_conferidas.csv;parser;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_conferidas.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_conferidas.csv;servico;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_conferidas.csv;versao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_idades.csv;commit;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_idades.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_idades.csv;linhas;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;amostras_idades.csv;media_extrator;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;amostras_idades.csv;media_git;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;amostras_idades.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_idades.csv;servico;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;amostras_idades.csv;versao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;arquitetura_modelos_por_servico.csv;candidato_unstable_dependency;candidato_unstable_dependency;condicionada ao modelo e população;booleano;booleano;0;0
+TrainTicket;arquitetura_modelos_por_servico.csv;commit;commit;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;arquitetura_modelos_por_servico.csv;degree_total;degree_total;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_servico.csv;dependencias_instaveis;dependencias_instaveis;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_servico.csv;em_ciclo;em_ciclo;condicionada ao modelo e população;booleano;booleano;0;0
+TrainTicket;arquitetura_modelos_por_servico.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;arquitetura_modelos_por_servico.csv;hub_like;hub_like;condicionada ao modelo e população;booleano;booleano;0;0
+TrainTicket;arquitetura_modelos_por_servico.csv;in_degree;in_degree;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_servico.csv;instabilidade;instabilidade;condicionada ao modelo e população;numérico;numérico;563;40
+TrainTicket;arquitetura_modelos_por_servico.csv;modelo;modelo;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;arquitetura_modelos_por_servico.csv;out_degree;out_degree;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_servico.csv;percentual_dependencias_instaveis;percentual_dependencias_instaveis;condicionada ao modelo e população;numérico;numérico;1319;120
+TrainTicket;arquitetura_modelos_por_servico.csv;projeto;projeto;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;arquitetura_modelos_por_servico.csv;servico;servico;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;arquitetura_modelos_por_servico.csv;servicos_alcancaveis;servicos_alcancaveis;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_servico.csv;servicos_dependentes_indiretos_ou_diretos;servicos_dependentes_indiretos_ou_diretos;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_servico.csv;versao;versao;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;commit;commit;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;cyclic_dependency;cyclic_dependency;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;dependencias;dependencias;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;eigenvector_status;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;arquitetura_modelos_por_versao.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;arquitetura_modelos_por_versao.csv;hub_like_dependency;hub_like_dependency;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;isolados;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;arquitetura_modelos_por_versao.csv;largest_non_trivial_scc;largest_non_trivial_scc;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;largest_scc;largest_scc;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;microsservicos;microsservicos;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;modelo;modelo;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;non_trivial_scc;non_trivial_scc;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;percentage_services_in_cycles;percentage_services_in_cycles;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;projeto;projeto;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;propagation_cost;propagation_cost;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;services_in_cycles;services_in_cycles;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;unstable_dependency_arestas;unstable_dependency_arestas;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;unstable_dependency_servicos;unstable_dependency_servicos;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;arquitetura_modelos_por_versao.csv;versao;versao;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;auditoria_git.csv;adicionados;;exclusiva do TrainTicket;texto;;11;
+TrainTicket;auditoria_git.csv;arquivos;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;auditoria_git.csv;change_set_size_medio;;exclusiva do TrainTicket;numérico;;2;
+TrainTicket;auditoria_git.csv;code_churn;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;auditoria_git.csv;commit_anterior;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;auditoria_git.csv;commit_final;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;auditoria_git.csv;commits_repositorio;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;auditoria_git.csv;commits_servicos;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;auditoria_git.csv;cross_service_changes;;exclusiva do TrainTicket;numérico;;2;
+TrainTicket;auditoria_git.csv;cross_service_commits;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;auditoria_git.csv;data_anterior;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;auditoria_git.csv;data_final;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;auditoria_git.csv;divergencias;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;auditoria_git.csv;duracao_dias;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;auditoria_git.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;auditoria_git.csv;number_of_contributors;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;auditoria_git.csv;pares;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;auditoria_git.csv;persistentes;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;auditoria_git.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;auditoria_git.csv;removidos;;exclusiva do TrainTicket;texto;;14;
+TrainTicket;auditoria_git.csv;revisoes_pendentes;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;auditoria_git.csv;uniao_vazia;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;auditoria_git.csv;versao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;auditoria_git.csv;versao_anterior;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;biblioteca.csv;arquivos;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;biblioteca.csv;classes;;exclusiva do TrainTicket;numérico;;1;
+TrainTicket;biblioteca.csv;commit;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;biblioteca.csv;estado;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;biblioteca.csv;loc;;exclusiva do TrainTicket;numérico;;1;
+TrainTicket;biblioteca.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;biblioteca.csv;versao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;centrality.csv;betweenness;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;centrality.csv;closeness_entrada;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;centrality.csv;closeness_saida;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;centrality.csv;commit;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;centrality.csv;degree;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;centrality.csv;eigenvector;;exclusiva do TrainTicket;sem observação;;2929;
+TrainTicket;centrality.csv;eigenvector_status;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;centrality.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;centrality.csv;in_degree;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;centrality.csv;modelo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;centrality.csv;out_degree;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;centrality.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;centrality.csv;servico;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;centrality.csv;versao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;cobertura.csv;analisados;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;cobertura.csv;ausentes;;exclusiva do TrainTicket;texto;;1264;
+TrainTicket;cobertura.csv;categoria;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;cobertura.csv;commit;;exclusiva do TrainTicket;texto;;144;
+TrainTicket;cobertura.csv;commit_anterior;;exclusiva do TrainTicket;texto;;1220;
+TrainTicket;cobertura.csv;commit_final;;exclusiva do TrainTicket;texto;;1220;
+TrainTicket;cobertura.csv;data_anterior;;exclusiva do TrainTicket;texto;;1220;
+TrainTicket;cobertura.csv;data_final;;exclusiva do TrainTicket;texto;;1220;
+TrainTicket;cobertura.csv;disponibilidade;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;cobertura.csv;elegiveis;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;cobertura.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;cobertura.csv;metrica;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;cobertura.csv;nao_analisados;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;cobertura.csv;observacao;;exclusiva do TrainTicket;texto;;140;
+TrainTicket;cobertura.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;cobertura.csv;situacao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;cobertura.csv;versao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;cobertura.csv;versao_anterior;;exclusiva do TrainTicket;texto;;1220;
+TrainTicket;dicionario_colunas.csv;arquivo_origem;arquivo_origem;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_colunas.csv;coluna;coluna;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_colunas.csv;coluna_origem;coluna_origem;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_colunas.csv;filtro;filtro;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_colunas.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;dicionario_colunas.csv;tabela;tabela;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_colunas.csv;tipo_observado;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;dicionario_colunas.csv;unidade;;exclusiva do TrainTicket;texto;;547;
+TrainTicket;dicionario_colunas.csv;vazios;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;dicionario_metricas.csv;arquivo_consolidado;arquivo_consolidado;documental, sem equivalência numérica;texto;texto;1;1
+TrainTicket;dicionario_metricas.csv;categoria;categoria;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_metricas.csv;colunas;colunas;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_metricas.csv;descricao;descricao;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_metricas.csv;ferramenta;ferramenta;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_metricas.csv;fonte_referencia;fonte_referencia;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_metricas.csv;metrica;metrica;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_metricas.csv;nivel;nivel;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_metricas.csv;observacoes_planilha;observacoes_planilha;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_metricas.csv;situacao_consolidacao;situacao_consolidacao;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_metricas.csv;situacao_planilha;situacao_planilha;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_metricas.csv;unidade;unidade;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;dicionario_metricas.csv;url_fonte;url_fonte;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;evidencias_qualitativas_smells.csv;commit;commit;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;evidencias_qualitativas_smells.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;evidencias_qualitativas_smells.csv;estado;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;evidencias_qualitativas_smells.csv;evidencia;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;evidencias_qualitativas_smells.csv;indicadores;;exclusiva do TrainTicket;texto;;417;
+TrainTicket;evidencias_qualitativas_smells.csv;metrica;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;evidencias_qualitativas_smells.csv;modelo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;evidencias_qualitativas_smells.csv;projeto;projeto;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;evidencias_qualitativas_smells.csv;revisao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;evidencias_qualitativas_smells.csv;servico;servico;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;evidencias_qualitativas_smells.csv;versao;versao;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;evidencias_qualitativas_smells.csv;;classificacao_qualitativa;somente no esquema TeaStore;;texto;;
+TrainTicket;evidencias_qualitativas_smells.csv;;classificacao_quantitativa;somente no esquema TeaStore;;texto;;
+TrainTicket;evidencias_qualitativas_smells.csv;;contrapontos;somente no esquema TeaStore;;texto;;
+TrainTicket;evidencias_qualitativas_smells.csv;;evidencias;somente no esquema TeaStore;;texto;;
+TrainTicket;evidencias_qualitativas_smells.csv;;smell;somente no esquema TeaStore;;texto;;
+TrainTicket;granularidade_smells_modelos.csv;candidato_god_service;candidato_god_service;condicionada ao modelo e população;booleano;booleano;0;0
+TrainTicket;granularidade_smells_modelos.csv;candidato_nano_service;candidato_nano_service;condicionada ao modelo e população;booleano;booleano;0;0
+TrainTicket;granularidade_smells_modelos.csv;classes;classes;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;granularidade_smells_modelos.csv;commit;commit;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;granularidade_smells_modelos.csv;complementares_god;complementares_god;condicionada ao modelo e população;texto;texto;370;118
+TrainTicket;granularidade_smells_modelos.csv;complementares_nano;complementares_nano;condicionada ao modelo e população;texto;texto;444;120
+TrainTicket;granularidade_smells_modelos.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;granularidade_smells_modelos.csv;grau_total;grau_total;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;granularidade_smells_modelos.csv;in_degree;in_degree;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;granularidade_smells_modelos.csv;indicadores_altos;indicadores_altos;condicionada ao modelo e população;texto;texto;338;98
+TrainTicket;granularidade_smells_modelos.csv;indicadores_baixos;indicadores_baixos;condicionada ao modelo e população;texto;texto;252;108
+TrainTicket;granularidade_smells_modelos.csv;lcom_medio;lcom_medio;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;granularidade_smells_modelos.csv;loc;loc;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;granularidade_smells_modelos.csv;modelo;modelo;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;granularidade_smells_modelos.csv;out_degree;out_degree;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;granularidade_smells_modelos.csv;outliers_altos;outliers_altos;condicionada ao modelo e população;texto;texto;566;180
+TrainTicket;granularidade_smells_modelos.csv;outliers_baixos;outliers_baixos;condicionada ao modelo e população;sem observação;texto;762;215
+TrainTicket;granularidade_smells_modelos.csv;projeto;projeto;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;granularidade_smells_modelos.csv;quantidade_complementares_god;quantidade_complementares_god;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;granularidade_smells_modelos.csv;quantidade_complementares_nano;quantidade_complementares_nano;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;granularidade_smells_modelos.csv;servico;servico;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;granularidade_smells_modelos.csv;versao;versao;condicionada ao modelo e população;texto;texto;0;0
+TrainTicket;granularidade_smells_modelos.csv;wmc_medio;wmc_medio;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;granularidade_smells_modelos.csv;wmc_total;wmc_total;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;granularidade_smells_modelos.csv;wsic;wsic;condicionada ao modelo e população;numérico;numérico;0;0
+TrainTicket;granularidade_smells_modelos.csv;;rest_declaradas;somente no esquema TeaStore;;numérico;;
+TrainTicket;granularidade_smells_modelos.csv;;rest_herdadas;somente no esquema TeaStore;;numérico;;
+TrainTicket;janelas_ccp.csv;commits;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;janelas_ccp.csv;diferenca_maxima;;exclusiva do TrainTicket;numérico;;311;
+TrainTicket;janelas_ccp.csv;estado;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;janelas_ccp.csv;fim;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;janelas_ccp.csv;inicio;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;janelas_ccp.csv;isolados;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;janelas_ccp.csv;modelo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;janelas_ccp.csv;motivo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;janelas_ccp.csv;populacao_estavel;;exclusiva do TrainTicket;booleano;;0;
+TrainTicket;janelas_ccp.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;janelas_ccp.csv;versoes;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;abstractMethodsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;anonymousClassesQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;assignmentsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;cbo;cbo;CK Java, igual definição instrumental;numérico;numérico;0;0
+TrainTicket;metricas_por_classe.csv;cboModified;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;class;classe;chave com nome diferente, normalizar caminho;texto;texto;0;0
+TrainTicket;metricas_por_classe.csv;commit;commit;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_classe.csv;comparisonsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;data;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_classe.csv;defaultFieldsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;defaultMethodsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;dit;dit;CK Java, igual definição instrumental;numérico;numérico;0;0
+TrainTicket;metricas_por_classe.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_classe.csv;fanin;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;fanout;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;file;arquivo;chave com nome diferente, normalizar caminho;texto;texto;0;0
+TrainTicket;metricas_por_classe.csv;finalFieldsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;finalMethodsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;innerClassesQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;lambdasQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;lcc;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;lcom;lcom;CK Java, igual definição instrumental;numérico;numérico;0;0
+TrainTicket;metricas_por_classe.csv;lcom*;lcom_normalizado;CK Java, igual definição instrumental;numérico;numérico;0;0
+TrainTicket;metricas_por_classe.csv;loc;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;logStatementsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;loopQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;mathOperationsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;maxNestedBlocksQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;modifiers;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;noc;noc;CK Java, igual definição instrumental;numérico;numérico;0;0
+TrainTicket;metricas_por_classe.csv;nosi;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;numbersQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;ordem_versao;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;parenthesizedExpsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;privateFieldsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;privateMethodsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;projeto;projeto;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_classe.csv;protectedFieldsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;protectedMethodsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;publicFieldsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;publicMethodsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;publicacao_utc;;exclusiva do TrainTicket;texto;;1714;
+TrainTicket;metricas_por_classe.csv;returnQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;rfc;rfc;CK Java, igual definição instrumental;numérico;numérico;0;0
+TrainTicket;metricas_por_classe.csv;servico;servico;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_classe.csv;staticFieldsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;staticMethodsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;stringLiteralsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;synchronizedFieldsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;synchronizedMethodsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;tcc;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;totalFieldsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;totalMethodsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;tryCatchQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;type;tipo;chave com nome diferente, normalizar caminho;texto;texto;0;0
+TrainTicket;metricas_por_classe.csv;uniqueWordsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;variablesQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;versao;versao;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_classe.csv;visibleMethodsQty;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_classe.csv;wmc;wmc;CK Java, igual definição instrumental;numérico;numérico;0;0
+TrainTicket;metricas_por_commit.csv;adicionadas;adicionadas;verificar recorte e definição;numérico;numérico;0;0
+TrainTicket;metricas_por_commit.csv;autor_id;autor_id;verificar recorte e definição;texto;texto;0;0
+TrainTicket;metricas_por_commit.csv;bot;;exclusiva do TrainTicket;booleano;;0;
+TrainTicket;metricas_por_commit.csv;bot_conhecido;bot_conhecido;verificar recorte e definição;booleano;booleano;0;0
+TrainTicket;metricas_por_commit.csv;change_set_size;change_set_size;direta após filtro Java e população compatível;numérico;numérico;0;0
+TrainTicket;metricas_por_commit.csv;code_churn;code_churn;direta após filtro Java e população compatível;numérico;numérico;0;0
+TrainTicket;metricas_por_commit.csv;commit;commit;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_commit.csv;commit_anterior;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_commit.csv;commit_final;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_commit.csv;commit_release;commit_release;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_commit.csv;commits_repositorio;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_commit.csv;cross_service;cross_service;verificar recorte e definição;booleano;booleano;0;0
+TrainTicket;metricas_por_commit.csv;data;data;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_commit.csv;data_anterior;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_commit.csv;data_final;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_commit.csv;duracao_dias;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_commit.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_commit.csv;ordem_intervalo;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_commit.csv;projeto;projeto;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_commit.csv;quantidade_servicos;quantidade_servicos;verificar recorte e definição;numérico;numérico;0;0
+TrainTicket;metricas_por_commit.csv;removidas;removidas;verificar recorte e definição;numérico;numérico;0;0
+TrainTicket;metricas_por_commit.csv;servicos;servicos;verificar recorte e definição;texto;texto;0;0
+TrainTicket;metricas_por_commit.csv;versao;versao;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_commit.csv;versao_anterior;versao_anterior;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_commit.csv;;cross_service_conteudo;somente no esquema TeaStore;;booleano;;
+TrainTicket;metricas_por_intervalo.csv;change_set_size_medio;change_set_size_medio;direta após filtro Java e população compatível;numérico;numérico;2;7
+TrainTicket;metricas_por_intervalo.csv;code_churn;code_churn;direta após filtro Java e população compatível;numérico;numérico;0;0
+TrainTicket;metricas_por_intervalo.csv;commit;commit;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_intervalo.csv;commit_anterior;commit_anterior;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_intervalo.csv;commit_final;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_intervalo.csv;commits_repositorio;commits_repositorio;direta no nível da tabela;numérico;numérico;0;0
+TrainTicket;metricas_por_intervalo.csv;commits_servicos;commits_servicos;verificar recorte e definição;numérico;numérico;0;0
+TrainTicket;metricas_por_intervalo.csv;cross_service_changes;cross_service_changes;direta após filtro Java e população compatível;numérico;numérico;2;7
+TrainTicket;metricas_por_intervalo.csv;cross_service_commits;cross_service_commits;verificar recorte e definição;numérico;numérico;0;0
+TrainTicket;metricas_por_intervalo.csv;data;data;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_intervalo.csv;data_anterior;data_anterior;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_intervalo.csv;data_final;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_intervalo.csv;duracao_dias;duracao_dias;direta no nível da tabela;numérico;numérico;0;0
+TrainTicket;metricas_por_intervalo.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_intervalo.csv;number_of_contributors;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_intervalo.csv;ordem_intervalo;ordem_intervalo;metadado comum;numérico;numérico;0;0
+TrainTicket;metricas_por_intervalo.csv;projeto;projeto;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_intervalo.csv;revisoes_pendentes;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_intervalo.csv;versao;versao;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_intervalo.csv;versao_anterior;versao_anterior;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_intervalo.csv;;commits_com_conteudo;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_intervalo.csv;;crescimento_crescimento_acumulado;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_intervalo.csv;;crescimento_growth_rate;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_intervalo.csv;;crescimento_loc_anterior;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_intervalo.csv;;crescimento_loc_atual;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_intervalo.csv;;crescimento_loc_inicial;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_intervalo.csv;;crescimento_variacao_loc;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_intervalo.csv;;cross_service_changes_conteudo;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_par_servicos.csv;change_coupling;change_coupling;direta após filtro Java e população compatível;numérico;numérico;0;0
+TrainTicket;metricas_por_par_servicos.csv;change_coupling_jaccard;change_coupling_jaccard;direta após filtro Java e população compatível;numérico;numérico;4140;171
+TrainTicket;metricas_por_par_servicos.csv;commit;commit;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_par_servicos.csv;commit_anterior;commit_anterior;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_par_servicos.csv;commit_final;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_par_servicos.csv;commits_a;commits_a;verificar recorte e definição;numérico;numérico;0;0
+TrainTicket;metricas_por_par_servicos.csv;commits_b;commits_b;verificar recorte e definição;numérico;numérico;0;0
+TrainTicket;metricas_por_par_servicos.csv;commits_repositorio;commits_repositorio;direta no nível da tabela;numérico;numérico;0;0
+TrainTicket;metricas_por_par_servicos.csv;data;data;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_par_servicos.csv;data_anterior;data_anterior;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_par_servicos.csv;data_final;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_par_servicos.csv;duracao_dias;duracao_dias;direta no nível da tabela;numérico;numérico;0;0
+TrainTicket;metricas_por_par_servicos.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_par_servicos.csv;ordem_intervalo;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;metricas_por_par_servicos.csv;projeto;projeto;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_par_servicos.csv;servico_a;servico_a;verificar recorte e definição;texto;texto;0;0
+TrainTicket;metricas_por_par_servicos.csv;servico_b;servico_b;verificar recorte e definição;texto;texto;0;0
+TrainTicket;metricas_por_par_servicos.csv;versao;versao;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_par_servicos.csv;versao_anterior;versao_anterior;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_servico.csv;arq_candidato_unstable_dependency;arq_candidato_unstable_dependency;condicionada ao modelo e população;booleano;booleano;798;0
+TrainTicket;metricas_por_servico.csv;arq_degree_total;arq_degree_total;condicionada ao modelo e população;numérico;numérico;798;0
+TrainTicket;metricas_por_servico.csv;arq_dependencias_instaveis;arq_dependencias_instaveis;condicionada ao modelo e população;numérico;numérico;798;0
+TrainTicket;metricas_por_servico.csv;arq_em_ciclo;arq_em_ciclo;condicionada ao modelo e população;booleano;booleano;798;0
+TrainTicket;metricas_por_servico.csv;arq_hub_like;arq_hub_like;condicionada ao modelo e população;booleano;booleano;798;0
+TrainTicket;metricas_por_servico.csv;arq_in_degree;arq_in_degree;condicionada ao modelo e população;numérico;numérico;798;0
+TrainTicket;metricas_por_servico.csv;arq_instabilidade;arq_instabilidade;condicionada ao modelo e população;numérico;numérico;830;20
+TrainTicket;metricas_por_servico.csv;arq_out_degree;arq_out_degree;condicionada ao modelo e população;numérico;numérico;798;0
+TrainTicket;metricas_por_servico.csv;arq_percentual_dependencias_instaveis;arq_percentual_dependencias_instaveis;condicionada ao modelo e população;numérico;numérico;951;40
+TrainTicket;metricas_por_servico.csv;arq_servicos_alcancaveis;arq_servicos_alcancaveis;condicionada ao modelo e população;numérico;numérico;798;0
+TrainTicket;metricas_por_servico.csv;arq_servicos_dependentes_indiretos_ou_diretos;arq_servicos_dependentes_indiretos_ou_diretos;condicionada ao modelo e população;numérico;numérico;798;0
+TrainTicket;metricas_por_servico.csv;centralidade_completo_betweenness;centralidade_completo_betweenness;condicionada ao modelo e população;numérico;numérico;798;0
+TrainTicket;metricas_por_servico.csv;centralidade_completo_closeness_entrada;centralidade_completo_closeness_entrada;condicionada ao modelo e população;numérico;numérico;798;0
+TrainTicket;metricas_por_servico.csv;centralidade_completo_closeness_saida;centralidade_completo_closeness_saida;condicionada ao modelo e população;numérico;numérico;798;0
+TrainTicket;metricas_por_servico.csv;centralidade_completo_degree;centralidade_completo_degree;condicionada ao modelo e população;numérico;numérico;798;0
+TrainTicket;metricas_por_servico.csv;centralidade_completo_eigenvector;centralidade_completo_eigenvector;condicionada ao modelo e população;sem observação;sem observação;1215;120
+TrainTicket;metricas_por_servico.csv;centralidade_completo_eigenvector_status;centralidade_completo_eigenvector_status;condicionada ao modelo e população;texto;texto;798;0
+TrainTicket;metricas_por_servico.csv;centralidade_completo_in_degree;centralidade_completo_in_degree;condicionada ao modelo e população;numérico;numérico;798;0
+TrainTicket;metricas_por_servico.csv;centralidade_completo_out_degree;centralidade_completo_out_degree;condicionada ao modelo e população;numérico;numérico;798;0
+TrainTicket;metricas_por_servico.csv;centralidade_funcional_betweenness;centralidade_funcional_betweenness;condicionada ao modelo e população;numérico;numérico;798;20
+TrainTicket;metricas_por_servico.csv;centralidade_funcional_closeness_entrada;centralidade_funcional_closeness_entrada;condicionada ao modelo e população;numérico;numérico;798;20
+TrainTicket;metricas_por_servico.csv;centralidade_funcional_closeness_saida;centralidade_funcional_closeness_saida;condicionada ao modelo e população;numérico;numérico;798;20
+TrainTicket;metricas_por_servico.csv;centralidade_funcional_degree;centralidade_funcional_degree;condicionada ao modelo e população;numérico;numérico;798;20
+TrainTicket;metricas_por_servico.csv;centralidade_funcional_eigenvector;centralidade_funcional_eigenvector;condicionada ao modelo e população;sem observação;sem observação;1215;120
+TrainTicket;metricas_por_servico.csv;centralidade_funcional_eigenvector_status;centralidade_funcional_eigenvector_status;condicionada ao modelo e população;texto;texto;798;20
+TrainTicket;metricas_por_servico.csv;centralidade_funcional_in_degree;centralidade_funcional_in_degree;condicionada ao modelo e população;numérico;numérico;798;20
+TrainTicket;metricas_por_servico.csv;centralidade_funcional_out_degree;centralidade_funcional_out_degree;condicionada ao modelo e população;numérico;numérico;798;20
+TrainTicket;metricas_por_servico.csv;ck_cbo_desvio_padrao;ck_cbo_desvio_padrao;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_cbo_max;ck_cbo_max;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_cbo_media;ck_cbo_media;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_cbo_mediana;ck_cbo_mediana;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_cbo_min;ck_cbo_min;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_cbo_soma;ck_cbo_soma;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_classes;ck_classes;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_dit_desvio_padrao;ck_dit_desvio_padrao;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_dit_max;ck_dit_max;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_dit_media;ck_dit_media;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_dit_mediana;ck_dit_mediana;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_dit_min;ck_dit_min;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_dit_soma;ck_dit_soma;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_lcom_desvio_padrao;ck_lcom_desvio_padrao;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_lcom_max;ck_lcom_max;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_lcom_media;ck_lcom_media;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_lcom_mediana;ck_lcom_mediana;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_lcom_min;ck_lcom_min;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_lcom_soma;ck_lcom_soma;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_noc_desvio_padrao;ck_noc_desvio_padrao;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_noc_max;ck_noc_max;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_noc_media;ck_noc_media;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_noc_mediana;ck_noc_mediana;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_noc_min;ck_noc_min;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_noc_soma;ck_noc_soma;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_rfc_desvio_padrao;ck_rfc_desvio_padrao;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_rfc_max;ck_rfc_max;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_rfc_media;ck_rfc_media;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_rfc_mediana;ck_rfc_mediana;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_rfc_min;ck_rfc_min;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_rfc_soma;ck_rfc_soma;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_wmc_desvio_padrao;ck_wmc_desvio_padrao;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_wmc_max;ck_wmc_max;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_wmc_media;ck_wmc_media;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_wmc_mediana;ck_wmc_mediana;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_wmc_min;ck_wmc_min;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ck_wmc_soma;ck_wmc_soma;CK Java, igual definição instrumental;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;commit;commit;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_servico.csv;data;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_servico.csv;documentos_mongo_complementar;;exclusiva do TrainTicket;numérico;;834;
+TrainTicket;metricas_por_servico.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_servico.csv;idade_code_age_maximo;idade_code_age_maximo;direta após filtro Java e população compatível;numérico;numérico;417;0
+TrainTicket;metricas_por_servico.csv;idade_code_age_mediano;idade_code_age_mediano;direta após filtro Java e população compatível;numérico;numérico;417;0
+TrainTicket;metricas_por_servico.csv;idade_code_age_medio;idade_code_age_medio;direta após filtro Java e população compatível;numérico;numérico;417;0
+TrainTicket;metricas_por_servico.csv;idade_code_age_minimo;idade_code_age_minimo;direta após filtro Java e população compatível;numérico;numérico;417;0
+TrainTicket;metricas_por_servico.csv;idade_desvio_padrao;idade_desvio_padrao;direta após filtro Java e população compatível;numérico;numérico;417;0
+TrainTicket;metricas_por_servico.csv;idade_idades_negativas;idade_idades_negativas;direta após filtro Java e população compatível;numérico;numérico;417;0
+TrainTicket;metricas_por_servico.csv;idade_linhas_analisadas;idade_linhas_analisadas;direta após filtro Java e população compatível;numérico;numérico;417;0
+TrainTicket;metricas_por_servico.csv;loc;loc;direta após filtro Java e população compatível;numérico;numérico;417;0
+TrainTicket;metricas_por_servico.csv;number_of_classes;number_of_classes;direta após filtro Java e população compatível;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;number_of_entities;number_of_entities;direta após filtro Java e população compatível;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;ordem_versao;ordem_versao;metadado comum;numérico;numérico;0;0
+TrainTicket;metricas_por_servico.csv;projeto;projeto;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_servico.csv;publicacao_utc;;exclusiva do TrainTicket;texto;;372;
+TrainTicket;metricas_por_servico.csv;servico;servico;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_servico.csv;versao;versao;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_servico.csv;wsic_rest;wsic_rest;verificar recorte e definição;numérico;numérico;834;0
+TrainTicket;metricas_por_servico.csv;;arquivos_java;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;dados_arquivos_java;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;dados_arquivos_jpa_jdbc;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;dados_arquivos_operacoes_diretas;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;dados_candidato_acesso_direto;somente no esquema TeaStore;;booleano;;
+TrainTicket;metricas_por_servico.csv;;dados_chamadas_rest_persistence;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;dados_configuracoes_persistence;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;dados_consumidor_rest_identificado;somente no esquema TeaStore;;booleano;;
+TrainTicket;metricas_por_servico.csv;;dados_entidades_jpa;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;dados_importacoes_persistence_externo;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;enums;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;idade_arquivos_java;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;interfaces;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;linhas_comentario;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;linhas_vazias;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;rest_declaradas;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;rest_herdadas;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;servlets;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;smell_candidato_god_service;somente no esquema TeaStore;;booleano;;
+TrainTicket;metricas_por_servico.csv;;smell_candidato_nano_service;somente no esquema TeaStore;;booleano;;
+TrainTicket;metricas_por_servico.csv;;smell_classes;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;smell_complementares_god;somente no esquema TeaStore;;texto;;
+TrainTicket;metricas_por_servico.csv;;smell_complementares_nano;somente no esquema TeaStore;;texto;;
+TrainTicket;metricas_por_servico.csv;;smell_grau_total;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;smell_in_degree;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;smell_indicadores_altos;somente no esquema TeaStore;;texto;;
+TrainTicket;metricas_por_servico.csv;;smell_indicadores_baixos;somente no esquema TeaStore;;texto;;
+TrainTicket;metricas_por_servico.csv;;smell_lcom_medio;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;smell_loc;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;smell_out_degree;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;smell_outliers_altos;somente no esquema TeaStore;;texto;;
+TrainTicket;metricas_por_servico.csv;;smell_outliers_baixos;somente no esquema TeaStore;;sem observação;;
+TrainTicket;metricas_por_servico.csv;;smell_quantidade_complementares_god;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;smell_quantidade_complementares_nano;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;smell_rest_declaradas;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;smell_rest_herdadas;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;smell_wmc_medio;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;smell_wmc_total;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_servico.csv;;smell_wsic;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;arq_cyclic_dependency;arq_cyclic_dependency;condicionada ao modelo e população;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;arq_dependencias;arq_dependencias;condicionada ao modelo e população;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;arq_hub_like_dependency;arq_hub_like_dependency;condicionada ao modelo e população;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;arq_largest_non_trivial_scc;arq_largest_non_trivial_scc;condicionada ao modelo e população;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;arq_largest_scc;arq_largest_scc;condicionada ao modelo e população;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;arq_microsservicos;arq_microsservicos;condicionada ao modelo e população;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;arq_non_trivial_scc;arq_non_trivial_scc;condicionada ao modelo e população;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;arq_percentage_services_in_cycles;arq_percentage_services_in_cycles;condicionada ao modelo e população;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;arq_propagation_cost;arq_propagation_cost;condicionada ao modelo e população;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;arq_services_in_cycles;arq_services_in_cycles;condicionada ao modelo e população;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;arq_unstable_dependency_arestas;arq_unstable_dependency_arestas;condicionada ao modelo e população;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;arq_unstable_dependency_servicos;arq_unstable_dependency_servicos;condicionada ao modelo e população;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_cbo_desvio_padrao;ck_cbo_desvio_padrao;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_cbo_max;ck_cbo_max;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_cbo_media;ck_cbo_media;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_cbo_mediana;ck_cbo_mediana;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_cbo_min;ck_cbo_min;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_cbo_soma;ck_cbo_soma;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_classes;ck_classes;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_dit_desvio_padrao;ck_dit_desvio_padrao;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_dit_max;ck_dit_max;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_dit_media;ck_dit_media;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_dit_mediana;ck_dit_mediana;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_dit_min;ck_dit_min;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_dit_soma;ck_dit_soma;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_lcom_desvio_padrao;ck_lcom_desvio_padrao;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_lcom_max;ck_lcom_max;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_lcom_media;ck_lcom_media;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_lcom_mediana;ck_lcom_mediana;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_lcom_min;ck_lcom_min;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_lcom_soma;ck_lcom_soma;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_noc_desvio_padrao;ck_noc_desvio_padrao;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_noc_max;ck_noc_max;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_noc_media;ck_noc_media;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_noc_mediana;ck_noc_mediana;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_noc_min;ck_noc_min;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_noc_soma;ck_noc_soma;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_rfc_desvio_padrao;ck_rfc_desvio_padrao;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_rfc_max;ck_rfc_max;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_rfc_media;ck_rfc_media;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_rfc_mediana;ck_rfc_mediana;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_rfc_min;ck_rfc_min;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_rfc_soma;ck_rfc_soma;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_wmc_desvio_padrao;ck_wmc_desvio_padrao;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_wmc_max;ck_wmc_max;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_wmc_media;ck_wmc_media;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_wmc_mediana;ck_wmc_mediana;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_wmc_min;ck_wmc_min;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ck_wmc_soma;ck_wmc_soma;CK Java, igual definição instrumental;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;commit;commit;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_versao.csv;dados_cross_service_data_access;dados_cross_service_data_access;verificar recorte e definição;sem observação;numérico;30;0
+TrainTicket;metricas_por_versao.csv;dados_cross_service_data_access_estado;dados_cross_service_data_access_estado;verificar recorte e definição;texto;texto;20;0
+TrainTicket;metricas_por_versao.csv;dados_shared_database;dados_shared_database;verificar recorte e definição;numérico;numérico;26;0
+TrainTicket;metricas_por_versao.csv;dados_shared_database_estado;dados_shared_database_estado;verificar recorte e definição;texto;texto;20;0
+TrainTicket;metricas_por_versao.csv;dados_shared_persistence;dados_shared_persistence;verificar recorte e definição;numérico;numérico;21;0
+TrainTicket;metricas_por_versao.csv;dados_shared_persistence_estado;dados_shared_persistence_estado;verificar recorte e definição;texto;texto;20;0
+TrainTicket;metricas_por_versao.csv;data;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_versao.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_por_versao.csv;idade_code_age_medio_ponderado;idade_code_age_medio_ponderado;direta após filtro Java e população compatível;numérico;numérico;10;0
+TrainTicket;metricas_por_versao.csv;loc_total;loc_total;direta após filtro Java e população compatível;numérico;numérico;10;0
+TrainTicket;metricas_por_versao.csv;ned_ned;ned_ned;direta após filtro Java e população compatível;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;nms_total;nms_total;direta no nível da tabela;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;number_of_classes;;exclusiva do TrainTicket;numérico;;20;
+TrainTicket;metricas_por_versao.csv;number_of_entities;;exclusiva do TrainTicket;numérico;;20;
+TrainTicket;metricas_por_versao.csv;opn_rest_provisorio;opn_rest_provisorio;verificar recorte e definição;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;ordem_versao;ordem_versao;metadado comum;numérico;numérico;0;0
+TrainTicket;metricas_por_versao.csv;projeto;projeto;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_versao.csv;publicacao_utc;;exclusiva do TrainTicket;texto;;9;
+TrainTicket;metricas_por_versao.csv;total_rest;total_rest;verificar recorte e definição;numérico;numérico;20;0
+TrainTicket;metricas_por_versao.csv;versao;versao;metadado comum;texto;texto;0;0
+TrainTicket;metricas_por_versao.csv;;dados_configuracoes_persistence;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;dados_consumidores_rest;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;dados_dependencias_maven_candidatas;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;dados_entidades_jpa;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;dados_microsservicos;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;dados_persistencia_centralizada;somente no esquema TeaStore;;booleano;;
+TrainTicket;metricas_por_versao.csv;;dados_poms_analisados;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;dados_pontos_chamada_rest;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;dados_servicos_acesso_direto;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;data_snapshot;somente no esquema TeaStore;;texto;;
+TrainTicket;metricas_por_versao.csv;;idade_linhas_analisadas_total;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;loc_media;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;loc_media_sem_registry;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;loc_sem_registry;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_classes_extremas;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_classes_nao_extremas;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_limite_maximo;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_limite_minimo;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_sem_registry_classes_extremas;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_sem_registry_classes_nao_extremas;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_sem_registry_limite_maximo;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_sem_registry_limite_minimo;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_sem_registry_ned;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_sem_registry_servicos_extremos;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_sem_registry_servicos_nao_extremos;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_sem_registry_total_classes;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_sem_registry_total_servicos;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_servicos_extremos;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_servicos_nao_extremos;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_total_classes;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;ned_total_servicos;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;nms_sem_registry;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;opn_rest_sem_registry_provisorio;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;smell_candidatos_god;somente no esquema TeaStore;;texto;;
+TrainTicket;metricas_por_versao.csv;;smell_candidatos_nano;somente no esquema TeaStore;;texto;;
+TrainTicket;metricas_por_versao.csv;;smell_quantidade_candidatos_god;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;smell_quantidade_candidatos_nano;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;smell_quantidade_servicos;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;smell_sem_registry_candidatos_god;somente no esquema TeaStore;;sem observação;;
+TrainTicket;metricas_por_versao.csv;;smell_sem_registry_candidatos_nano;somente no esquema TeaStore;;texto;;
+TrainTicket;metricas_por_versao.csv;;smell_sem_registry_quantidade_candidatos_god;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;smell_sem_registry_quantidade_candidatos_nano;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;smell_sem_registry_quantidade_servicos;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_por_versao.csv;;total_rest_sem_registry;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_servico_por_intervalo.csv;adicionadas;adicionadas;verificar recorte e definição;numérico;numérico;27;0
+TrainTicket;metricas_servico_por_intervalo.csv;change_frequency;change_frequency;direta após filtro Java e população compatível;numérico;numérico;27;0
+TrainTicket;metricas_servico_por_intervalo.csv;code_churn;code_churn;direta após filtro Java e população compatível;numérico;numérico;27;0
+TrainTicket;metricas_servico_por_intervalo.csv;commit;commit;metadado comum;texto;texto;0;0
+TrainTicket;metricas_servico_por_intervalo.csv;commit_anterior;commit_anterior;metadado comum;texto;texto;0;0
+TrainTicket;metricas_servico_por_intervalo.csv;commit_final;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_servico_por_intervalo.csv;commits_repositorio;commits_repositorio;direta no nível da tabela;numérico;numérico;0;0
+TrainTicket;metricas_servico_por_intervalo.csv;contributors_sem_bots;contributors_sem_bots;verificar recorte e definição;numérico;numérico;27;0
+TrainTicket;metricas_servico_por_intervalo.csv;crescimento_loc_anterior;crescimento_loc_anterior;verificar recorte e definição;numérico;numérico;17;0
+TrainTicket;metricas_servico_por_intervalo.csv;crescimento_loc_atual;crescimento_loc_atual;verificar recorte e definição;numérico;numérico;10;0
+TrainTicket;metricas_servico_por_intervalo.csv;crescimento_service_growth_rate;crescimento_service_growth_rate;direta após filtro Java e população compatível;numérico;numérico;27;0
+TrainTicket;metricas_servico_por_intervalo.csv;crescimento_variacao_loc;crescimento_variacao_loc;verificar recorte e definição;numérico;numérico;27;0
+TrainTicket;metricas_servico_por_intervalo.csv;data;data;metadado comum;texto;texto;0;0
+TrainTicket;metricas_servico_por_intervalo.csv;data_anterior;data_anterior;metadado comum;texto;texto;0;0
+TrainTicket;metricas_servico_por_intervalo.csv;data_final;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_servico_por_intervalo.csv;duracao_dias;duracao_dias;direta no nível da tabela;numérico;numérico;0;0
+TrainTicket;metricas_servico_por_intervalo.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_servico_por_intervalo.csv;estado;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;metricas_servico_por_intervalo.csv;number_of_commits;number_of_commits;direta após filtro Java e população compatível;numérico;numérico;27;0
+TrainTicket;metricas_servico_por_intervalo.csv;number_of_contributors;number_of_contributors;direta após filtro Java e população compatível;numérico;numérico;27;0
+TrainTicket;metricas_servico_por_intervalo.csv;ordem_intervalo;ordem_intervalo;metadado comum;numérico;numérico;0;0
+TrainTicket;metricas_servico_por_intervalo.csv;projeto;projeto;metadado comum;texto;texto;0;0
+TrainTicket;metricas_servico_por_intervalo.csv;removidas;removidas;verificar recorte e definição;numérico;numérico;27;0
+TrainTicket;metricas_servico_por_intervalo.csv;service_growth_rate;;exclusiva do TrainTicket;numérico;;27;
+TrainTicket;metricas_servico_por_intervalo.csv;servico;servico;metadado comum;texto;texto;0;0
+TrainTicket;metricas_servico_por_intervalo.csv;versao;versao;metadado comum;texto;texto;0;0
+TrainTicket;metricas_servico_por_intervalo.csv;versao_anterior;versao_anterior;metadado comum;texto;texto;0;0
+TrainTicket;metricas_servico_por_intervalo.csv;;arquivos_alterados_acumulados;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_servico_por_intervalo.csv;;commits_com_conteudo;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_servico_por_intervalo.csv;;crescimento_crescimento_acumulado;somente no esquema TeaStore;;numérico;;
+TrainTicket;metricas_servico_por_intervalo.csv;;crescimento_loc_inicial;somente no esquema TeaStore;;numérico;;
+TrainTicket;reconciliacao_pilotos.csv;anterior;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;reconciliacao_pilotos.csv;atual;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;reconciliacao_pilotos.csv;diferencas_campos;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;reconciliacao_pilotos.csv;piloto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;reconciliacao_pilotos.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;reconciliacao_pilotos.csv;tabela;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;reconciliacao_pilotos.csv;versoes;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;alternativa;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;analisados;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;status_detalhado.csv;ausentes;;exclusiva do TrainTicket;texto;;1264;
+TrainTicket;status_detalhado.csv;categoria;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;commit;;exclusiva do TrainTicket;texto;;144;
+TrainTicket;status_detalhado.csv;commit_anterior;;exclusiva do TrainTicket;texto;;1220;
+TrainTicket;status_detalhado.csv;commit_final;;exclusiva do TrainTicket;texto;;1220;
+TrainTicket;status_detalhado.csv;data_anterior;;exclusiva do TrainTicket;texto;;1220;
+TrainTicket;status_detalhado.csv;data_final;;exclusiva do TrainTicket;texto;;1220;
+TrainTicket;status_detalhado.csv;disponibilidade;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;elegiveis;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;status_detalhado.csv;escopo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;evidencia;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;ferramenta;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;id_catalogo;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;status_detalhado.csv;impacto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;metrica;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;modelo;;exclusiva do TrainTicket;texto;;384;
+TrainTicket;status_detalhado.csv;motivo;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;nao_analisados;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;status_detalhado.csv;observacao;;exclusiva do TrainTicket;texto;;140;
+TrainTicket;status_detalhado.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;revisao_manual;;exclusiva do TrainTicket;booleano;;0;
+TrainTicket;status_detalhado.csv;situacao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;situacao_anterior;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;tentativa;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;versao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_detalhado.csv;versao_anterior;;exclusiva do TrainTicket;texto;;1220;
+TrainTicket;status_metricas.csv;avaliacoes;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;status_metricas.csv;categoria;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_metricas.csv;detalhes;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_metricas.csv;disponibilidade;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_metricas.csv;distribuicao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_metricas.csv;escopos;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_metricas.csv;evidencia;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_metricas.csv;id_catalogo;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;status_metricas.csv;metrica;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_metricas.csv;motivos;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_metricas.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_metricas.csv;situacao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;status_metricas.csv;situacao_anterior;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;tempos.csv;commit;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;tempos.csv;fase;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;tempos.csv;procedimento;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;tempos.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;tempos.csv;segundos;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;tempos.csv;versao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;validacao_consolidacao.csv;chaves;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;validacao_consolidacao.csv;esperado;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;validacao_consolidacao.csv;estado;estado;documental, sem equivalência numérica;texto;texto;0;0
+TrainTicket;validacao_consolidacao.csv;observado;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;validacao_consolidacao.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;validacao_consolidacao.csv;tabela;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;validacao_consolidacao.csv;;fonte;somente no esquema TeaStore;;texto;;
+TrainTicket;validacao_consolidacao.csv;;registros;somente no esquema TeaStore;;numérico;;
+TrainTicket;validacao_consolidacao.csv;;teste;somente no esquema TeaStore;;texto;;
+TrainTicket;versoes.csv;ck;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;classes;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;commit;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;versoes.csv;cyclic_dependency;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;data;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;versoes.csv;dependencias;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;documentos;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;harmonizado_god;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;harmonizado_nano;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;hub_like_dependency;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;idade_java;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;idade_multilingue;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;isolados;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;jpa;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;largest_scc;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;loc_java;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;loc_multilingue;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;ned;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;oficial_god;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;oficial_nano;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;projeto;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;versoes.csv;propagation_cost;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;publicacao_utc;;exclusiva do TrainTicket;texto;;3;
+TrainTicket;versoes.csv;servicos_java;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;servicos_multilingue;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;unstable_dependency_servicos;;exclusiva do TrainTicket;numérico;;0;
+TrainTicket;versoes.csv;versao;;exclusiva do TrainTicket;texto;;0;
+TrainTicket;versoes.csv;wsic;;exclusiva do TrainTicket;numérico;;0;

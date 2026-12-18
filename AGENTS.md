@@ -218,4 +218,67 @@ Armazenar os resultados finais das métricas em:
 
 Preservar as evidências essenciais para auditoria junto aos resultados ou à documentação permanente, mesmo quando os logs completos permanecerem em diretórios locais ignorados pelo Git.
 
-Produzir
+
+## Organização dos arquivos públicos e locais
+
+Durante a análise e extração das métricas, todos os
+processos devem continuar sendo registrados, incluindo
+erros, investigações, correções e resultados dos testes.
+
+Entretanto, nem todos os registros operacionais devem
+ser publicados no repositório GitHub.
+
+### Arquivos permanentes
+
+Armazenar em documentacao/NOME_PROJETO:
+
+- Metodologia utilizada;
+- Relatório final da extração;
+- Relatório de validação;
+- Auditoria final;
+- Limitações técnicas e científicas;
+- Decisões metodológicas;
+- Comandos de reprodução;
+- Evidências essenciais para validação;
+- Compatibilidade com os demais projetos.
+
+### Arquivos locais
+
+Armazenar em execucoes/NOME_PROJETO:
+
+- Relatórios detalhados de erros;
+- Histórico cronológico das atividades;
+- Logs de execução;
+- Tentativas de correção;
+- Resultados intermediários;
+- Relatórios preliminares dos pilotos;
+- Backups;
+- Arquivos temporários;
+- Evidências redundantes.
+
+Esses arquivos devem permanecer disponíveis para
+consulta local, mas não devem ser publicados no GitHub.
+
+As informações metodologicamente relevantes encontradas
+nos relatórios intermediários devem ser incorporadas
+à documentação permanente.
+
+### Arquivo histórico e fonte principal
+
+Após incorporar as decisões metodológicas à documentação permanente, mover os originais operacionais para `execucoes/NOME_PROJETO/arquivo_historico/`. Manter a pasta ignorada pelo Git. Usar `execucoes/organizacao_repositorio/` para inventário, mapa de movimentos e verificações locais.
+
+Preferir a cópia definitiva em resultados quando conteúdo, versão, finalidade, escopo e modelo forem equivalentes. Não deduzir redundância apenas por hash. Preservar pareceres, assinaturas e evidências únicas. Registrar o estado anterior, verificar as referências e testar a reprodução sem acesso ao arquivo histórico. Não alterar medidas nem sobrescrever registros originais durante a organização.
+
+### Verificação antes da publicação
+
+Antes de finalizar a análise de um projeto:
+
+1. Identificar arquivos temporários e redundantes.
+2. Verificar dependências entre arquivos e extratores.
+3. Arquivar localmente os arquivos desnecessários.
+4. Preservar as evidências necessárias à reprodução.
+5. Atualizar a documentação e os caminhos utilizados.
+6. Executar novamente os testes de integridade.
+7. Confirmar que os resultados não foram alterados.
+8. Apresentar um relatório de organização final.
+9. Aguardar autorização antes de realizar commit ou push.

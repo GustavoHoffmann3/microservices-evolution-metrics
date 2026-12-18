@@ -1,0 +1,8 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-verification-code-service;class;ts-verification-code-service\src\main\java\verifycode\controller\VerifyCodeController.java;VerifyCodeController
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-verification-code-service;class;ts-verification-code-service\src\main\java\verifycode\service\impl\VerifyCodeServiceImpl.java;VerifyCodeServiceImpl
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-verification-code-service;interface;ts-verification-code-service\src\main\java\verifycode\service\VerifyCodeService.java;VerifyCodeService
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-verification-code-service;class;ts-verification-code-service\src\main\java\verifycode\util\CookieUtil.java;CookieUtil
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-verification-code-service;class;ts-verification-code-service\src\main\java\verifycode\VerifyCodeApplication.java;VerifyCodeApplication
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-verification-code-service;rest;verifycode.controller.VerifyCodeController;verifycode.controller.VerifyCodeController#imageCode(HttpHeaders, HttpServletRequest, HttpServletResponse)@GetMapping:26
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-verification-code-service;rest;verifycode.controller.VerifyCodeController;verifycode.controller.VerifyCodeController#verifyCode(String, HttpServletRequest, HttpServletResponse, HttpHeaders)@GetMapping:44

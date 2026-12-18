@@ -1,0 +1,7 @@
+# Origem do TrainTicket e das ferramentas
+
+Os dados descrevem o [TrainTicket de FudanSELab](https://github.com/FudanSELab/train-ticket). A [configuração](../../configuracoes/TrainTicket.json) identifica as revisões e o [relatório](../TrainTicket/relatorio_final.md) descreve os recortes. A licença [Apache 2.0](TrainTicket-LICENSE.txt) foi obtida diretamente do objeto LICENSE de 313886e99befb94be6cd45f085c98e0019f59829. Esse estado não tem NOTICE na raiz. As referências a arquivos e linhas identificam a origem das observações estáticas. O código e a implantação do projeto não foram alterados ou incorporados como clone.
+
+A análise CK usa [CK 0.7.0](https://github.com/mauricioaniche/ck/tree/54c21707a7a27a9511dba9a97d19c3554a5a44ac), com [licença Apache 2.0 do commit](https://github.com/mauricioaniche/ck/blob/54c21707a7a27a9511dba9a97d19c3554a5a44ac/LICENSE) e [patch de compatibilidade de compilação](../../ambientes/ck/compatibilidade-ck.patch). As demais ferramentas são dependências externas, incluindo JavaParser, JDK, Maven, Git, cloc, PyDriller, GitPython, NetworkX e Tenetan. Versões e preparação em [comandos](../TrainTicket/comandos.md) e [ambientes](../../ambientes/TrainTicket/). Os binários e ambientes instalados não fazem parte do pacote. Para redistribuir código ou ferramentas adicionais, consultar as respectivas licenças e avisos na versão utilizada.
+
+Origem e licença do piloto de referência em [TeaStore](TeaStore.md).

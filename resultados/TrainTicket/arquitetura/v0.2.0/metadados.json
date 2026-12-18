@@ -1,0 +1,15 @@
+{
+  "commit": "e5ae0c3a4fa951980f9fe5640d6e077ab1852af9",
+  "data": "2021-08-05T19:45:22+08:00",
+  "publicacao_utc": "2021-08-05T11:48:46Z",
+  "versao": "v0.2.0",
+  "intervalo": false,
+  "ferramentas": {
+    "CK": "0.7.0",
+    "JavaParser": "3.26.3",
+    "cloc": "2.12",
+    "Git": "2.54.0.windows.1",
+    "Java_analise": "21.0.9",
+    "dependencias_previstas": "ambientes/requirements-*.txt"
+  }
+}

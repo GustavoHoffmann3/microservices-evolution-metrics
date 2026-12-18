@@ -1,0 +1,33 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;class;ts-order-service\src\main\java\order\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;class;ts-order-service\src\main\java\order\controller\OrderController.java;OrderController
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;class;ts-order-service\src\main\java\order\entity\LeftTicketInfo.java;LeftTicketInfo
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;class;ts-order-service\src\main\java\order\entity\Order.java;Order
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;Document;ts-order-service\src\main\java\order\entity\Order.java;Order
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;class;ts-order-service\src\main\java\order\entity\OrderAlterInfo.java;OrderAlterInfo
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;class;ts-order-service\src\main\java\order\entity\OrderInfo.java;OrderInfo
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;class;ts-order-service\src\main\java\order\entity\OrderSecurity.java;OrderSecurity
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;class;ts-order-service\src\main\java\order\entity\Seat.java;Seat
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;class;ts-order-service\src\main\java\order\entity\SoldTicket.java;SoldTicket
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;class;ts-order-service\src\main\java\order\entity\Ticket.java;Ticket
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;class;ts-order-service\src\main\java\order\init\InitData.java;InitData
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;class;ts-order-service\src\main\java\order\OrderApplication.java;OrderApplication
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;interface;ts-order-service\src\main\java\order\repository\OrderRepository.java;OrderRepository
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;interface;ts-order-service\src\main\java\order\service\OrderService.java;OrderService
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;class;ts-order-service\src\main\java\order\service\OrderServiceImpl.java;OrderServiceImpl
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#addcreateNewOrder(Order, HttpHeaders)@PostMapping:50
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#calculateSoldTicket(Date, String, HttpHeaders)@GetMapping:73
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#createNewOrder(Order, HttpHeaders)@PostMapping:42
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#deleteOrder(String, HttpHeaders)@DeleteMapping:142
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#findAllOrder(HttpHeaders)@GetMapping:152
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#getOrderById(String, HttpHeaders)@GetMapping:98
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#getOrderPrice(String, HttpHeaders)@GetMapping:81
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#getTicketListByDateAndTripId(Seat, HttpHeaders)@PostMapping:35
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#home()@GetMapping:28
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#modifyOrder(String, int, HttpHeaders)@GetMapping:106
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#payOrder(String, HttpHeaders)@GetMapping:90
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#queryOrders(OrderInfo, HttpHeaders)@PostMapping:56
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#queryOrdersForRefresh(OrderInfo, HttpHeaders)@PostMapping:65
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#saveOrderInfo(Order, HttpHeaders)@PutMapping:124
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#securityInfoCheck(Date, String, HttpHeaders)@GetMapping:115
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-order-service;rest;order.controller.OrderController;order.controller.OrderController#updateOrder(Order, HttpHeaders)@PutMapping:133

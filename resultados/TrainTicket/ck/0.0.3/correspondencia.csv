@@ -1,0 +1,620 @@
+﻿projeto;versao;commit;arquivo;classe;tipo;nomeada;agregada;justificativa
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-basic-info-service/src/main/java/adminbasic/controller/AdminBasicInfoController.java;adminbasic.controller.AdminBasicInfoController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-basic-info-service/src/main/java/adminbasic/entity/Station.java;adminbasic.entity.Station;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-basic-info-service/src/main/java/adminbasic/config/SecurityConfig.java;adminbasic.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-basic-info-service/src/main/java/adminbasic/entity/TrainType.java;adminbasic.entity.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-basic-info-service/src/main/java/adminbasic/service/AdminBasicInfoServiceImpl.java;adminbasic.service.AdminBasicInfoServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-basic-info-service/src/main/java/adminbasic/service/AdminBasicInfoService.java;adminbasic.service.AdminBasicInfoService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-basic-info-service/src/main/java/adminbasic/entity/Contacts.java;adminbasic.entity.Contacts;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-basic-info-service/src/main/java/adminbasic/config/SecurityConfig.java;adminbasic.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-basic-info-service/src/main/java/adminbasic/entity/PriceInfo.java;adminbasic.entity.PriceInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-basic-info-service/src/main/java/adminbasic/AdminBasicInfoApplication.java;adminbasic.AdminBasicInfoApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-basic-info-service/src/main/java/adminbasic/entity/Config.java;adminbasic.entity.Config;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-order-service/src/main/java/adminorder/config/SecurityConfig.java;adminorder.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-order-service/src/main/java/adminorder/entity/Order.java;adminorder.entity.Order;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-order-service/src/main/java/adminorder/controller/AdminOrderController.java;adminorder.controller.AdminOrderController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-order-service/src/main/java/adminorder/entity/SeatClass.java;adminorder.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-order-service/src/main/java/adminorder/entity/OrderStatus.java;adminorder.entity.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-order-service/src/main/java/adminorder/service/AdminOrderService.java;adminorder.service.AdminOrderService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-order-service/src/main/java/adminorder/service/AdminOrderServiceImpl.java;adminorder.service.AdminOrderServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-order-service/src/main/java/adminorder/AdminOrderApplication.java;adminorder.AdminOrderApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-order-service/src/main/java/adminorder/service/AdminOrderServiceImpl.java;adminorder.service.AdminOrderServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-order-service/src/main/java/adminorder/service/AdminOrderServiceImpl.java;adminorder.service.AdminOrderServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-order-service/src/main/java/adminorder/config/SecurityConfig.java;adminorder.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-route-service/src/main/java/adminroute/service/AdminRouteServiceImpl.java;adminroute.service.AdminRouteServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-route-service/src/main/java/adminroute/entity/RouteInfo.java;adminroute.entity.RouteInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-route-service/src/main/java/adminroute/controller/AdminRouteController.java;adminroute.controller.AdminRouteController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-route-service/src/main/java/adminroute/config/SecurityConfig.java;adminroute.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-route-service/src/main/java/adminroute/AdminRouteApplication.java;adminroute.AdminRouteApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-route-service/src/main/java/adminroute/entity/Route.java;adminroute.entity.Route;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-route-service/src/main/java/adminroute/service/AdminRouteServiceImpl.java;adminroute.service.AdminRouteServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-route-service/src/main/java/adminroute/service/AdminRouteService.java;adminroute.service.AdminRouteService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-route-service/src/main/java/adminroute/config/SecurityConfig.java;adminroute.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/service/AdminTravelServiceImpl.java;admintravel.service.AdminTravelServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/controller/AdminTravelController.java;admintravel.controller.AdminTravelController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/entity/Route.java;admintravel.entity.Route;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/entity/TrainType.java;admintravel.entity.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/config/SecurityConfig.java;admintravel.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/service/AdminTravelServiceImpl.java;admintravel.service.AdminTravelServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/AdminTravelApplication.java;admintravel.AdminTravelApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/service/AdminTravelServiceImpl.java;admintravel.service.AdminTravelServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/config/SecurityConfig.java;admintravel.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/service/AdminTravelService.java;admintravel.service.AdminTravelService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/entity/AdminTrip.java;admintravel.entity.AdminTrip;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/entity/Trip.java;admintravel.entity.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/entity/TripId.java;admintravel.entity.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/entity/TravelInfo.java;admintravel.entity.TravelInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-travel-service/src/main/java/admintravel/entity/Type.java;admintravel.entity.Type;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-user-service/src/main/java/adminuser/entity/Account.java;adminuser.entity.Account;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-user-service/src/main/java/adminuser/service/AdminUserServiceImpl.java;adminuser.service.AdminUserServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-user-service/src/main/java/adminuser/service/AdminUserServiceImpl.java;adminuser.service.AdminUserServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-user-service/src/main/java/adminuser/service/AdminUserServiceImpl.java;adminuser.service.AdminUserServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-user-service/src/main/java/adminuser/dto/UserDto.java;adminuser.dto.UserDto;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-user-service/src/main/java/adminuser/entity/DocumentType.java;adminuser.entity.DocumentType;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-user-service/src/main/java/adminuser/entity/Gender.java;adminuser.entity.Gender;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-user-service/src/main/java/adminuser/AdminUserApplication.java;adminuser.AdminUserApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-user-service/src/main/java/adminuser/entity/User.java;adminuser.entity.User;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-user-service/src/main/java/adminuser/service/AdminUserService.java;adminuser.service.AdminUserService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-user-service/src/main/java/adminuser/controller/AdminUserController.java;adminuser.controller.AdminUserController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-user-service/src/main/java/adminuser/config/SecurityConfig.java;adminuser.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-admin-user-service/src/main/java/adminuser/config/SecurityConfig.java;adminuser.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-assurance-service/src/main/java/assurance/entity/PlainAssurance.java;assurance.entity.PlainAssurance;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-assurance-service/src/main/java/assurance/config/SecurityConfig.java;assurance.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-assurance-service/src/main/java/assurance/entity/AssuranceTypeBean.java;assurance.entity.AssuranceTypeBean;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-assurance-service/src/main/java/assurance/service/AssuranceServiceImpl.java;assurance.service.AssuranceServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-assurance-service/src/main/java/assurance/repository/AssuranceRepository.java;assurance.repository.AssuranceRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-assurance-service/src/main/java/assurance/service/AssuranceService.java;assurance.service.AssuranceService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-assurance-service/src/main/java/assurance/config/SecurityConfig.java;assurance.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-assurance-service/src/main/java/assurance/controller/AssuranceController.java;assurance.controller.AssuranceController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-assurance-service/src/main/java/assurance/entity/AssuranceType.java;assurance.entity.AssuranceType;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-assurance-service/src/main/java/assurance/AssuranceApplication.java;assurance.AssuranceApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-assurance-service/src/main/java/assurance/entity/Assurance.java;assurance.entity.Assurance;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-assurance-service/src/main/java/assurance/init/InitData.java;assurance.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/service/impl/TokenServiceImpl.java;auth.service.impl.TokenServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/dto/AuthDto.java;auth.dto.AuthDto;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/service/impl/UserServiceImpl.java;auth.service.impl.UserServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/entity/User.java;auth.entity.User;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/AuthApplication.java;auth.AuthApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/config/WebSecurityConfig.java;auth.config.WebSecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/dto/BasicAuthDto.java;auth.dto.BasicAuthDto;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/config/WebSecurityConfig.java;auth.config.WebSecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/service/UserService.java;auth.service.UserService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/constant/InfoConstant.java;auth.constant.InfoConstant;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/security/jwt/JWTProvider.java;auth.security.jwt.JWTProvider;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/service/TokenService.java;auth.service.TokenService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/exception/handler/GlobalExceptionHandler.java;auth.exception.handler.GlobalExceptionHandler;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/dto/TokenDto.java;auth.dto.TokenDto;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/exception/UserOperationException.java;auth.exception.UserOperationException;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/controller/UserController.java;auth.controller.UserController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/security/UserDetailsServiceImpl.java;auth.security.UserDetailsServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/constant/AuthConstant.java;auth.constant.AuthConstant;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/repository/UserRepository.java;auth.repository.UserRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/controller/AuthController.java;auth.controller.AuthController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-auth-service/src/main/java/auth/init/InitUser.java;auth.init.InitUser;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/entity/Trip.java;fdse.microservice.entity.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/entity/TravelResult.java;fdse.microservice.entity.TravelResult;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/controller/BasicController.java;fdse.microservice.controller.BasicController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/entity/PriceConfig.java;fdse.microservice.entity.PriceConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/config/SecurityConfig.java;fdse.microservice.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/entity/Type.java;fdse.microservice.entity.Type;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/BasicApplication.java;fdse.microservice.BasicApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/entity/Travel.java;fdse.microservice.entity.Travel;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/entity/TripId.java;fdse.microservice.entity.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/service/BasicService.java;fdse.microservice.service.BasicService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/entity/TrainType.java;fdse.microservice.entity.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/entity/Route.java;fdse.microservice.entity.Route;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/service/BasicServiceImpl.java;fdse.microservice.service.BasicServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/entity/Contacts.java;fdse.microservice.entity.Contacts;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-basic-service/src/main/java/fdse/microservice/config/SecurityConfig.java;fdse.microservice.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/entity/DocumentType.java;cancel.entity.DocumentType;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/config/SecurityConfig.java;cancel.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/controller/CancelController.java;cancel.controller.CancelController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/entity/GetAccountByIdInfo.java;cancel.entity.GetAccountByIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/service/CancelServiceImpl.java;cancel.service.CancelServiceImpl$Anonymous3;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/entity/User.java;cancel.entity.User;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/service/CancelServiceImpl.java;cancel.service.CancelServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/service/CancelServiceImpl.java;cancel.service.CancelServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/entity/GetAccountByIdResult.java;cancel.entity.GetAccountByIdResult;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/CancelApplication.java;cancel.CancelApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/config/SecurityConfig.java;cancel.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/entity/Order.java;cancel.entity.Order;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/service/CancelService.java;cancel.service.CancelService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/entity/SeatClass.java;cancel.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/service/CancelServiceImpl.java;cancel.service.CancelServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/entity/GetOrderByIdInfo.java;cancel.entity.GetOrderByIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/entity/Gender.java;cancel.entity.Gender;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/entity/Account.java;cancel.entity.Account;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/entity/VerifyResult.java;cancel.entity.VerifyResult;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/entity/NotifyInfo.java;cancel.entity.NotifyInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-cancel-service/src/main/java/cancel/entity/OrderStatus.java;cancel.entity.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-config-service/src/main/java/config/service/ConfigService.java;config.service.ConfigService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-config-service/src/main/java/config/ConfigApplication.java;config.ConfigApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-config-service/src/main/java/config/entity/Config.java;config.entity.Config;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-config-service/src/main/java/config/SecurityConfig.java;config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-config-service/src/main/java/config/controller/ConfigController.java;config.controller.ConfigController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-config-service/src/main/java/config/service/ConfigServiceImpl.java;config.service.ConfigServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-config-service/src/main/java/config/init/InitData.java;config.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-config-service/src/main/java/config/SecurityConfig.java;config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-config-service/src/main/java/config/repository/ConfigRepository.java;config.repository.ConfigRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-price-service/src/main/java/consignprice/config/SecurityConfig.java;consignprice.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-price-service/src/main/java/consignprice/service/ConsignPriceService.java;consignprice.service.ConsignPriceService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-price-service/src/main/java/consignprice/entity/ConsignPrice.java;consignprice.entity.ConsignPrice;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-price-service/src/main/java/consignprice/repository/ConsignPriceConfigRepository.java;consignprice.repository.ConsignPriceConfigRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-price-service/src/main/java/consignprice/controller/ConsignPriceController.java;consignprice.controller.ConsignPriceController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-price-service/src/main/java/consignprice/ConsignPriceApplication.java;consignprice.ConsignPriceApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-price-service/src/main/java/consignprice/service/ConsignPriceServiceImpl.java;consignprice.service.ConsignPriceServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-price-service/src/main/java/consignprice/init/InitData.java;consignprice.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-price-service/src/main/java/consignprice/config/SecurityConfig.java;consignprice.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-service/src/main/java/consign/ConsignApplication.java;consign.ConsignApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-service/src/main/java/consign/controller/ConsignController.java;consign.controller.ConsignController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-service/src/main/java/consign/entity/ConsignRecord.java;consign.entity.ConsignRecord;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-service/src/main/java/consign/service/ConsignServiceImpl.java;consign.service.ConsignServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-service/src/main/java/consign/entity/Consign.java;consign.entity.Consign;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-service/src/main/java/consign/entity/GetPriceDomain.java;consign.entity.GetPriceDomain;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-service/src/main/java/consign/config/SecurityConfig.java;consign.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-service/src/main/java/consign/service/ConsignServiceImpl.java;consign.service.ConsignServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-service/src/main/java/consign/service/ConsignServiceImpl.java;consign.service.ConsignServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-service/src/main/java/consign/repository/ConsignRepository.java;consign.repository.ConsignRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-service/src/main/java/consign/service/ConsignService.java;consign.service.ConsignService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-service/src/main/java/consign/config/SecurityConfig.java;consign.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-consign-service/src/main/java/consign/entity/InsertConsignRecordResult.java;consign.entity.InsertConsignRecordResult;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-contacts-service/src/main/java/contacts/entity/DocumentType.java;contacts.entity.DocumentType;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-contacts-service/src/main/java/contacts/config/SecurityConfig.java;contacts.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-contacts-service/src/main/java/contacts/service/ContactsServiceImpl.java;contacts.service.ContactsServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-contacts-service/src/main/java/contacts/service/ContactsService.java;contacts.service.ContactsService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-contacts-service/src/main/java/contacts/init/InitData.java;contacts.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-contacts-service/src/main/java/contacts/config/SecurityConfig.java;contacts.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-contacts-service/src/main/java/contacts/ContactsApplication.java;contacts.ContactsApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-contacts-service/src/main/java/contacts/entity/Contacts.java;contacts.entity.Contacts;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-contacts-service/src/main/java/contacts/repository/ContactsRepository.java;contacts.repository.ContactsRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-contacts-service/src/main/java/contacts/controller/ContactsController.java;contacts.controller.ContactsController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-execute-service/src/main/java/execute/config/SecurityConfig.java;execute.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-execute-service/src/main/java/execute/entity/Order.java;execute.entity.Order;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-execute-service/src/main/java/execute/controller/ExecuteControlller.java;execute.controller.ExecuteControlller;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-execute-service/src/main/java/execute/entity/OrderStatus.java;execute.entity.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-execute-service/src/main/java/execute/serivce/ExecuteServiceImpl.java;execute.serivce.ExecuteServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-execute-service/src/main/java/execute/serivce/ExecuteService.java;execute.serivce.ExecuteService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-execute-service/src/main/java/execute/entity/SeatClass.java;execute.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-execute-service/src/main/java/execute/serivce/ExecuteServiceImpl.java;execute.serivce.ExecuteServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-execute-service/src/main/java/execute/serivce/ExecuteServiceImpl.java;execute.serivce.ExecuteServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-execute-service/src/main/java/execute/config/SecurityConfig.java;execute.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-execute-service/src/main/java/execute/ExecuteApplication.java;execute.ExecuteApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-map-service/src/main/java/food/entity/TrainFood.java;food.entity.TrainFood;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-map-service/src/main/java/food/FoodMapApplication.java;food.FoodMapApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-map-service/src/main/java/food/controller/TrainFoodController.java;food.controller.TrainFoodController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-map-service/src/main/java/food/repository/TrainFoodRepository.java;food.repository.TrainFoodRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-map-service/src/main/java/food/repository/FoodStoreRepository.java;food.repository.FoodStoreRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-map-service/src/main/java/food/init/InitData.java;food.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-map-service/src/main/java/food/service/FoodMapServiceImpl.java;food.service.FoodMapServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-map-service/src/main/java/food/config/SecurityConfig.java;food.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-map-service/src/main/java/food/controller/FoodStoreController.java;food.controller.FoodStoreController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-map-service/src/main/java/food/entity/Food.java;food.entity.Food;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-map-service/src/main/java/food/service/FoodMapService.java;food.service.FoodMapService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-map-service/src/main/java/food/entity/FoodStore.java;food.entity.FoodStore;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-map-service/src/main/java/food/config/SecurityConfig.java;food.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/config/SecurityConfig.java;foodsearch.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/entity/TrainFood.java;foodsearch.entity.TrainFood;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/entity/FoodOrder.java;foodsearch.entity.FoodOrder;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/FoodApplication.java;foodsearch.FoodApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/config/SecurityConfig.java;foodsearch.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/service/FoodServiceImpl.java;foodsearch.service.FoodServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/entity/AllTripFood.java;foodsearch.entity.AllTripFood;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/service/FoodService.java;foodsearch.service.FoodService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/entity/Food.java;foodsearch.entity.Food;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/entity/FoodStore.java;foodsearch.entity.FoodStore;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/service/FoodServiceImpl.java;foodsearch.service.FoodServiceImpl$Anonymous3;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/service/FoodServiceImpl.java;foodsearch.service.FoodServiceImpl$Anonymous4;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/controller/FoodController.java;foodsearch.controller.FoodController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/service/FoodServiceImpl.java;foodsearch.service.FoodServiceImpl$Anonymous5;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/repository/FoodOrderRepository.java;foodsearch.repository.FoodOrderRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/service/FoodServiceImpl.java;foodsearch.service.FoodServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/service/FoodServiceImpl.java;foodsearch.service.FoodServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-food-service/src/main/java/foodsearch/entity/Route.java;foodsearch.entity.Route;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/entity/SeatClass.java;inside_payment.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/service/InsidePaymentService.java;inside_payment.service.InsidePaymentService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/service/InsidePaymentServiceImpl.java;inside_payment.service.InsidePaymentServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/config/SecurityConfig.java;inside_payment.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/repository/PaymentRepository.java;inside_payment.repository.PaymentRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/entity/AccountInfo.java;inside_payment.entity.AccountInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/entity/Order.java;inside_payment.entity.Order;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/util/CookieUtil.java;inside_payment.util.CookieUtil;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/entity/OrderStatus.java;inside_payment.entity.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/config/SecurityConfig.java;inside_payment.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/init/InitData.java;inside_payment.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/entity/OutsidePaymentInfo.java;inside_payment.entity.OutsidePaymentInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/entity/PaymentType.java;inside_payment.entity.PaymentType;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/controller/InsidePaymentController.java;inside_payment.controller.InsidePaymentController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/entity/PaymentInfo.java;inside_payment.entity.PaymentInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/repository/AddMoneyRepository.java;inside_payment.repository.AddMoneyRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/entity/MoneyType.java;inside_payment.entity.MoneyType;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/async/AsyncTask.java;inside_payment.async.AsyncTask;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/async/ExecutorConfig.java;inside_payment.async.ExecutorConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/entity/Balance.java;inside_payment.entity.Balance;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/service/InsidePaymentServiceImpl.java;inside_payment.service.InsidePaymentServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/entity/Payment.java;inside_payment.entity.Payment;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/InsidePaymentApplication.java;inside_payment.InsidePaymentApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-inside-payment-service/src/main/java/inside_payment/entity/Money.java;inside_payment.entity.Money;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-notification-service/src/main/java/notification/config/EmailConfig.java;notification.config.EmailConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-notification-service/src/main/java/notification/config/EmailProperties.java;notification.config.EmailProperties;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-notification-service/src/main/java/notification/controller/NotificationController.java;notification.controller.NotificationController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-notification-service/src/main/java/notification/service/MailService.java;notification.service.MailService;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-notification-service/src/main/java/notification/service/NotificationService.java;notification.service.NotificationService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-notification-service/src/main/java/notification/NotificationApplication.java;notification.NotificationApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-notification-service/src/main/java/notification/service/NotificationServiceImpl.java;notification.service.NotificationServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-notification-service/src/main/java/notification/config/SecurityConfig.java;notification.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-notification-service/src/main/java/notification/config/SecurityConfig.java;notification.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-notification-service/src/main/java/notification/entity/NotifyInfo.java;notification.entity.NotifyInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-notification-service/src/main/java/notification/entity/Mail.java;notification.entity.Mail;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/entity/OrderStatus.java;other.entity.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/entity/SoldTicket.java;other.entity.SoldTicket;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/entity/Ticket.java;other.entity.Ticket;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/repository/OrderOtherRepository.java;other.repository.OrderOtherRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/service/OrderOtherServiceImpl.java;other.service.OrderOtherServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/config/SecurityConfig.java;other.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/entity/SeatClass.java;other.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/service/OrderOtherServiceImpl.java;other.service.OrderOtherServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/entity/QueryInfo.java;other.entity.QueryInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/entity/TrainType.java;other.entity.TrainType;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/init/InitData.java;other.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/config/SecurityConfig.java;other.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/entity/LeftTicketInfo.java;other.entity.LeftTicketInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/controller/OrderOtherController.java;other.controller.OrderOtherController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/entity/OrderAlterInfo.java;other.entity.OrderAlterInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/OrderOtherApplication.java;other.OrderOtherApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/entity/Order.java;other.entity.Order;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/entity/OrderSecurity.java;other.entity.OrderSecurity;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/entity/Seat.java;other.entity.Seat;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-other-service/src/main/java/other/service/OrderOtherService.java;other.service.OrderOtherService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/entity/OrderStatus.java;order.entity.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/entity/Ticket.java;order.entity.Ticket;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/entity/Seat.java;order.entity.Seat;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/entity/OrderSecurity.java;order.entity.OrderSecurity;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/entity/SeatClass.java;order.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/entity/SoldTicket.java;order.entity.SoldTicket;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/controller/OrderController.java;order.controller.OrderController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/service/OrderServiceImpl.java;order.service.OrderServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/service/OrderService.java;order.service.OrderService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/config/SecurityConfig.java;order.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/OrderApplication.java;order.OrderApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/entity/Order.java;order.entity.Order;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/entity/OrderInfo.java;order.entity.OrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/config/SecurityConfig.java;order.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/init/InitData.java;order.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/entity/TrainType.java;order.entity.TrainType;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/service/OrderServiceImpl.java;order.service.OrderServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/repository/OrderRepository.java;order.repository.OrderRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/entity/LeftTicketInfo.java;order.entity.LeftTicketInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-order-service/src/main/java/order/entity/OrderAlterInfo.java;order.entity.OrderAlterInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-payment-service/src/main/java/com/trainticket/entity/Money.java;com.trainticket.entity.Money;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-payment-service/src/main/java/com/trainticket/config/SecurityConfig.java;com.trainticket.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-payment-service/src/main/java/com/trainticket/repository/PaymentRepository.java;com.trainticket.repository.PaymentRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-payment-service/src/main/java/com/trainticket/service/PaymentService.java;com.trainticket.service.PaymentService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-payment-service/src/main/java/com/trainticket/repository/AddMoneyRepository.java;com.trainticket.repository.AddMoneyRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-payment-service/src/main/java/com/trainticket/service/PaymentServiceImpl.java;com.trainticket.service.PaymentServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-payment-service/src/main/java/com/trainticket/init/InitData.java;com.trainticket.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-payment-service/src/main/java/com/trainticket/entity/Payment.java;com.trainticket.entity.Payment;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-payment-service/src/main/java/com/trainticket/PaymentApplication.java;com.trainticket.PaymentApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-payment-service/src/main/java/com/trainticket/controller/PaymentController.java;com.trainticket.controller.PaymentController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-payment-service/src/main/java/com/trainticket/config/SecurityConfig.java;com.trainticket.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/Consign.java;preserveOther.entity.Consign;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/Gender.java;preserveOther.entity.Gender;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/Order.java;preserveOther.entity.Order;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/DocumentType.java;preserveOther.entity.DocumentType;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/TrainType.java;preserveOther.entity.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/User.java;preserveOther.entity.User;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/TravelResult.java;preserveOther.entity.TravelResult;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/service/PreserveOtherServiceImpl.java;preserveOther.service.PreserveOtherServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/TripId.java;preserveOther.entity.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/OrderTicketsInfo.java;preserveOther.entity.OrderTicketsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/OrderStatus.java;preserveOther.entity.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/config/SecurityConfig.java;preserveOther.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/Seat.java;preserveOther.entity.Seat;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/PreserveOtherApplication.java;preserveOther.PreserveOtherApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/SeatClass.java;preserveOther.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/FoodOrder.java;preserveOther.entity.FoodOrder;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/Ticket.java;preserveOther.entity.Ticket;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/service/PreserveOtherServiceImpl.java;preserveOther.service.PreserveOtherServiceImpl$Anonymous8;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/TripAllDetailInfo.java;preserveOther.entity.TripAllDetailInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/service/PreserveOtherServiceImpl.java;preserveOther.service.PreserveOtherServiceImpl$Anonymous7;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/Contacts.java;preserveOther.entity.Contacts;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/service/PreserveOtherServiceImpl.java;preserveOther.service.PreserveOtherServiceImpl$Anonymous6;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/service/PreserveOtherServiceImpl.java;preserveOther.service.PreserveOtherServiceImpl$Anonymous5;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/service/PreserveOtherServiceImpl.java;preserveOther.service.PreserveOtherServiceImpl$Anonymous4;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/service/PreserveOtherServiceImpl.java;preserveOther.service.PreserveOtherServiceImpl$Anonymous3;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/service/PreserveOtherServiceImpl.java;preserveOther.service.PreserveOtherServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/service/PreserveOtherServiceImpl.java;preserveOther.service.PreserveOtherServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/config/SecurityConfig.java;preserveOther.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/TripAllDetail.java;preserveOther.entity.TripAllDetail;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/AssuranceType.java;preserveOther.entity.AssuranceType;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/service/PreserveOtherService.java;preserveOther.service.PreserveOtherService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/Trip.java;preserveOther.entity.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/Assurance.java;preserveOther.entity.Assurance;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/TripResponse.java;preserveOther.entity.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/Type.java;preserveOther.entity.Type;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/Account.java;preserveOther.entity.Account;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/Travel.java;preserveOther.entity.Travel;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/controller/PreserveOtherController.java;preserveOther.controller.PreserveOtherController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-other-service/src/main/java/preserveOther/entity/NotifyInfo.java;preserveOther.entity.NotifyInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/TripAllDetailInfo.java;preserve.entity.TripAllDetailInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/PreserveApplication.java;preserve.PreserveApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/AssuranceType.java;preserve.entity.AssuranceType;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/Order.java;preserve.entity.Order;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/NotifyInfo.java;preserve.entity.NotifyInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/Trip.java;preserve.entity.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/service/PreserveService.java;preserve.service.PreserveService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/TripId.java;preserve.entity.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/Assurance.java;preserve.entity.Assurance;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/Contacts.java;preserve.entity.Contacts;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/Consign.java;preserve.entity.Consign;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/config/SecurityConfig.java;preserve.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/OrderTicketsInfo.java;preserve.entity.OrderTicketsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/SeatClass.java;preserve.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/service/PreserveServiceImpl.java;preserve.service.PreserveServiceImpl$Anonymous5;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/Account.java;preserve.entity.Account;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/service/PreserveServiceImpl.java;preserve.service.PreserveServiceImpl$Anonymous6;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/service/PreserveServiceImpl.java;preserve.service.PreserveServiceImpl$Anonymous3;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/service/PreserveServiceImpl.java;preserve.service.PreserveServiceImpl$Anonymous4;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/service/PreserveServiceImpl.java;preserve.service.PreserveServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/service/PreserveServiceImpl.java;preserve.service.PreserveServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/DocumentType.java;preserve.entity.DocumentType;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/config/SecurityConfig.java;preserve.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/OrderTicketsResult.java;preserve.entity.OrderTicketsResult;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/service/PreserveServiceImpl.java;preserve.service.PreserveServiceImpl$Anonymous7;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/Seat.java;preserve.entity.Seat;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/TrainType.java;preserve.entity.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/TripResponse.java;preserve.entity.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/Type.java;preserve.entity.Type;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/TravelResult.java;preserve.entity.TravelResult;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/service/PreserveServiceImpl.java;preserve.service.PreserveServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/controller/PreserveController.java;preserve.controller.PreserveController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/OrderStatus.java;preserve.entity.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/TripAllDetail.java;preserve.entity.TripAllDetail;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/Ticket.java;preserve.entity.Ticket;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/Gender.java;preserve.entity.Gender;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/User.java;preserve.entity.User;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/Travel.java;preserve.entity.Travel;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-preserve-service/src/main/java/preserve/entity/FoodOrder.java;preserve.entity.FoodOrder;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-price-service/src/main/java/price/entity/PriceConfig.java;price.entity.PriceConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-price-service/src/main/java/price/config/SecurityConfig.java;price.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-price-service/src/main/java/price/PriceApplication.java;price.PriceApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-price-service/src/main/java/price/service/PriceServiceImpl.java;price.service.PriceServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-price-service/src/main/java/price/config/SecurityConfig.java;price.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-price-service/src/main/java/price/entity/TrainType.java;price.entity.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-price-service/src/main/java/price/repository/PriceConfigRepository.java;price.repository.PriceConfigRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-price-service/src/main/java/price/init/InitData.java;price.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-price-service/src/main/java/price/service/PriceService.java;price.service.PriceService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-price-service/src/main/java/price/controller/PriceController.java;price.controller.PriceController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/Type.java;rebook.entity.Type;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/RebookInfo.java;rebook.entity.RebookInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/service/RebookServiceImpl.java;rebook.service.RebookServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/service/RebookServiceImpl.java;rebook.service.RebookServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/Order.java;rebook.entity.Order;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/service/RebookService.java;rebook.service.RebookService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/service/RebookServiceImpl.java;rebook.service.RebookServiceImpl$Anonymous3;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/PaymentDifferenceInfo.java;rebook.entity.PaymentDifferenceInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/Seat.java;rebook.entity.Seat;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/TripResponse.java;rebook.entity.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/TripAllDetailInfo.java;rebook.entity.TripAllDetailInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/OrderTicketsInfo.java;rebook.entity.OrderTicketsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/service/RebookServiceImpl.java;rebook.service.RebookServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/TripId.java;rebook.entity.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/Trip.java;rebook.entity.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/TripAllDetail.java;rebook.entity.TripAllDetail;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/config/SecurityConfig.java;rebook.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/controller/RebookController.java;rebook.controller.RebookController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/config/SecurityConfig.java;rebook.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/VerifyResult.java;rebook.entity.VerifyResult;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/Contacts.java;rebook.entity.Contacts;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/Ticket.java;rebook.entity.Ticket;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/OrderStatus.java;rebook.entity.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/RebookApplication.java;rebook.RebookApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-rebook-service/src/main/java/rebook/entity/SeatClass.java;rebook.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/service/RoutePlanServiceImpl.java;plan.service.RoutePlanServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/service/RoutePlanService.java;plan.service.RoutePlanService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/config/SecurityConfig.java;plan.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/entity/TripAllDetailInfo.java;plan.entity.TripAllDetailInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/entity/Type.java;plan.entity.Type;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/service/RoutePlanServiceImpl.java;plan.service.RoutePlanServiceImpl$Anonymous9;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/service/RoutePlanServiceImpl.java;plan.service.RoutePlanServiceImpl$Anonymous8;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/service/RoutePlanServiceImpl.java;plan.service.RoutePlanServiceImpl$Anonymous7;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/service/RoutePlanServiceImpl.java;plan.service.RoutePlanServiceImpl$Anonymous6;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/service/RoutePlanServiceImpl.java;plan.service.RoutePlanServiceImpl$Anonymous5;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/service/RoutePlanServiceImpl.java;plan.service.RoutePlanServiceImpl$Anonymous4;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/entity/RoutePlanResultUnit.java;plan.entity.RoutePlanResultUnit;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/service/RoutePlanServiceImpl.java;plan.service.RoutePlanServiceImpl$Anonymous3;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/service/RoutePlanServiceImpl.java;plan.service.RoutePlanServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/entity/TripResponse.java;plan.entity.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/service/RoutePlanServiceImpl.java;plan.service.RoutePlanServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/entity/Route.java;plan.entity.Route;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/entity/RoutePlanInfo.java;plan.entity.RoutePlanInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/controller/RoutePlanController.java;plan.controller.RoutePlanController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/entity/Trip.java;plan.entity.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/entity/TripId.java;plan.entity.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/entity/TripInfo.java;plan.entity.TripInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/config/SecurityConfig.java;plan.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/RoutePlanApplication.java;plan.RoutePlanApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-plan-service/src/main/java/plan/entity/TripAllDetail.java;plan.entity.TripAllDetail;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-service/src/main/java/route/config/SecurityConfig.java;route.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-service/src/main/java/route/entity/Route.java;route.entity.Route;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-service/src/main/java/route/service/RouteService.java;route.service.RouteService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-service/src/main/java/route/service/RouteServiceImpl.java;route.service.RouteServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-service/src/main/java/route/repository/RouteRepository.java;route.repository.RouteRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-service/src/main/java/route/entity/RouteInfo.java;route.entity.RouteInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-service/src/main/java/route/config/SecurityConfig.java;route.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-service/src/main/java/route/RouteApplication.java;route.RouteApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-service/src/main/java/route/controller/RouteController.java;route.controller.RouteController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-route-service/src/main/java/route/init/InitData.java;route.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl$Anonymous12;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl$Anonymous13;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/controller/SeatController.java;seat.controller.SeatController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl$Anonymous10;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl$Anonymous11;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl$Anonymous9;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/entity/Ticket.java;seat.entity.Ticket;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl$Anonymous7;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl$Anonymous8;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/config/SecurityConfig.java;seat.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/config/SecurityConfig.java;seat.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/entity/SeatClass.java;seat.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/entity/Seat.java;seat.entity.Seat;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/entity/Route.java;seat.entity.Route;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl$Anonymous5;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl$Anonymous6;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatService.java;seat.service.SeatService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl$Anonymous3;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl$Anonymous4;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/entity/TrainType.java;seat.entity.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/entity/LeftTicketInfo.java;seat.entity.LeftTicketInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/SeatApplication.java;seat.SeatApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-seat-service/src/main/java/seat/entity/Config.java;seat.entity.Config;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/service/SecurityServiceImpl.java;security.service.SecurityServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/service/SecurityServiceImpl.java;security.service.SecurityServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/service/SecurityServiceImpl.java;security.service.SecurityServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/config/SecurityConfig.java;security.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/entity/OrderSecurity.java;security.entity.OrderSecurity;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/entity/SecurityConfig.java;security.entity.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/entity/SeatClass.java;security.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/service/SecurityService.java;security.service.SecurityService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/controller/SecurityController.java;security.controller.SecurityController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/entity/Order.java;security.entity.Order;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/entity/OrderStatus.java;security.entity.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/repository/SecurityRepository.java;security.repository.SecurityRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/SecurityApplication.java;security.SecurityApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/config/SecurityConfig.java;security.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-security-service/src/main/java/security/init/InitData.java;security.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-station-service/src/main/java/fdse/microservice/entity/Station.java;fdse.microservice.entity.Station;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-station-service/src/main/java/fdse/microservice/service/StationService.java;fdse.microservice.service.StationService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-station-service/src/main/java/fdse/microservice/config/SecurityConfig.java;fdse.microservice.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-station-service/src/main/java/fdse/microservice/controller/StationController.java;fdse.microservice.controller.StationController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-station-service/src/main/java/fdse/microservice/init/InitData.java;fdse.microservice.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-station-service/src/main/java/fdse/microservice/StationApplication.java;fdse.microservice.StationApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-station-service/src/main/java/fdse/microservice/repository/StationRepository.java;fdse.microservice.repository.StationRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-station-service/src/main/java/fdse/microservice/service/StationServiceImpl.java;fdse.microservice.service.StationServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-station-service/src/main/java/fdse/microservice/config/SecurityConfig.java;fdse.microservice.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-ticketinfo-service/src/main/java/ticketinfo/entity/Travel.java;ticketinfo.entity.Travel;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-ticketinfo-service/src/main/java/ticketinfo/entity/TripId.java;ticketinfo.entity.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-ticketinfo-service/src/main/java/ticketinfo/service/TicketInfoService.java;ticketinfo.service.TicketInfoService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-ticketinfo-service/src/main/java/ticketinfo/entity/TravelResult.java;ticketinfo.entity.TravelResult;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-ticketinfo-service/src/main/java/ticketinfo/entity/TrainType.java;ticketinfo.entity.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-ticketinfo-service/src/main/java/ticketinfo/config/SecurityConfig.java;ticketinfo.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-ticketinfo-service/src/main/java/ticketinfo/entity/Type.java;ticketinfo.entity.Type;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-ticketinfo-service/src/main/java/ticketinfo/service/TicketInfoServiceImpl.java;ticketinfo.service.TicketInfoServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-ticketinfo-service/src/main/java/ticketinfo/config/SecurityConfig.java;ticketinfo.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-ticketinfo-service/src/main/java/ticketinfo/TicketInfoApplication.java;ticketinfo.TicketInfoApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-ticketinfo-service/src/main/java/ticketinfo/controller/TicketInfoController.java;ticketinfo.controller.TicketInfoController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-ticketinfo-service/src/main/java/ticketinfo/entity/Trip.java;ticketinfo.entity.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-train-service/src/main/java/train/repository/TrainTypeRepository.java;train.repository.TrainTypeRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-train-service/src/main/java/train/service/TrainService.java;train.service.TrainService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-train-service/src/main/java/train/entity/TrainType.java;train.entity.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-train-service/src/main/java/train/service/TrainServiceImpl.java;train.service.TrainServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-train-service/src/main/java/train/config/SecurityConfig.java;train.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-train-service/src/main/java/train/TrainApplication.java;train.TrainApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-train-service/src/main/java/train/init/InitData.java;train.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-train-service/src/main/java/train/config/SecurityConfig.java;train.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-train-service/src/main/java/train/controller/TrainController.java;train.controller.TrainController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/entity/RoutePlanResultUnit.java;travelplan.entity.RoutePlanResultUnit;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/service/TravelPlanServiceImpl.java;travelplan.service.TravelPlanServiceImpl$Anonymous5;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/service/TravelPlanServiceImpl.java;travelplan.service.TravelPlanServiceImpl$Anonymous6;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/service/TravelPlanServiceImpl.java;travelplan.service.TravelPlanServiceImpl$Anonymous3;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/service/TravelPlanServiceImpl.java;travelplan.service.TravelPlanServiceImpl$Anonymous4;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/service/TravelPlanServiceImpl.java;travelplan.service.TravelPlanServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/service/TravelPlanServiceImpl.java;travelplan.service.TravelPlanServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/controller/TravelPlanController.java;travelplan.controller.TravelPlanController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/entity/TripInfo.java;travelplan.entity.TripInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/entity/Trip.java;travelplan.entity.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/service/TravelPlanServiceImpl.java;travelplan.service.TravelPlanServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/service/TravelPlanService.java;travelplan.service.TravelPlanService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/entity/TrainTypeEnum.java;travelplan.entity.TrainTypeEnum;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/config/SecurityConfig.java;travelplan.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/config/SecurityConfig.java;travelplan.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/entity/TravelAdvanceResultUnit.java;travelplan.entity.TravelAdvanceResultUnit;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/entity/TransferTravelInfo.java;travelplan.entity.TransferTravelInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/entity/RoutePlanInfo.java;travelplan.entity.RoutePlanInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/entity/Seat.java;travelplan.entity.Seat;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/entity/TransferTravelResult.java;travelplan.entity.TransferTravelResult;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/entity/TripId.java;travelplan.entity.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/service/TravelPlanServiceImpl.java;travelplan.service.TravelPlanServiceImpl$Anonymous7;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/TravelPlanApplication.java;travelplan.TravelPlanApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/entity/SeatClass.java;travelplan.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/entity/TripResponse.java;travelplan.entity.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-plan-service/src/main/java/travelplan/service/TravelPlanServiceImpl.java;travelplan.service.TravelPlanServiceImpl$Anonymous8;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/TravelInfo.java;travel.entity.TravelInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/Seat.java;travel.entity.Seat;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/init/InitData.java;travel.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/TripAllDetail.java;travel.entity.TripAllDetail;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/controller/TravelController.java;travel.controller.TravelController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/Route.java;travel.entity.Route;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/AdminTrip.java;travel.entity.AdminTrip;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/service/TravelServiceImpl.java;travel.service.TravelServiceImpl$Anonymous3;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/TravelApplication.java;travel.TravelApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/service/TravelServiceImpl.java;travel.service.TravelServiceImpl$Anonymous4;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/service/TravelService.java;travel.service.TravelService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/SeatClass.java;travel.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/service/TravelServiceImpl.java;travel.service.TravelServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/Type.java;travel.entity.Type;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/service/TravelServiceImpl.java;travel.service.TravelServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/config/SecurityConfig.java;travel.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/SoldTicket.java;travel.entity.SoldTicket;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/TrainType.java;travel.entity.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/Trip.java;travel.entity.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/config/SecurityConfig.java;travel.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/TripResponse.java;travel.entity.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/Travel.java;travel.entity.Travel;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/TripId.java;travel.entity.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/TripInfo.java;travel.entity.TripInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/TravelResult.java;travel.entity.TravelResult;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/entity/TripAllDetailInfo.java;travel.entity.TripAllDetailInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/repository/TripRepository.java;travel.repository.TripRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel-service/src/main/java/travel/service/TravelServiceImpl.java;travel.service.TravelServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/TripResponse.java;travel2.entity.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/service/Travel2ServiceImpl.java;travel2.service.Travel2ServiceImpl$Anonymous4;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/service/Travel2ServiceImpl.java;travel2.service.Travel2ServiceImpl$Anonymous3;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/service/Travel2ServiceImpl.java;travel2.service.Travel2ServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/controller/Travel2Controller.java;travel2.controller.Travel2Controller;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/TripId.java;travel2.entity.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/service/Travel2ServiceImpl.java;travel2.service.Travel2ServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/TravelInfo.java;travel2.entity.TravelInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/config/SecurityConfig.java;travel2.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/Trip.java;travel2.entity.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/service/Travel2ServiceImpl.java;travel2.service.Travel2ServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/Travel.java;travel2.entity.Travel;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/repository/TripRepository.java;travel2.repository.TripRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/Type.java;travel2.entity.Type;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/TrainType.java;travel2.entity.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/service/Travel2Service.java;travel2.service.Travel2Service;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/Travel2Application.java;travel2.Travel2Application;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/AdminTrip.java;travel2.entity.AdminTrip;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/SoldTicket.java;travel2.entity.SoldTicket;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/TravelResult.java;travel2.entity.TravelResult;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/Route.java;travel2.entity.Route;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/TripInfo.java;travel2.entity.TripInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/init/InitData.java;travel2.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/Seat.java;travel2.entity.Seat;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/SeatClass.java;travel2.entity.SeatClass;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/config/SecurityConfig.java;travel2.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/TripAllDetailInfo.java;travel2.entity.TripAllDetailInfo;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/entity/TripAllDetail.java;travel2.entity.TripAllDetail;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-travel2-service/src/main/java/travel2/service/Travel2ServiceImpl.java;travel2.service.Travel2ServiceImpl$Anonymous5;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-user-service/src/main/java/user/service/impl/UserServiceImpl.java;user.service.impl.UserServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-user-service/src/main/java/user/config/SecurityConfig.java;user.config.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-user-service/src/main/java/user/UserApplication.java;user.UserApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-user-service/src/main/java/user/repository/UserRepository.java;user.repository.UserRepository;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-user-service/src/main/java/user/dto/AuthDto.java;user.dto.AuthDto;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-user-service/src/main/java/user/service/impl/UserServiceImpl.java;user.service.impl.UserServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-user-service/src/main/java/user/dto/UserDto.java;user.dto.UserDto;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-user-service/src/main/java/user/service/UserService.java;user.service.UserService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-user-service/src/main/java/user/init/InitUser.java;user.init.InitUser;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-user-service/src/main/java/user/config/SecurityConfig.java;user.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-user-service/src/main/java/user/entity/User.java;user.entity.User;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-user-service/src/main/java/user/controller/UserController.java;user.controller.UserController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-user-service/src/main/java/user/dto/Gender.java;user.dto.Gender;enum;False;False;enum
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-verification-code-service/src/main/java/verifycode/controller/VerifyCodeController.java;verifycode.controller.VerifyCodeController;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-verification-code-service/src/main/java/verifycode/service/impl/VerifyCodeServiceImpl.java;verifycode.service.impl.VerifyCodeServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-verification-code-service/src/main/java/verifycode/VerifyCodeApplication.java;verifycode.VerifyCodeApplication;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-verification-code-service/src/main/java/verifycode/service/VerifyCodeService.java;verifycode.service.VerifyCodeService;interface;False;False;interface
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-verification-code-service/src/main/java/verifycode/config/SecurityConfig.java;verifycode.config.SecurityConfig$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-verification-code-service/src/main/java/verifycode/util/CookieUtil.java;verifycode.util.CookieUtil;class;True;True;classe ordinária
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;ts-verification-code-service/src/main/java/verifycode/config/SecurityConfig.java;verifycode.config.SecurityConfig;class;True;True;classe ordinária

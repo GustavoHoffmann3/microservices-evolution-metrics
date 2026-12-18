@@ -1,0 +1,10 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\config\SecurityConfig.java;SecurityConfig
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\controller\ExecuteControlller.java;ExecuteControlller
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\entity\Order.java;Order
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\ExecuteApplication.java;ExecuteApplication
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-execute-service;interface;ts-execute-service\src\main\java\execute\serivce\ExecuteService.java;ExecuteService
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-execute-service;class;ts-execute-service\src\main\java\execute\serivce\ExecuteServiceImpl.java;ExecuteServiceImpl
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-execute-service;rest;execute.controller.ExecuteControlller;execute.controller.ExecuteControlller#collectTicket(String, HttpHeaders)@GetMapping:39
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-execute-service;rest;execute.controller.ExecuteControlller;execute.controller.ExecuteControlller#executeTicket(String, HttpHeaders)@GetMapping:31
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-execute-service;rest;execute.controller.ExecuteControlller;execute.controller.ExecuteControlller#home(HttpHeaders)@GetMapping:25

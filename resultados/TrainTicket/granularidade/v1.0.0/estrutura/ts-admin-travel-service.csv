@@ -1,0 +1,11 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\AdminTravelApplication.java;AdminTravelApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\controller\AdminTravelController.java;AdminTravelController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-admin-travel-service;interface;ts-admin-travel-service\src\main\java\admintravel\service\AdminTravelService.java;AdminTravelService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\service\AdminTravelServiceImpl.java;AdminTravelServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-admin-travel-service;rest;admintravel.controller.AdminTravelController;admintravel.controller.AdminTravelController#addTravel(TravelInfo, HttpHeaders)@PostMapping:37
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-admin-travel-service;rest;admintravel.controller.AdminTravelController;admintravel.controller.AdminTravelController#deleteTravel(String, HttpHeaders)@DeleteMapping:51
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-admin-travel-service;rest;admintravel.controller.AdminTravelController;admintravel.controller.AdminTravelController#getAllTravels(HttpHeaders)@GetMapping:31
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-admin-travel-service;rest;admintravel.controller.AdminTravelController;admintravel.controller.AdminTravelController#home(HttpHeaders)@GetMapping:25
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-admin-travel-service;rest;admintravel.controller.AdminTravelController;admintravel.controller.AdminTravelController#updateTravel(TravelInfo, HttpHeaders)@PutMapping:44

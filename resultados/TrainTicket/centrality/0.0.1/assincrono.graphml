@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="directed">
+    <node id="ts-order-service" />
+    <node id="ts-preserve-service" />
+    <node id="ts-route-service" />
+    <node id="ts-travel-plan-service" />
+    <node id="ts-admin-order-service" />
+    <node id="ts-consign-service" />
+    <node id="ts-voucher-service" />
+    <node id="ts-admin-route-service" />
+    <node id="ts-sso-service" />
+    <node id="ts-basic-service" />
+    <node id="ts-consign-price-service" />
+    <node id="ts-register-service" />
+    <node id="ts-admin-user-service" />
+    <node id="ts-config-service" />
+    <node id="ts-login-service" />
+    <node id="ts-order-other-service" />
+    <node id="ts-news-service" />
+    <node id="ts-route-plan-service" />
+    <node id="ts-payment-service" />
+    <node id="ts-food-service" />
+    <node id="ts-rebook-service" />
+    <node id="ts-station-service" />
+    <node id="ts-assurance-service" />
+    <node id="ts-contacts-service" />
+    <node id="ts-price-service" />
+    <node id="ts-seat-service" />
+    <node id="ts-verification-code-service" />
+    <node id="ts-preserve-other-service" />
+    <node id="ts-ticketinfo-service" />
+    <node id="ts-notification-service" />
+    <node id="ts-inside-payment-service" />
+    <node id="ts-food-map-service" />
+    <node id="ts-ticket-office-service" />
+    <node id="ts-travel-service" />
+    <node id="ts-security-service" />
+    <node id="ts-travel2-service" />
+    <node id="ts-admin-basic-info-service" />
+    <node id="ts-execute-service" />
+    <node id="ts-train-service" />
+    <node id="ts-admin-travel-service" />
+    <node id="ts-cancel-service" />
+  </graph>
+</graphml>

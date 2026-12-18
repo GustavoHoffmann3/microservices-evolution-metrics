@@ -1,0 +1,19 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;class;ts-station-service\src\main\java\fdse\microservice\config\SecurityConfig.java;SecurityConfig
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;class;ts-station-service\src\main\java\fdse\microservice\controller\StationController.java;StationController
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;class;ts-station-service\src\main\java\fdse\microservice\entity\Station.java;Station
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;Document;ts-station-service\src\main\java\fdse\microservice\entity\Station.java;Station
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;class;ts-station-service\src\main\java\fdse\microservice\init\InitData.java;InitData
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;interface;ts-station-service\src\main\java\fdse\microservice\repository\StationRepository.java;StationRepository
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;interface;ts-station-service\src\main\java\fdse\microservice\service\StationService.java;StationService
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;class;ts-station-service\src\main\java\fdse\microservice\service\StationServiceImpl.java;StationServiceImpl
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;class;ts-station-service\src\main\java\fdse\microservice\StationApplication.java;StationApplication
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;rest;fdse.microservice.controller.StationController;fdse.microservice.controller.StationController#create(Station, HttpHeaders)@PostMapping:38
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;rest;fdse.microservice.controller.StationController;fdse.microservice.controller.StationController#delete(Station, HttpHeaders)@DeleteMapping:48
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;rest;fdse.microservice.controller.StationController;fdse.microservice.controller.StationController#home(HttpHeaders)@GetMapping:28
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;rest;fdse.microservice.controller.StationController;fdse.microservice.controller.StationController#query(HttpHeaders)@GetMapping:33
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;rest;fdse.microservice.controller.StationController;fdse.microservice.controller.StationController#queryById(String, HttpHeaders)@GetMapping:72
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;rest;fdse.microservice.controller.StationController;fdse.microservice.controller.StationController#queryForIdBatch(List, HttpHeaders)@PostMapping:65
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;rest;fdse.microservice.controller.StationController;fdse.microservice.controller.StationController#queryForNameBatch(List, HttpHeaders)@PostMapping:82
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;rest;fdse.microservice.controller.StationController;fdse.microservice.controller.StationController#queryForStationId(String, HttpHeaders)@GetMapping:56
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-station-service;rest;fdse.microservice.controller.StationController;fdse.microservice.controller.StationController#update(Station, HttpHeaders)@PutMapping:43

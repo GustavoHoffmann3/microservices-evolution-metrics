@@ -1,0 +1,3 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-gateway-service;class;ts-gateway-service\src\main\java\gateway\GatewayApplication.java;GatewayApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-gateway-service;class;ts-gateway-service\src\main\java\gateway\GatewayConfiguration.java;GatewayConfiguration

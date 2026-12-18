@@ -1,0 +1,11 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\AdminOrderApplication.java;AdminOrderApplication
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\config\SecurityConfig.java;SecurityConfig
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\controller\AdminOrderController.java;AdminOrderController
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-admin-order-service;interface;ts-admin-order-service\src\main\java\adminorder\service\AdminOrderService.java;AdminOrderService
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\service\AdminOrderServiceImpl.java;AdminOrderServiceImpl
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#addOrder(Order, HttpHeaders)@PostMapping:38
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#deleteOrder(String, String, HttpHeaders)@DeleteMapping:50
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#getAllOrders(HttpHeaders)@GetMapping:32
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#home(HttpHeaders)@GetMapping:26
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#updateOrder(Order, HttpHeaders)@PutMapping:44

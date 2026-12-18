@@ -1,0 +1,12 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\AdminRouteApplication.java;AdminRouteApplication
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\config\SecurityConfig.java;SecurityConfig
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\controller\AdminRouteController.java;AdminRouteController
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\entity\Route.java;Route
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\entity\RouteInfo.java;RouteInfo
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-admin-route-service;interface;ts-admin-route-service\src\main\java\adminroute\service\AdminRouteService.java;AdminRouteService
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\service\AdminRouteServiceImpl.java;AdminRouteServiceImpl
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-admin-route-service;rest;adminroute.controller.AdminRouteController;adminroute.controller.AdminRouteController#addRoute(RouteInfo, HttpHeaders)@PostMapping:33
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-admin-route-service;rest;adminroute.controller.AdminRouteController;adminroute.controller.AdminRouteController#deleteRoute(String, HttpHeaders)@DeleteMapping:38
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-admin-route-service;rest;adminroute.controller.AdminRouteController;adminroute.controller.AdminRouteController#getAllRoutes(HttpHeaders)@GetMapping:28
+TrainTicket;0.0.3;773747739a381c0718dbef44d83d6683ab1870fa;java;ts-admin-route-service;rest;adminroute.controller.AdminRouteController;adminroute.controller.AdminRouteController#home(HttpHeaders)@GetMapping:22

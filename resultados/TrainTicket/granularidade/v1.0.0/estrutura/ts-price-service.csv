@@ -1,0 +1,17 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;class;ts-price-service\src\main\java\price\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;class;ts-price-service\src\main\java\price\controller\PriceController.java;PriceController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;class;ts-price-service\src\main\java\price\entity\PriceConfig.java;PriceConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;Entity;ts-price-service\src\main\java\price\entity\PriceConfig.java;PriceConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;class;ts-price-service\src\main\java\price\init\InitData.java;InitData
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;class;ts-price-service\src\main\java\price\PriceApplication.java;PriceApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;interface;ts-price-service\src\main\java\price\repository\PriceConfigRepository.java;PriceConfigRepository
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;interface;ts-price-service\src\main\java\price\service\PriceService.java;PriceService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;class;ts-price-service\src\main\java\price\service\PriceServiceImpl.java;PriceServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;rest;price.controller.PriceController;price.controller.PriceController#create(PriceConfig, HttpHeaders)@PostMapping:56
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;rest;price.controller.PriceController;price.controller.PriceController#delete(String, HttpHeaders)@DeleteMapping:63
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;rest;price.controller.PriceController;price.controller.PriceController#home()@GetMapping:31
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;rest;price.controller.PriceController;price.controller.PriceController#query(List, HttpHeaders)@PostMapping:43
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;rest;price.controller.PriceController;price.controller.PriceController#query(String, String, HttpHeaders)@GetMapping:36
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;rest;price.controller.PriceController;price.controller.PriceController#queryAll(HttpHeaders)@GetMapping:50
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-price-service;rest;price.controller.PriceController;price.controller.PriceController#update(PriceConfig, HttpHeaders)@PutMapping:69

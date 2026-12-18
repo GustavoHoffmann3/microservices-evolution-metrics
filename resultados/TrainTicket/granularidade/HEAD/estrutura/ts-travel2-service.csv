@@ -1,0 +1,25 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;class;ts-travel2-service\src\main\java\travel2\config\SecurityConfig.java;SecurityConfig
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;class;ts-travel2-service\src\main\java\travel2\controller\Travel2Controller.java;Travel2Controller
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;class;ts-travel2-service\src\main\java\travel2\entity\AdminTrip.java;AdminTrip
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;class;ts-travel2-service\src\main\java\travel2\entity\Travel.java;Travel
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;class;ts-travel2-service\src\main\java\travel2\entity\Trip.java;Trip
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;Entity;ts-travel2-service\src\main\java\travel2\entity\Trip.java;Trip
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;class;ts-travel2-service\src\main\java\travel2\entity\TripAllDetail.java;TripAllDetail
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;class;ts-travel2-service\src\main\java\travel2\init\InitData.java;InitData
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;interface;ts-travel2-service\src\main\java\travel2\repository\TripRepository.java;TripRepository
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;interface;ts-travel2-service\src\main\java\travel2\service\TravelService.java;TravelService
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;class;ts-travel2-service\src\main\java\travel2\service\TravelServiceImpl.java;TravelServiceImpl
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;class;ts-travel2-service\src\main\java\travel2\Travel2Application.java;Travel2Application
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;rest;travel2.controller.Travel2Controller;travel2.controller.Travel2Controller#adminQueryAll(HttpHeaders)@GetMapping:142
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;rest;travel2.controller.Travel2Controller;travel2.controller.Travel2Controller#createTrip(edu.fudan.common.entity.TravelInfo, HttpHeaders)@PostMapping:60
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;rest;travel2.controller.Travel2Controller;travel2.controller.Travel2Controller#deleteTrip(String, HttpHeaders)@DeleteMapping:91
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;rest;travel2.controller.Travel2Controller;travel2.controller.Travel2Controller#getRouteByTripId(String, HttpHeaders)@GetMapping:43
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;rest;travel2.controller.Travel2Controller;travel2.controller.Travel2Controller#getTrainTypeByTripId(String, HttpHeaders)@GetMapping:35
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;rest;travel2.controller.Travel2Controller;travel2.controller.Travel2Controller#getTripAllDetailInfo(edu.fudan.common.entity.TripAllDetailInfo, HttpHeaders)@PostMapping:127
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;rest;travel2.controller.Travel2Controller;travel2.controller.Travel2Controller#getTripsByRouteId(ArrayList, HttpHeaders)@PostMapping:51
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;rest;travel2.controller.Travel2Controller;travel2.controller.Travel2Controller#home(HttpHeaders)@GetMapping:30
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;rest;travel2.controller.Travel2Controller;travel2.controller.Travel2Controller#queryAll(HttpHeaders)@GetMapping:134
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;rest;travel2.controller.Travel2Controller;travel2.controller.Travel2Controller#queryInfo(edu.fudan.common.entity.TripInfo, HttpHeaders)@PostMapping:106
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;rest;travel2.controller.Travel2Controller;travel2.controller.Travel2Controller#retrieve(String, HttpHeaders)@GetMapping:75
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-travel2-service;rest;travel2.controller.Travel2Controller;travel2.controller.Travel2Controller#updateTrip(edu.fudan.common.entity.TravelInfo, HttpHeaders)@PutMapping:83

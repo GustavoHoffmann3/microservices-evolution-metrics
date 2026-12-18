@@ -1,0 +1,15 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;class;ts-login-service\src\main\java\login\controller\AccountLoginController.java;AccountLoginController
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;class;ts-login-service\src\main\java\login\domain\Account.java;Account
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;class;ts-login-service\src\main\java\login\domain\LoginInfo.java;LoginInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;class;ts-login-service\src\main\java\login\domain\LoginResult.java;LoginResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;class;ts-login-service\src\main\java\login\domain\LogoutInfo.java;LogoutInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;class;ts-login-service\src\main\java\login\domain\LogoutResult.java;LogoutResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;class;ts-login-service\src\main\java\login\domain\PutLoginResult.java;PutLoginResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;class;ts-login-service\src\main\java\login\LoginApplication.java;LoginApplication
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;interface;ts-login-service\src\main\java\login\service\AccountLoginService.java;AccountLoginService
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;class;ts-login-service\src\main\java\login\service\AccountLoginServiceImpl.java;AccountLoginServiceImpl
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;class;ts-login-service\src\main\java\login\util\CookieUtil.java;CookieUtil
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;rest;login.controller.AccountLoginController;login.controller.AccountLoginController#home()@RequestMapping:17
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;rest;login.controller.AccountLoginController;login.controller.AccountLoginController#login(LoginInfo, String, HttpServletResponse, HttpHeaders)@RequestMapping:22
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-login-service;rest;login.controller.AccountLoginController;login.controller.AccountLoginController#logout(LogoutInfo, HttpServletRequest, HttpServletResponse, HttpHeaders)@RequestMapping:41

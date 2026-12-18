@@ -1,0 +1,16 @@
+﻿projeto;versao;commit;servico;arquivo;linha;variavel
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;order;ts-order-service/src/main/resources/application.yml;13;ORDER_MYSQL_HOST
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;order;ts-order-service/src/main/resources/application.yml;13;ORDER_MYSQL_PORT
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;order;ts-order-service/src/main/resources/application.yml;13;ORDER_MYSQL_DATABASE
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;price;ts-price-service/src/main/resources/application.yml;9;PRICE_MYSQL_HOST
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;price;ts-price-service/src/main/resources/application.yml;9;PRICE_MYSQL_PORT
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;price;ts-price-service/src/main/resources/application.yml;9;PRICE_MYSQL_DATABASE
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;route;ts-route-service/src/main/resources/application.yml;9;ROUTE_MYSQL_HOST
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;route;ts-route-service/src/main/resources/application.yml;9;ROUTE_MYSQL_PORT
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;route;ts-route-service/src/main/resources/application.yml;9;ROUTE_MYSQL_DATABASE
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;station-food;ts-station-food-service/src/main/resources/application.yml;13;STATION_FOOD_MYSQL_HOST
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;station-food;ts-station-food-service/src/main/resources/application.yml;13;STATION_FOOD_MYSQL_PORT
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;station-food;ts-station-food-service/src/main/resources/application.yml;13;STATION_FOOD_MYSQL_DATABASE
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;wait-order;ts-wait-order-service/src/main/resources/application.yml;13;WAIT_ORDER_MYSQL_HOST
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;wait-order;ts-wait-order-service/src/main/resources/application.yml;13;WAIT_ORDER_MYSQL_PORT
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;wait-order;ts-wait-order-service/src/main/resources/application.yml;13;WAIT_ORDER_MYSQL_DATABASE

@@ -1,0 +1,28 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\AuthApplication.java;AuthApplication
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\config\WebSecurityConfig.java;WebSecurityConfig
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\constant\AuthConstant.java;AuthConstant
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\constant\InfoConstant.java;InfoConstant
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\controller\AuthController.java;AuthController
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\controller\UserController.java;UserController
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\dto\AuthDto.java;AuthDto
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\dto\BasicAuthDto.java;BasicAuthDto
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\dto\TokenDto.java;TokenDto
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\entity\User.java;User
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;Entity;ts-auth-service\src\main\java\auth\entity\User.java;User
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\exception\handler\GlobalExceptionHandler.java;GlobalExceptionHandler
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\exception\UserOperationException.java;UserOperationException
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\init\InitUser.java;InitUser
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;interface;ts-auth-service\src\main\java\auth\repository\UserRepository.java;UserRepository
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\security\jwt\JWTProvider.java;JWTProvider
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\security\UserDetailsServiceImpl.java;UserDetailsServiceImpl
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\service\impl\TokenServiceImpl.java;TokenServiceImpl
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;class;ts-auth-service\src\main\java\auth\service\impl\UserServiceImpl.java;UserServiceImpl
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;interface;ts-auth-service\src\main\java\auth\service\TokenService.java;TokenService
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;interface;ts-auth-service\src\main\java\auth\service\UserService.java;UserService
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;rest;auth.controller.AuthController;auth.controller.AuthController#createDefaultUser(AuthDto)@PostMapping:36
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;rest;auth.controller.AuthController;auth.controller.AuthController#getHello()@GetMapping:31
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;rest;auth.controller.UserController;auth.controller.UserController#deleteUserById(String, HttpHeaders)@DeleteMapping:59
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;rest;auth.controller.UserController;auth.controller.UserController#getAllUser(HttpHeaders)@GetMapping:53
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;rest;auth.controller.UserController;auth.controller.UserController#getHello()@GetMapping:36
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-auth-service;rest;auth.controller.UserController;auth.controller.UserController#getToken(BasicAuthDto, HttpHeaders)@PostMapping:41

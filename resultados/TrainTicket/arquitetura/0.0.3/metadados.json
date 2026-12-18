@@ -1,0 +1,15 @@
+{
+  "commit": "773747739a381c0718dbef44d83d6683ab1870fa",
+  "data": "2019-12-13T18:30:58+08:00",
+  "publicacao_utc": "2019-12-13T11:25:07Z",
+  "versao": "0.0.3",
+  "intervalo": false,
+  "ferramentas": {
+    "CK": "0.7.0",
+    "JavaParser": "3.26.3",
+    "cloc": "2.12",
+    "Git": "2.54.0.windows.1",
+    "Java_analise": "21.0.9",
+    "dependencias_previstas": "ambientes/requirements-*.txt"
+  }
+}

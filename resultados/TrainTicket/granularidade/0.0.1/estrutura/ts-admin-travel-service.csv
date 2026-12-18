@@ -1,0 +1,20 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\AdminTravelApplication.java;AdminTravelApplication
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\controller\AdminTravelController.java;AdminTravelController
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\domain\bean\AdminTrip.java;AdminTrip
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\domain\bean\GetTrainTypeRequest.java;GetTrainTypeRequest
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\domain\bean\Route.java;Route
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\domain\bean\TrainType.java;TrainType
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\domain\bean\Trip.java;Trip
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\domain\bean\TripId.java;TripId
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\domain\request\AddAndModifyTravelRequest.java;AddAndModifyTravelRequest
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\domain\request\DeleteTravelRequest.java;DeleteTravelRequest
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\domain\response\AdminFindAllResult.java;AdminFindAllResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\domain\response\ResponseBean.java;ResponseBean
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;interface;ts-admin-travel-service\src\main\java\admintravel\service\AdminTravelService.java;AdminTravelService
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;class;ts-admin-travel-service\src\main\java\admintravel\service\AdminTravelServiceImpl.java;AdminTravelServiceImpl
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;rest;admintravel.controller.AdminTravelController;admintravel.controller.AdminTravelController#addTravel(AddAndModifyTravelRequest, HttpHeaders)@RequestMapping:28
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;rest;admintravel.controller.AdminTravelController;admintravel.controller.AdminTravelController#deleteTravel(DeleteTravelRequest, HttpHeaders)@RequestMapping:38
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;rest;admintravel.controller.AdminTravelController;admintravel.controller.AdminTravelController#getAllTravels(String, HttpHeaders)@RequestMapping:23
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;rest;admintravel.controller.AdminTravelController;admintravel.controller.AdminTravelController#home(HttpHeaders)@RequestMapping:17
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-admin-travel-service;rest;admintravel.controller.AdminTravelController;admintravel.controller.AdminTravelController#updateTravel(AddAndModifyTravelRequest, HttpHeaders)@RequestMapping:33

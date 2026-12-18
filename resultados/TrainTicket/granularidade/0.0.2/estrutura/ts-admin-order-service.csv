@@ -1,0 +1,12 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\AdminOrderApplication.java;AdminOrderApplication
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\config\SecurityConfig.java;SecurityConfig
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\controller\AdminOrderController.java;AdminOrderController
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\entity\Order.java;Order
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-admin-order-service;interface;ts-admin-order-service\src\main\java\adminorder\service\AdminOrderService.java;AdminOrderService
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-admin-order-service;class;ts-admin-order-service\src\main\java\adminorder\service\AdminOrderServiceImpl.java;AdminOrderServiceImpl
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#addOrder(Order, HttpHeaders)@PostMapping:30
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#deleteOrder(String, String, HttpHeaders)@DeleteMapping:40
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#getAllOrders(HttpHeaders)@GetMapping:25
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#home(HttpHeaders)@GetMapping:19
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-admin-order-service;rest;adminorder.controller.AdminOrderController;adminorder.controller.AdminOrderController#updateOrder(Order, HttpHeaders)@PutMapping:35

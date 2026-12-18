@@ -1,0 +1,27 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\controller\SecurityController.java;SecurityController
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\domain\CheckInfo.java;CheckInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\domain\CheckResult.java;CheckResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\domain\CreateSecurityConfigInfo.java;CreateSecurityConfigInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\domain\CreateSecurityConfigResult.java;CreateSecurityConfigResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\domain\DeleteConfigInfo.java;DeleteConfigInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\domain\DeleteConfigResult.java;DeleteConfigResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\domain\GetAllSecurityConfigResult.java;GetAllSecurityConfigResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\domain\GetOrderInfoForSecurity.java;GetOrderInfoForSecurity
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\domain\GetOrderInfoForSecurityResult.java;GetOrderInfoForSecurityResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\domain\Order.java;Order
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\domain\SecurityConfig.java;SecurityConfig
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;Document;ts-security-service\src\main\java\security\domain\SecurityConfig.java;SecurityConfig
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\domain\UpdateSecurityConfigInfo.java;UpdateSecurityConfigInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\domain\UpdateSecurityConfigResult.java;UpdateSecurityConfigResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\init\initData.java;initData
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;interface;ts-security-service\src\main\java\security\repository\SecurityRepository.java;SecurityRepository
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\SecurityApplication.java;SecurityApplication
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;interface;ts-security-service\src\main\java\security\service\SecurityService.java;SecurityService
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;class;ts-security-service\src\main\java\security\service\SecurityServiceImpl.java;SecurityServiceImpl
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;rest;security.controller.SecurityController;security.controller.SecurityController#check(CheckInfo, HttpHeaders)@RequestMapping:51
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;rest;security.controller.SecurityController;security.controller.SecurityController#create(CreateSecurityConfigInfo, HttpHeaders)@RequestMapping:30
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;rest;security.controller.SecurityController;security.controller.SecurityController#delete(DeleteConfigInfo, HttpHeaders)@RequestMapping:44
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;rest;security.controller.SecurityController;security.controller.SecurityController#findAllSecurityConfig(HttpHeaders)@RequestMapping:23
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;rest;security.controller.SecurityController;security.controller.SecurityController#home(HttpHeaders)@RequestMapping:17
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-security-service;rest;security.controller.SecurityController;security.controller.SecurityController#update(UpdateSecurityConfigInfo, HttpHeaders)@RequestMapping:37

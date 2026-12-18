@@ -1,0 +1,27 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\controller\PreserveOtherController.java;PreserveOtherController
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\Account.java;Account
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\Assurance.java;Assurance
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\Consign.java;Consign
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\Contacts.java;Contacts
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\FoodOrder.java;FoodOrder
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\NotifyInfo.java;NotifyInfo
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\Order.java;Order
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\OrderTicketsInfo.java;OrderTicketsInfo
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\Seat.java;Seat
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\Ticket.java;Ticket
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\TrainType.java;TrainType
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\Travel.java;Travel
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\TravelResult.java;TravelResult
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\Trip.java;Trip
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\TripAllDetail.java;TripAllDetail
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\TripAllDetailInfo.java;TripAllDetailInfo
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\TripId.java;TripId
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\TripResponse.java;TripResponse
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\entity\User.java;User
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\PreserveOtherApplication.java;PreserveOtherApplication
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;interface;ts-preserve-other-service\src\main\java\preserveOther\service\PreserveOtherService.java;PreserveOtherService
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\service\PreserveOtherServiceImpl.java;PreserveOtherServiceImpl
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;rest;preserveOther.controller.PreserveOtherController;preserveOther.controller.PreserveOtherController#home()@GetMapping:26
+TrainTicket;v0.1.0;56b95d722806f608a212ab5dfc5005f2130d814d;java;ts-preserve-other-service;rest;preserveOther.controller.PreserveOtherController;preserveOther.controller.PreserveOtherController#preserve(OrderTicketsInfo, HttpHeaders)@PostMapping:32

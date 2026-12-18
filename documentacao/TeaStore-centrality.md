@@ -22,7 +22,4 @@ Os grafos `funcional` incluem dependências funcionais e de inicialização, exc
 - `resultados/TeaStore/centrality/evolucao_teastore/<versão>/arquitetura/`: serviços, dependências, evidências, revisão e metadados.
 - `resultados/TeaStore/centrality/evolucao_teastore/<versão>/centrality/`: CSVs, GraphML, PNGs e metadados.
 - `resultados/TeaStore/centrality/`: CSVs consolidados originais.
-- `resultados/TeaStore/piloto/`: execuções preliminares preservadas.
-- `resultados/TeaStore/experimental/centrality_complementar/`: arquivos experimentais, incluindo a repetição da CCP.
-
-Os resultados de origem foram copiados sem alteração. Nesta reorganização apenas os caminhos dos scripts `centrality_complementar.py` e `validar_ccp.py` foram adaptados para a nova estrutura. Os ambientes foram preservados como listas de dependências, não como diretórios virtuais.
+- Os grafos definitivos e o código são suficientes para repetir os ensaios de CCP. A verificação estrutural usa validar_ccp.py. As variantes experimentais podem ser reproduzidas por centrality_complementar.py em pasta de execução local. Os 220 registros experimentais de FOM e a variante não direcionada foram excluídos do conjunto aceito pelos motivos acima. As antigas amostras do piloto foram substituídas pela série das 20 versões.

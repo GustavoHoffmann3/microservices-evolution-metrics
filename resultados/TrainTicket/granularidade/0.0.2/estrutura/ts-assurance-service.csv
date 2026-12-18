@@ -1,0 +1,21 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\AssuranceApplication.java;AssuranceApplication
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\config\SecurityConfig.java;SecurityConfig
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\controller\AssuranceController.java;AssuranceController
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\entity\Assurance.java;Assurance
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;Document;ts-assurance-service\src\main\java\assurance\entity\Assurance.java;Assurance
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\entity\AssuranceTypeBean.java;AssuranceTypeBean
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\entity\PlainAssurance.java;PlainAssurance
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\init\InitData.java;InitData
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;interface;ts-assurance-service\src\main\java\assurance\repository\AssuranceRepository.java;AssuranceRepository
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;interface;ts-assurance-service\src\main\java\assurance\service\AssuranceService.java;AssuranceService
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\service\AssuranceServiceImpl.java;AssuranceServiceImpl
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#createNewAssurance(int, String, HttpHeaders)@GetMapping:64
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#deleteAssurance(String, HttpHeaders)@DeleteMapping:40
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#deleteAssuranceByOrderId(String, HttpHeaders)@DeleteMapping:47
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#findAssuranceByOrderId(String, HttpHeaders)@GetMapping:77
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#getAllAssuranceType(HttpHeaders)@GetMapping:33
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#getAllAssurances(HttpHeaders)@GetMapping:26
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#getAssuranceById(String, HttpHeaders)@GetMapping:71
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#home(HttpHeaders)@GetMapping:20
+TrainTicket;0.0.2;228066f538152702f91afba99c5d14850d6faf17;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#modifyAssurance(String, String, int, HttpHeaders)@PatchMapping:54

@@ -1,0 +1,21 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\AssuranceApplication.java;AssuranceApplication
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\config\SecurityConfig.java;SecurityConfig
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\controller\AssuranceController.java;AssuranceController
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\entity\Assurance.java;Assurance
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;Entity;ts-assurance-service\src\main\java\assurance\entity\Assurance.java;Assurance
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\entity\AssuranceTypeBean.java;AssuranceTypeBean
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\entity\PlainAssurance.java;PlainAssurance
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\init\InitData.java;InitData
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;interface;ts-assurance-service\src\main\java\assurance\repository\AssuranceRepository.java;AssuranceRepository
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;interface;ts-assurance-service\src\main\java\assurance\service\AssuranceService.java;AssuranceService
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;class;ts-assurance-service\src\main\java\assurance\service\AssuranceServiceImpl.java;AssuranceServiceImpl
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#createNewAssurance(int, String, HttpHeaders)@GetMapping:72
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#deleteAssurance(String, HttpHeaders)@DeleteMapping:47
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#deleteAssuranceByOrderId(String, HttpHeaders)@DeleteMapping:54
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#findAssuranceByOrderId(String, HttpHeaders)@GetMapping:87
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#getAllAssuranceType(HttpHeaders)@GetMapping:40
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#getAllAssurances(HttpHeaders)@GetMapping:33
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#getAssuranceById(String, HttpHeaders)@GetMapping:80
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#home(HttpHeaders)@GetMapping:27
+TrainTicket;HEAD;313886e99befb94be6cd45f085c98e0019f59829;java;ts-assurance-service;rest;assurance.controller.AssuranceController;assurance.controller.AssuranceController#modifyAssurance(String, String, int, HttpHeaders)@PatchMapping:61

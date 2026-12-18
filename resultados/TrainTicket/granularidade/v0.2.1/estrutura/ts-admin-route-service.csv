@@ -1,0 +1,12 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\AdminRouteApplication.java;AdminRouteApplication
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\controller\AdminRouteController.java;AdminRouteController
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\entity\Route.java;Route
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\entity\RouteInfo.java;RouteInfo
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-admin-route-service;interface;ts-admin-route-service\src\main\java\adminroute\service\AdminRouteService.java;AdminRouteService
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-admin-route-service;class;ts-admin-route-service\src\main\java\adminroute\service\AdminRouteServiceImpl.java;AdminRouteServiceImpl
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-admin-route-service;rest;adminroute.controller.AdminRouteController;adminroute.controller.AdminRouteController#addRoute(RouteInfo, HttpHeaders)@PostMapping:38
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-admin-route-service;rest;adminroute.controller.AdminRouteController;adminroute.controller.AdminRouteController#deleteRoute(String, HttpHeaders)@DeleteMapping:45
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-admin-route-service;rest;adminroute.controller.AdminRouteController;adminroute.controller.AdminRouteController#getAllRoutes(HttpHeaders)@GetMapping:32
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-admin-route-service;rest;adminroute.controller.AdminRouteController;adminroute.controller.AdminRouteController#home(HttpHeaders)@GetMapping:26

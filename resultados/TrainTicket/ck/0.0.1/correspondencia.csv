@@ -1,0 +1,792 @@
+﻿projeto;versao;commit;arquivo;classe;tipo;nomeada;agregada;justificativa
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/bean/Config.java;adminbasic.domin.bean.Config;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/reuslt/GetAllTrainResult.java;adminbasic.domin.reuslt.GetAllTrainResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/info/AdminLoginInfo.java;adminbasic.domin.info.AdminLoginInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/reuslt/GetAllStationResult.java;adminbasic.domin.reuslt.GetAllStationResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/reuslt/ModifyContactsResult.java;adminbasic.domin.reuslt.ModifyContactsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/bean/PriceConfig.java;adminbasic.domin.bean.PriceConfig;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/info/DeleteContactsInfo.java;adminbasic.domin.info.DeleteContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/reuslt/GetAllContactsResult.java;adminbasic.domin.reuslt.GetAllContactsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/bean/TrainType.java;adminbasic.domin.bean.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/reuslt/GetAllPriceResult.java;adminbasic.domin.reuslt.GetAllPriceResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/info/TrainInfo2.java;adminbasic.domin.info.TrainInfo2;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/AdminBasicInfoApplication.java;adminbasic.AdminBasicInfoApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/reuslt/DeleteContactsResult.java;adminbasic.domin.reuslt.DeleteContactsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/info/AddContactsInfo.java;adminbasic.domin.info.AddContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/service/AdminBasicInfoServiceImpl.java;adminbasic.service.AdminBasicInfoServiceImpl$Anonymous1;anonymous;False;False;sem nome
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/info/ModifyContactsInfo.java;adminbasic.domin.info.ModifyContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/service/AdminBasicInfoServiceImpl.java;adminbasic.service.AdminBasicInfoServiceImpl$Anonymous2;anonymous;False;False;sem nome
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/service/AdminBasicInfoServiceImpl.java;adminbasic.service.AdminBasicInfoServiceImpl$Anonymous3;anonymous;False;False;sem nome
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/controller/AdminBasicInfoController.java;adminbasic.controller.AdminBasicInfoController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/info/StationInfo.java;adminbasic.domin.info.StationInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/service/AdminBasicInfoServiceImpl.java;adminbasic.service.AdminBasicInfoServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/bean/Contacts.java;adminbasic.domin.bean.Contacts;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/bean/Station.java;adminbasic.domin.bean.Station;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/reuslt/ReturnSinglePriceConfigResult.java;adminbasic.domin.reuslt.ReturnSinglePriceConfigResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/reuslt/AddContactsResult.java;adminbasic.domin.reuslt.AddContactsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/service/AdminBasicInfoService.java;adminbasic.service.AdminBasicInfoService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/info/ConfigInfo2.java;adminbasic.domin.info.ConfigInfo2;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/info/PriceInfo.java;adminbasic.domin.info.PriceInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-basic-info-service/src/main/java/adminbasic/domin/reuslt/GetAllConfigResult.java;adminbasic.domin.reuslt.GetAllConfigResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/domain/bean/SeatClass.java;adminorder.domain.bean.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/domain/request/DeleteOrderRequest.java;adminorder.domain.request.DeleteOrderRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/domain/response/AddOrderResult.java;adminorder.domain.response.AddOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/controller/AdminOrderController.java;adminorder.controller.AdminOrderController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/domain/request/UpdateOrderRequest.java;adminorder.domain.request.UpdateOrderRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/domain/bean/DeleteOrderInfo.java;adminorder.domain.bean.DeleteOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/domain/bean/OrderStatus.java;adminorder.domain.bean.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/domain/bean/Order.java;adminorder.domain.bean.Order;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/domain/response/GetAllOrderResult.java;adminorder.domain.response.GetAllOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/domain/request/AddOrderRequest.java;adminorder.domain.request.AddOrderRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/service/AdminOrderService.java;adminorder.service.AdminOrderService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/AdminOrderApplication.java;adminorder.AdminOrderApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/domain/response/DeleteOrderResult.java;adminorder.domain.response.DeleteOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/service/AdminOrderServiceImpl.java;adminorder.service.AdminOrderServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/domain/response/UpdateOrderResult.java;adminorder.domain.response.UpdateOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-order-service/src/main/java/adminorder/domain/response/QueryOrderResult.java;adminorder.domain.response.QueryOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-route-service/src/main/java/adminroute/domain/response/DeleteRouteResult.java;adminroute.domain.response.DeleteRouteResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-route-service/src/main/java/adminroute/domain/response/CreateAndModifyRouteResult.java;adminroute.domain.response.CreateAndModifyRouteResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-route-service/src/main/java/adminroute/domain/request/CreateAndModifyRouteRequest.java;adminroute.domain.request.CreateAndModifyRouteRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-route-service/src/main/java/adminroute/domain/bean/DeleteRouteInfo.java;adminroute.domain.bean.DeleteRouteInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-route-service/src/main/java/adminroute/controller/AdminRouteController.java;adminroute.controller.AdminRouteController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-route-service/src/main/java/adminroute/service/AdminRouteServiceImpl.java;adminroute.service.AdminRouteServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-route-service/src/main/java/adminroute/service/AdminRouteService.java;adminroute.service.AdminRouteService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-route-service/src/main/java/adminroute/domain/bean/CreateAndModifyRouteInfo.java;adminroute.domain.bean.CreateAndModifyRouteInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-route-service/src/main/java/adminroute/domain/request/DeleteRouteRequest.java;adminroute.domain.request.DeleteRouteRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-route-service/src/main/java/adminroute/AdminRouteApplication.java;adminroute.AdminRouteApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-route-service/src/main/java/adminroute/domain/response/GetRoutesListlResult.java;adminroute.domain.response.GetRoutesListlResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-route-service/src/main/java/adminroute/domain/bean/Route.java;adminroute.domain.bean.Route;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/service/AdminTravelServiceImpl.java;admintravel.service.AdminTravelServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/domain/bean/TripId.java;admintravel.domain.bean.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/domain/bean/Type.java;admintravel.domain.bean.Type;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/domain/request/AddAndModifyTravelRequest.java;admintravel.domain.request.AddAndModifyTravelRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/domain/bean/AdminTrip.java;admintravel.domain.bean.AdminTrip;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/controller/AdminTravelController.java;admintravel.controller.AdminTravelController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/AdminTravelApplication.java;admintravel.AdminTravelApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/domain/bean/Trip.java;admintravel.domain.bean.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/domain/request/DeleteTravelRequest.java;admintravel.domain.request.DeleteTravelRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/domain/response/ResponseBean.java;admintravel.domain.response.ResponseBean;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/service/AdminTravelService.java;admintravel.service.AdminTravelService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/domain/response/AdminFindAllResult.java;admintravel.domain.response.AdminFindAllResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/domain/bean/Route.java;admintravel.domain.bean.Route;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/domain/bean/TrainType.java;admintravel.domain.bean.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-travel-service/src/main/java/admintravel/domain/bean/GetTrainTypeRequest.java;admintravel.domain.bean.GetTrainTypeRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/domain/bean/DocumentType.java;adminuser.domain.bean.DocumentType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/domain/response/DeleteAccountResult.java;adminuser.domain.response.DeleteAccountResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/service/AdminUserServiceImpl.java;adminuser.service.AdminUserServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/domain/bean/Gender.java;adminuser.domain.bean.Gender;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/AdminUserApplication.java;adminuser.AdminUserApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/domain/response/FindAllAccountResult.java;adminuser.domain.response.FindAllAccountResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/domain/response/ModifyAccountResult.java;adminuser.domain.response.ModifyAccountResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/domain/request/UpdateAccountRequest.java;adminuser.domain.request.UpdateAccountRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/service/AdminUserService.java;adminuser.service.AdminUserService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/controller/AdminUserController.java;adminuser.controller.AdminUserController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/domain/request/AdminDeleteAccountRequest.java;adminuser.domain.request.AdminDeleteAccountRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/domain/bean/Account.java;adminuser.domain.bean.Account;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/domain/request/DeleteAccountRequest.java;adminuser.domain.request.DeleteAccountRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/domain/response/RegisterResult.java;adminuser.domain.response.RegisterResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/domain/bean/ModifyAccountInfo.java;adminuser.domain.bean.ModifyAccountInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-admin-user-service/src/main/java/adminuser/domain/request/AddAccountRequest.java;adminuser.domain.request.AddAccountRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/domain/AddAssuranceResult.java;assurance.domain.AddAssuranceResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/domain/PlainAssurance.java;assurance.domain.PlainAssurance;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/domain/ModifyAssuranceInfo.java;assurance.domain.ModifyAssuranceInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/domain/AddAssuranceInfo.java;assurance.domain.AddAssuranceInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/domain/Assurance.java;assurance.domain.Assurance;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/service/AssuranceServiceImpl.java;assurance.service.AssuranceServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/domain/AssuranceType.java;assurance.domain.AssuranceType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/repository/AssuranceRepository.java;assurance.repository.AssuranceRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/service/AssuranceService.java;assurance.service.AssuranceService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/domain/ModifyAssuranceResult.java;assurance.domain.ModifyAssuranceResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/controller/AssuranceController.java;assurance.controller.AssuranceController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/domain/AssuranceTypeBean.java;assurance.domain.AssuranceTypeBean;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/domain/DeleteAssuranceResult.java;assurance.domain.DeleteAssuranceResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/AssuranceApplication.java;assurance.AssuranceApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/domain/GetAssuranceById.java;assurance.domain.GetAssuranceById;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/domain/FindAssuranceByOrderId.java;assurance.domain.FindAssuranceByOrderId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/domain/GetAllAssuranceResult.java;assurance.domain.GetAllAssuranceResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/init/InitData.java;assurance.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-assurance-service/src/main/java/assurance/domain/VerifyResult.java;assurance.domain.VerifyResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/QueryForStationId.java;fdse.microservice.domain.QueryForStationId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/Type.java;fdse.microservice.domain.Type;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/ResultForTravel.java;fdse.microservice.domain.ResultForTravel;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/Route.java;fdse.microservice.domain.Route;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/TrainType.java;fdse.microservice.domain.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/GetContactsInfo.java;fdse.microservice.domain.GetContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/controller/BasicController.java;fdse.microservice.controller.BasicController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/GetContactsResult.java;fdse.microservice.domain.GetContactsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/PriceConfig.java;fdse.microservice.domain.PriceConfig;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/QueryPriceInfo.java;fdse.microservice.domain.QueryPriceInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/QueryStation.java;fdse.microservice.domain.QueryStation;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/QueryForTravel.java;fdse.microservice.domain.QueryForTravel;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/TripId.java;fdse.microservice.domain.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/Trip.java;fdse.microservice.domain.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/BasicApplication.java;fdse.microservice.BasicApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/QueryConfig.java;fdse.microservice.domain.QueryConfig;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/QueryPriceConfigByTrainAndRoute.java;fdse.microservice.domain.QueryPriceConfigByTrainAndRoute;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/GetRouteByIdResult.java;fdse.microservice.domain.GetRouteByIdResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/ReturnSinglePriceConfigResult.java;fdse.microservice.domain.ReturnSinglePriceConfigResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/service/BasicService.java;fdse.microservice.service.BasicService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/Contacts.java;fdse.microservice.domain.Contacts;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/domain/QueryTrainType.java;fdse.microservice.domain.QueryTrainType;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-basic-service/src/main/java/fdse/microservice/service/BasicServiceImpl.java;fdse.microservice.service.BasicServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/DocumentType.java;cancel.domain.DocumentType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/controller/CancelController.java;cancel.controller.CancelController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/GetOrderByIdInfo.java;cancel.domain.GetOrderByIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/GetAccountByIdResult.java;cancel.domain.GetAccountByIdResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/OrderStatus.java;cancel.domain.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/NotifyInfo.java;cancel.domain.NotifyInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/CancelOrderInfo.java;cancel.domain.CancelOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/ChangeOrderInfo.java;cancel.domain.ChangeOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/ChangeOrderResult.java;cancel.domain.ChangeOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/CancelApplication.java;cancel.CancelApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/Account.java;cancel.domain.Account;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/SeatClass.java;cancel.domain.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/Order.java;cancel.domain.Order;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/service/CancelService.java;cancel.service.CancelService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/GetOrderResult.java;cancel.domain.GetOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/DrawBackInfo.java;cancel.domain.DrawBackInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/Gender.java;cancel.domain.Gender;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/VerifyResult.java;cancel.domain.VerifyResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/CalculateRefundResult.java;cancel.domain.CalculateRefundResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/CancelOrderResult.java;cancel.domain.CancelOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/service/CancelServiceImpl.java;cancel.service.CancelServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-cancel-service/src/main/java/cancel/domain/GetAccountByIdInfo.java;cancel.domain.GetAccountByIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-config-service/src/main/java/config/domain/Information2.java;config.domain.Information2;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-config-service/src/main/java/config/controller/ConfigController.java;config.controller.ConfigController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-config-service/src/main/java/config/domain/Information.java;config.domain.Information;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-config-service/src/main/java/config/service/ConfigService.java;config.service.ConfigService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-config-service/src/main/java/config/ConfigApplication.java;config.ConfigApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-config-service/src/main/java/config/domain/Config.java;config.domain.Config;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-config-service/src/main/java/config/service/ConfigServiceImpl.java;config.service.ConfigServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-config-service/src/main/java/config/init/InitData.java;config.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-config-service/src/main/java/config/repository/ConfigRepository.java;config.repository.ConfigRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-price-service/src/main/java/consignprice/controller/ConsignPriceController.java;consignprice.controller.ConsignPriceController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-price-service/src/main/java/consignprice/ConsignPriceApplication.java;consignprice.ConsignPriceApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-price-service/src/main/java/consignprice/service/ConsignPriceServiceImpl.java;consignprice.service.ConsignPriceServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-price-service/src/main/java/consignprice/init/InitData.java;consignprice.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-price-service/src/main/java/consignprice/service/ConsignPriceService.java;consignprice.service.ConsignPriceService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-price-service/src/main/java/consignprice/repository/ConsignPriceConfigRepository.java;consignprice.repository.ConsignPriceConfigRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-price-service/src/main/java/consignprice/domain/GetPriceDomain.java;consignprice.domain.GetPriceDomain;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-price-service/src/main/java/consignprice/domain/PriceConfig.java;consignprice.domain.PriceConfig;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-service/src/main/java/consign/ConsignApplication.java;consign.ConsignApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-service/src/main/java/consign/controller/ConsignController.java;consign.controller.ConsignController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-service/src/main/java/consign/service/ConsignServiceImpl.java;consign.service.ConsignServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-service/src/main/java/consign/domain/InsertConsignRecordResult.java;consign.domain.InsertConsignRecordResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-service/src/main/java/consign/repository/ConsignRepository.java;consign.repository.ConsignRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-service/src/main/java/consign/service/ConsignService.java;consign.service.ConsignService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-service/src/main/java/consign/domain/ConsignRequest.java;consign.domain.ConsignRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-service/src/main/java/consign/domain/GetPriceDomain.java;consign.domain.GetPriceDomain;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-consign-service/src/main/java/consign/domain/ConsignRecord.java;consign.domain.ConsignRecord;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/domain/ModifyContactsResult.java;contacts.domain.ModifyContactsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/domain/ModifyContactsInfo.java;contacts.domain.ModifyContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/domain/DocumentType.java;contacts.domain.DocumentType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/service/ContactsServiceImpl.java;contacts.service.ContactsServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/domain/AddContactsResult.java;contacts.domain.AddContactsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/domain/DeleteContactsInfo.java;contacts.domain.DeleteContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/domain/GetAllContactsResult.java;contacts.domain.GetAllContactsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/domain/GetContactsInfo.java;contacts.domain.GetContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/service/ContactsService.java;contacts.service.ContactsService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/domain/DeleteContactsResult.java;contacts.domain.DeleteContactsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/init/InitData.java;contacts.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/domain/AddContactsInfo.java;contacts.domain.AddContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/domain/VerifyResult.java;contacts.domain.VerifyResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/ContactsApplication.java;contacts.ContactsApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/repository/ContactsRepository.java;contacts.repository.ContactsRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/domain/GetContactsResult.java;contacts.domain.GetContactsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/domain/Contacts.java;contacts.domain.Contacts;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-contacts-service/src/main/java/contacts/controller/ContactsController.java;contacts.controller.ContactsController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-execute-service/src/main/java/execute/domain/TicketExecuteResult.java;execute.domain.TicketExecuteResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-execute-service/src/main/java/execute/domain/SeatClass.java;execute.domain.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-execute-service/src/main/java/execute/domain/Order.java;execute.domain.Order;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-execute-service/src/main/java/execute/controller/ExecuteControlller.java;execute.controller.ExecuteControlller;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-execute-service/src/main/java/execute/serivce/ExecuteServiceImpl.java;execute.serivce.ExecuteServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-execute-service/src/main/java/execute/serivce/ExecuteService.java;execute.serivce.ExecuteService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-execute-service/src/main/java/execute/domain/GetOrderResult.java;execute.domain.GetOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-execute-service/src/main/java/execute/domain/ModifyOrderStatusResult.java;execute.domain.ModifyOrderStatusResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-execute-service/src/main/java/execute/domain/OrderStatus.java;execute.domain.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-execute-service/src/main/java/execute/domain/GetOrderByIdInfo.java;execute.domain.GetOrderByIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-execute-service/src/main/java/execute/domain/TicketExecuteInfo.java;execute.domain.TicketExecuteInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-execute-service/src/main/java/execute/domain/ModifyOrderStatusInfo.java;execute.domain.ModifyOrderStatusInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-execute-service/src/main/java/execute/ExecuteApplication.java;execute.ExecuteApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/domain/GetTrainFoodListResult.java;food.domain.GetTrainFoodListResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/domain/QueryFoodStoresInfo.java;food.domain.QueryFoodStoresInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/FoodMapApplication.java;food.FoodMapApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/domain/QueryTrainFoodInfo.java;food.domain.QueryTrainFoodInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/domain/Food.java;food.domain.Food;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/repository/TrainFoodRepository.java;food.repository.TrainFoodRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/repository/FoodStoreRepository.java;food.repository.FoodStoreRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/init/InitData.java;food.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/domain/TrainFood.java;food.domain.TrainFood;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/service/FoodMapServiceImpl.java;food.service.FoodMapServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/domain/FoodStore.java;food.domain.FoodStore;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/controller/FoodMapController.java;food.controller.FoodMapController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/domain/GetFoodStoresListResult.java;food.domain.GetFoodStoresListResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-map-service/src/main/java/food/service/FoodMapService.java;food.service.FoodMapService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/QueryForId.java;foodsearch.domain.QueryForId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/TrainFood.java;foodsearch.domain.TrainFood;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/FoodApplication.java;foodsearch.FoodApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/service/FoodServiceImpl.java;foodsearch.service.FoodServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/Route.java;foodsearch.domain.Route;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/FoodOrder.java;foodsearch.domain.FoodOrder;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/service/FoodService.java;foodsearch.service.FoodService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/AddFoodOrderResult.java;foodsearch.domain.AddFoodOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/CancelFoodOrderInfo.java;foodsearch.domain.CancelFoodOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/GetAllFoodOfTripInfo.java;foodsearch.domain.GetAllFoodOfTripInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/GetRouteResult.java;foodsearch.domain.GetRouteResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/FindByOrderIdInfo.java;foodsearch.domain.FindByOrderIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/GetFoodStoresListResult.java;foodsearch.domain.GetFoodStoresListResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/controller/FoodController.java;foodsearch.controller.FoodController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/QueryTrainFoodInfo.java;foodsearch.domain.QueryTrainFoodInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/FindByOrderIdResult.java;foodsearch.domain.FindByOrderIdResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/AddFoodOrderInfo.java;foodsearch.domain.AddFoodOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/repository/FoodOrderRepository.java;foodsearch.repository.FoodOrderRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/QueryFoodStoresInfo.java;foodsearch.domain.QueryFoodStoresInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/UpdateFoodOrderResult.java;foodsearch.domain.UpdateFoodOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/FoodStore.java;foodsearch.domain.FoodStore;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/UpdateFoodOrderInfo.java;foodsearch.domain.UpdateFoodOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/CancelFoodOrderResult.java;foodsearch.domain.CancelFoodOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/Food.java;foodsearch.domain.Food;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/GetAllFoodOfTripResult.java;foodsearch.domain.GetAllFoodOfTripResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-food-service/src/main/java/foodsearch/domain/GetTrainFoodListResult.java;foodsearch.domain.GetTrainFoodListResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/AddMoneyInfo.java;inside_payment.domain.AddMoneyInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/QueryOrderResult.java;inside_payment.domain.QueryOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/service/InsidePaymentService.java;inside_payment.service.InsidePaymentService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/Balance.java;inside_payment.domain.Balance;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/SeatClass.java;inside_payment.domain.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/AddMoneyType.java;inside_payment.domain.AddMoneyType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/ModifyOrderStatusInfo.java;inside_payment.domain.ModifyOrderStatusInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/CreateAccountInfo.java;inside_payment.domain.CreateAccountInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/repository/PaymentRepository.java;inside_payment.repository.PaymentRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/OrderStatus.java;inside_payment.domain.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/PaymentType.java;inside_payment.domain.PaymentType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/util/CookieUtil.java;inside_payment.util.CookieUtil;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/ModifyOrderStatusResult.java;inside_payment.domain.ModifyOrderStatusResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/OutsidePaymentInfo.java;inside_payment.domain.OutsidePaymentInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/init/InitData.java;inside_payment.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/PaymentInfo.java;inside_payment.domain.PaymentInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/controller/InsidePaymentController.java;inside_payment.controller.InsidePaymentController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/GetOrderByIdInfo.java;inside_payment.domain.GetOrderByIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/GetOrderResult.java;inside_payment.domain.GetOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/Payment.java;inside_payment.domain.Payment;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/repository/AddMoneyRepository.java;inside_payment.repository.AddMoneyRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/AddMoney.java;inside_payment.domain.AddMoney;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/PaymentDifferenceInfo.java;inside_payment.domain.PaymentDifferenceInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/async/AsyncTask.java;inside_payment.async.AsyncTask;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/async/ExecutorConfig.java;inside_payment.async.ExecutorConfig;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/DrawBackInfo.java;inside_payment.domain.DrawBackInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/Order.java;inside_payment.domain.Order;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/service/InsidePaymentServiceImpl.java;inside_payment.service.InsidePaymentServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/InsidePaymentApplication.java;inside_payment.InsidePaymentApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-inside-payment-service/src/main/java/inside_payment/domain/QueryOrder.java;inside_payment.domain.QueryOrder;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-login-service/src/main/java/login/service/AccountLoginService.java;login.service.AccountLoginService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-login-service/src/main/java/login/domain/Account.java;login.domain.Account;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-login-service/src/main/java/login/domain/Gender.java;login.domain.Gender;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-login-service/src/main/java/login/domain/LoginResult.java;login.domain.LoginResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-login-service/src/main/java/login/domain/PutLoginResult.java;login.domain.PutLoginResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-login-service/src/main/java/login/domain/LogoutInfo.java;login.domain.LogoutInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-login-service/src/main/java/login/LoginApplication.java;login.LoginApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-login-service/src/main/java/login/util/CookieUtil.java;login.util.CookieUtil;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-login-service/src/main/java/login/controller/AccountLoginController.java;login.controller.AccountLoginController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-login-service/src/main/java/login/service/AccountLoginServiceImpl.java;login.service.AccountLoginServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-login-service/src/main/java/login/domain/LoginInfo.java;login.domain.LoginInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-login-service/src/main/java/login/domain/DocumentType.java;login.domain.DocumentType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-login-service/src/main/java/login/domain/LogoutResult.java;login.domain.LogoutResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-notification-service/src/main/java/notification/domain/NotifyInfo.java;notification.domain.NotifyInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-notification-service/src/main/java/notification/config/EmailConfig.java;notification.config.EmailConfig;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-notification-service/src/main/java/notification/config/EmailProperties.java;notification.config.EmailProperties;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-notification-service/src/main/java/notification/controller/NotificationController.java;notification.controller.NotificationController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-notification-service/src/main/java/notification/domain/Mail.java;notification.domain.Mail;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-notification-service/src/main/java/notification/service/MailService.java;notification.service.MailService;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-notification-service/src/main/java/notification/service/NotificationService.java;notification.service.NotificationService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-notification-service/src/main/java/notification/NotificationApplication.java;notification.NotificationApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-notification-service/src/main/java/notification/service/NotificationServiceImpl.java;notification.service.NotificationServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/ModifyOrderStatusResult.java;other.domain.ModifyOrderStatusResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/SeatNumber.java;other.domain.SeatNumber;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/GetOrderResult.java;other.domain.GetOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/QueryOrderResult.java;other.domain.QueryOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/QueryByIdBatchResult.java;other.domain.QueryByIdBatchResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/GetOrderInfoForSecurityResult.java;other.domain.GetOrderInfoForSecurityResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/ChangeOrderResult.java;other.domain.ChangeOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/CreateOrderResult.java;other.domain.CreateOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/VerifyResult.java;other.domain.VerifyResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/repository/OrderOtherRepository.java;other.repository.OrderOtherRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/TrainNumber.java;other.domain.TrainNumber;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/service/OrderOtherServiceImpl.java;other.service.OrderOtherServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/Order.java;other.domain.Order;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/PayOrderResult.java;other.domain.PayOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/OrderStatus.java;other.domain.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/CalculateSoldTicketInfo.java;other.domain.CalculateSoldTicketInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/ChangeOrderInfo.java;other.domain.ChangeOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/QueryInfo.java;other.domain.QueryInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/GetOrderPriceResult.java;other.domain.GetOrderPriceResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/CreateOrderInfo.java;other.domain.CreateOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/ModifyOrderStatusInfo.java;other.domain.ModifyOrderStatusInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/SeatClass.java;other.domain.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/GetOrderInfoForSecurity.java;other.domain.GetOrderInfoForSecurity;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/CalculateSoldTicketResult.java;other.domain.CalculateSoldTicketResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/GetOrderByIdInfo.java;other.domain.GetOrderByIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/GetOrderPrice.java;other.domain.GetOrderPrice;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/AddOrderResult.java;other.domain.AddOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/init/InitData.java;other.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/LeftTicketInfo.java;other.domain.LeftTicketInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/TrainType.java;other.domain.TrainType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/UpdateOrderResult.java;other.domain.UpdateOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/controller/OrderOtherController.java;other.controller.OrderOtherController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/QueryByIdBatch.java;other.domain.QueryByIdBatch;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/SeatRequest.java;other.domain.SeatRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/OrderAlterResult.java;other.domain.OrderAlterResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/DeleteOrderInfo.java;other.domain.DeleteOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/OrderAlterInfo.java;other.domain.OrderAlterInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/CancelOrderInfo.java;other.domain.CancelOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/OrderOtherApplication.java;other.OrderOtherApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/DeleteOrderResult.java;other.domain.DeleteOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/PayOrderInfo.java;other.domain.PayOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/Ticket.java;other.domain.Ticket;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/service/OrderOtherService.java;other.service.OrderOtherService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-other-service/src/main/java/other/domain/CancelOrderResult.java;other.domain.CancelOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/GetOrderInfoForSecurity.java;order.domain.GetOrderInfoForSecurity;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/UpdateOrderResult.java;order.domain.UpdateOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/VerifyResult.java;order.domain.VerifyResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/CancelOrderInfo.java;order.domain.CancelOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/Ticket.java;order.domain.Ticket;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/TrainNumber.java;order.domain.TrainNumber;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/ChangeOrderInfo.java;order.domain.ChangeOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/QueryByIdBatchResult.java;order.domain.QueryByIdBatchResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/CancelOrderResult.java;order.domain.CancelOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/controller/OrderController.java;order.controller.OrderController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/PayOrderInfo.java;order.domain.PayOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/GetOrderPriceResult.java;order.domain.GetOrderPriceResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/AddOrderResult.java;order.domain.AddOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/OrderAlterResult.java;order.domain.OrderAlterResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/SeatRequest.java;order.domain.SeatRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/service/OrderService.java;order.service.OrderService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/OrderStatus.java;order.domain.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/TrainType.java;order.domain.TrainType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/OrderApplication.java;order.OrderApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/CreateOrderResult.java;order.domain.CreateOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/CalculateSoldTicketResult.java;order.domain.CalculateSoldTicketResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/PayOrderResult.java;order.domain.PayOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/CalculateSoldTicketInfo.java;order.domain.CalculateSoldTicketInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/QueryByIdBatch.java;order.domain.QueryByIdBatch;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/DeleteOrderInfo.java;order.domain.DeleteOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/DeleteOrderResult.java;order.domain.DeleteOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/ModifyOrderStatusInfo.java;order.domain.ModifyOrderStatusInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/QueryInfo.java;order.domain.QueryInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/init/InitData.java;order.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/CreateOrderInfo.java;order.domain.CreateOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/SeatClass.java;order.domain.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/GetOrderResult.java;order.domain.GetOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/QueryOrderResult.java;order.domain.QueryOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/ChangeOrderResult.java;order.domain.ChangeOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/service/OrderServiceImpl.java;order.service.OrderServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/SeatNumber.java;order.domain.SeatNumber;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/GetOrderInfoForSecurityResult.java;order.domain.GetOrderInfoForSecurityResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/repository/OrderRepository.java;order.repository.OrderRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/GetOrderPrice.java;order.domain.GetOrderPrice;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/Order.java;order.domain.Order;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/GetOrderByIdInfo.java;order.domain.GetOrderByIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/LeftTicketInfo.java;order.domain.LeftTicketInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/OrderAlterInfo.java;order.domain.OrderAlterInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-order-service/src/main/java/order/domain/ModifyOrderStatusResult.java;order.domain.ModifyOrderStatusResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-payment-service/src/main/java/com/trainticket/service/PaymentServiceImpl.java;com.trainticket.service.PaymentServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-payment-service/src/main/java/com/trainticket/domain/AddMoneyInfo.java;com.trainticket.domain.AddMoneyInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-payment-service/src/main/java/com/trainticket/domain/PaymentInfo.java;com.trainticket.domain.PaymentInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-payment-service/src/main/java/com/trainticket/domain/Payment.java;com.trainticket.domain.Payment;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-payment-service/src/main/java/com/trainticket/init/InitData.java;com.trainticket.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-payment-service/src/main/java/com/trainticket/domain/AddMoney.java;com.trainticket.domain.AddMoney;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-payment-service/src/main/java/com/trainticket/repository/PaymentRepository.java;com.trainticket.repository.PaymentRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-payment-service/src/main/java/com/trainticket/PaymentApplication.java;com.trainticket.PaymentApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-payment-service/src/main/java/com/trainticket/service/PaymentService.java;com.trainticket.service.PaymentService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-payment-service/src/main/java/com/trainticket/controller/PaymentController.java;com.trainticket.controller.PaymentController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-payment-service/src/main/java/com/trainticket/repository/AddMoneyRepository.java;com.trainticket.repository.AddMoneyRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/OrderTicketsResult.java;preserveOther.domain.OrderTicketsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/SeatClass.java;preserveOther.domain.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/OrderTicketsInfo.java;preserveOther.domain.OrderTicketsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/AddFoodOrderResult.java;preserveOther.domain.AddFoodOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/NotifyInfo.java;preserveOther.domain.NotifyInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/ConsignRequest.java;preserveOther.domain.ConsignRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/PreserveOtherApplication.java;preserveOther.PreserveOtherApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/ResultForTravel.java;preserveOther.domain.ResultForTravel;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/ConsignRecord.java;preserveOther.domain.ConsignRecord;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/SeatRequest.java;preserveOther.domain.SeatRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/QueryForTravel.java;preserveOther.domain.QueryForTravel;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/AddAssuranceInfo.java;preserveOther.domain.AddAssuranceInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/Type.java;preserveOther.domain.Type;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/FoodOrder.java;preserveOther.domain.FoodOrder;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/Account.java;preserveOther.domain.Account;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/OrderStatus.java;preserveOther.domain.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/CheckResult.java;preserveOther.domain.CheckResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/GetAccountByIdResult.java;preserveOther.domain.GetAccountByIdResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/PreserveInformation.java;preserveOther.domain.PreserveInformation;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/service/PreserveOtherService.java;preserveOther.service.PreserveOtherService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/GetContactsInfo.java;preserveOther.domain.GetContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/AddFoodOrderInfo.java;preserveOther.domain.AddFoodOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/GetAccountByIdInfo.java;preserveOther.domain.GetAccountByIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/InsertConsignRecordResult.java;preserveOther.domain.InsertConsignRecordResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/Trip.java;preserveOther.domain.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/CreateOrderResult.java;preserveOther.domain.CreateOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/GetTripAllDetailResult.java;preserveOther.domain.GetTripAllDetailResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/AddAssuranceResult.java;preserveOther.domain.AddAssuranceResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/Contacts.java;preserveOther.domain.Contacts;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/service/PreserveOtherServiceImpl.java;preserveOther.service.PreserveOtherServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/Assurance.java;preserveOther.domain.Assurance;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/Gender.java;preserveOther.domain.Gender;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/TripId.java;preserveOther.domain.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/CreateOrderInfo.java;preserveOther.domain.CreateOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/TrainType.java;preserveOther.domain.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/CheckInfo.java;preserveOther.domain.CheckInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/AssuranceType.java;preserveOther.domain.AssuranceType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/DocumentType.java;preserveOther.domain.DocumentType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/Ticket.java;preserveOther.domain.Ticket;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/GetContactsResult.java;preserveOther.domain.GetContactsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/GetTripInfo.java;preserveOther.domain.GetTripInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/Order.java;preserveOther.domain.Order;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/VerifyResult.java;preserveOther.domain.VerifyResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/TripResponse.java;preserveOther.domain.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/QueryForId.java;preserveOther.domain.QueryForId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/QueryContactsInfo.java;preserveOther.domain.QueryContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/GetTripAllDetailInfo.java;preserveOther.domain.GetTripAllDetailInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/domain/QueryPriceInfo.java;preserveOther.domain.QueryPriceInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-other-service/src/main/java/preserveOther/controller/PreserveOtherController.java;preserveOther.controller.PreserveOtherController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/CreateOrderResult.java;preserve.domain.CreateOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/NotifyInfo.java;preserve.domain.NotifyInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/QueryContactsInfo.java;preserve.domain.QueryContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/CheckResult.java;preserve.domain.CheckResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/OrderTicketsInfo.java;preserve.domain.OrderTicketsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/GetContactsResult.java;preserve.domain.GetContactsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/service/PreserveService.java;preserve.service.PreserveService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/QueryPriceInfo.java;preserve.domain.QueryPriceInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/SeatClass.java;preserve.domain.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/Trip.java;preserve.domain.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/Order.java;preserve.domain.Order;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/OrderTicketsResult.java;preserve.domain.OrderTicketsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/AddAssuranceInfo.java;preserve.domain.AddAssuranceInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/DocumentType.java;preserve.domain.DocumentType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/Contacts.java;preserve.domain.Contacts;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/SeatRequest.java;preserve.domain.SeatRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/TrainType.java;preserve.domain.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/GetTripAllDetailResult.java;preserve.domain.GetTripAllDetailResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/TripResponse.java;preserve.domain.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/Ticket.java;preserve.domain.Ticket;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/VerifyResult.java;preserve.domain.VerifyResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/QueryForTravel.java;preserve.domain.QueryForTravel;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/ResultForTravel.java;preserve.domain.ResultForTravel;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/Type.java;preserve.domain.Type;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/CreateOrderInfo.java;preserve.domain.CreateOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/PreserveApplication.java;preserve.PreserveApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/QueryForId.java;preserve.domain.QueryForId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/OrderStatus.java;preserve.domain.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/PreserveInformation.java;preserve.domain.PreserveInformation;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/AddFoodOrderInfo.java;preserve.domain.AddFoodOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/Gender.java;preserve.domain.Gender;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/ConsignRequest.java;preserve.domain.ConsignRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/FoodOrder.java;preserve.domain.FoodOrder;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/Account.java;preserve.domain.Account;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/TripId.java;preserve.domain.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/GetTripAllDetailInfo.java;preserve.domain.GetTripAllDetailInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/Assurance.java;preserve.domain.Assurance;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/GetAccountByIdInfo.java;preserve.domain.GetAccountByIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/GetContactsInfo.java;preserve.domain.GetContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/AssuranceType.java;preserve.domain.AssuranceType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/CheckInfo.java;preserve.domain.CheckInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/InsertConsignRecordResult.java;preserve.domain.InsertConsignRecordResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/GetAccountByIdResult.java;preserve.domain.GetAccountByIdResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/AddAssuranceResult.java;preserve.domain.AddAssuranceResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/AddFoodOrderResult.java;preserve.domain.AddFoodOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/ConsignRecord.java;preserve.domain.ConsignRecord;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/service/PreserveServiceImpl.java;preserve.service.PreserveServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/controller/PreserveController.java;preserve.controller.PreserveController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-preserve-service/src/main/java/preserve/domain/GetTripInfo.java;preserve.domain.GetTripInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-price-service/src/main/java/price/repository/PriceConfigRepository.java;price.repository.PriceConfigRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-price-service/src/main/java/price/init/InitData.java;price.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-price-service/src/main/java/price/PriceApplication.java;price.PriceApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-price-service/src/main/java/price/domain/CreateAndModifyPriceConfig.java;price.domain.CreateAndModifyPriceConfig;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-price-service/src/main/java/price/service/PriceServiceImpl.java;price.service.PriceServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-price-service/src/main/java/price/domain/ReturnManyPriceConfigResult.java;price.domain.ReturnManyPriceConfigResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-price-service/src/main/java/price/domain/TrainType.java;price.domain.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-price-service/src/main/java/price/domain/PriceConfig.java;price.domain.PriceConfig;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-price-service/src/main/java/price/domain/QueryPriceConfigByTrainAndRoute.java;price.domain.QueryPriceConfigByTrainAndRoute;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-price-service/src/main/java/price/service/PriceService.java;price.service.PriceService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-price-service/src/main/java/price/controller/PriceController.java;price.controller.PriceController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-price-service/src/main/java/price/domain/ReturnSinglePriceConfigResult.java;price.domain.ReturnSinglePriceConfigResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/ChangeOrderResult.java;rebook.domain.ChangeOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/Ticket.java;rebook.domain.Ticket;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/service/RebookService.java;rebook.service.RebookService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/GetTripAllDetailInfo.java;rebook.domain.GetTripAllDetailInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/GetContactsInfo.java;rebook.domain.GetContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/DrawBackInfo.java;rebook.domain.DrawBackInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/LeftTicketInfo.java;rebook.domain.LeftTicketInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/CreateOrderInfo.java;rebook.domain.CreateOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/SeatRequest.java;rebook.domain.SeatRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/TripResponse.java;rebook.domain.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/DeleteOrderInfo.java;rebook.domain.DeleteOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/PaymentInfo.java;rebook.domain.PaymentInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/QueryForId.java;rebook.domain.QueryForId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/Contacts.java;rebook.domain.Contacts;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/OrderTicketsResult.java;rebook.domain.OrderTicketsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/PaymentDifferenceInfo.java;rebook.domain.PaymentDifferenceInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/DeleteOrderResult.java;rebook.domain.DeleteOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/Trip.java;rebook.domain.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/GetContactsResult.java;rebook.domain.GetContactsResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/QueryOrder.java;rebook.domain.QueryOrder;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/TripId.java;rebook.domain.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/GetTripAllDetailResult.java;rebook.domain.GetTripAllDetailResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/service/RebookServiceImpl.java;rebook.service.RebookServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/ChangeOrderInfo.java;rebook.domain.ChangeOrderInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/QueryOrderResult.java;rebook.domain.QueryOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/QueryStation.java;rebook.domain.QueryStation;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/SeatClass.java;rebook.domain.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/OrderTicketsInfo.java;rebook.domain.OrderTicketsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/CreateOrderResult.java;rebook.domain.CreateOrderResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/controller/RebookController.java;rebook.controller.RebookController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/QueryById.java;rebook.domain.QueryById;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/QueryContactsInfo.java;rebook.domain.QueryContactsInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/RebookResult.java;rebook.domain.RebookResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/Type.java;rebook.domain.Type;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/CheckInfo.java;rebook.domain.CheckInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/VerifyResult.java;rebook.domain.VerifyResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/GetTripInfo.java;rebook.domain.GetTripInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/OrderStatus.java;rebook.domain.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/RebookInfo.java;rebook.domain.RebookInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/Order.java;rebook.domain.Order;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/CheckResult.java;rebook.domain.CheckResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/domain/AddMoneyInfo.java;rebook.domain.AddMoneyInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-rebook-service/src/main/java/rebook/RebookApplication.java;rebook.RebookApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-register-service/src/main/java/register/domain/CreateAccountInfo.java;register.domain.CreateAccountInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-register-service/src/main/java/register/controller/AccountRegisterController.java;register.controller.AccountRegisterController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-register-service/src/main/java/register/domain/RegisterResult.java;register.domain.RegisterResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-register-service/src/main/java/register/domain/Account.java;register.domain.Account;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-register-service/src/main/java/register/domain/DocumentType.java;register.domain.DocumentType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-register-service/src/main/java/register/domain/Gender.java;register.domain.Gender;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-register-service/src/main/java/register/RegisterApplication.java;register.RegisterApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-register-service/src/main/java/register/service/RegisterServiceImpl.java;register.service.RegisterServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-register-service/src/main/java/register/service/RegisterService.java;register.service.RegisterService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-register-service/src/main/java/register/domain/RegisterInfo.java;register.domain.RegisterInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/GetTripsByRouteIdInfo.java;plan.domain.GetTripsByRouteIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/service/RoutePlanService.java;plan.service.RoutePlanService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/Type.java;plan.domain.Type;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/QueryInfo.java;plan.domain.QueryInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/TripId.java;plan.domain.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/GetRoutesListlResult.java;plan.domain.GetRoutesListlResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/GetTripAllDetailInfo.java;plan.domain.GetTripAllDetailInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/GetTripsByRouteIdResult.java;plan.domain.GetTripsByRouteIdResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/RoutePlanResults.java;plan.domain.RoutePlanResults;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/GetTripAllDetailResult.java;plan.domain.GetTripAllDetailResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/GetRouteByStartAndTerminalInfo.java;plan.domain.GetRouteByStartAndTerminalInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/Trip.java;plan.domain.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/Route.java;plan.domain.Route;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/QueryForStationId.java;plan.domain.QueryForStationId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/service/RoutePlanServiceImpl.java;plan.service.RoutePlanServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/RoutePlanApplication.java;plan.RoutePlanApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/GetRoutePlanInfo.java;plan.domain.GetRoutePlanInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/controller/RoutePlanController.java;plan.controller.RoutePlanController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/QueryTripResponsePackage.java;plan.domain.QueryTripResponsePackage;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/TripResponse.java;plan.domain.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/GetRouteResult.java;plan.domain.GetRouteResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-plan-service/src/main/java/plan/domain/RoutePlanResultUnit.java;plan.domain.RoutePlanResultUnit;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/domain/GetRouteByStartAndTerminalInfo.java;route.domain.GetRouteByStartAndTerminalInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/domain/GetRouteByIdResult.java;route.domain.GetRouteByIdResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/domain/Route.java;route.domain.Route;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/service/RouteService.java;route.service.RouteService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/service/RouteServiceImpl.java;route.service.RouteServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/domain/CreateAndModifyRouteResult.java;route.domain.CreateAndModifyRouteResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/repository/RouteRepository.java;route.repository.RouteRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/domain/CreateAndModifyRouteInfo.java;route.domain.CreateAndModifyRouteInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/domain/DeleteRouteInfo.java;route.domain.DeleteRouteInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/RouteApplication.java;route.RouteApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/controller/RouteController.java;route.controller.RouteController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/domain/DeleteRouteResult.java;route.domain.DeleteRouteResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/domain/GetRoutesListlResult.java;route.domain.GetRoutesListlResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-route-service/src/main/java/route/init/InitData.java;route.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/domain/Route.java;seat.domain.Route;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/controller/SeatController.java;seat.controller.SeatController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/service/SeatServiceImpl.java;seat.service.SeatServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/domain/QueryConfig.java;seat.domain.QueryConfig;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/domain/QueryForStationId.java;seat.domain.QueryForStationId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/domain/SeatRequest.java;seat.domain.SeatRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/domain/Ticket.java;seat.domain.Ticket;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/service/SeatService.java;seat.service.SeatService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/domain/GetTrainTypeResult.java;seat.domain.GetTrainTypeResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/domain/SeatClass.java;seat.domain.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/domain/LeftTicketInfo.java;seat.domain.LeftTicketInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/SeatApplication.java;seat.SeatApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/domain/GetRouteResult.java;seat.domain.GetRouteResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-seat-service/src/main/java/seat/domain/TrainType.java;seat.domain.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/service/SecurityServiceImpl.java;security.service.SecurityServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/CheckResult.java;security.domain.CheckResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/DeleteConfigResult.java;security.domain.DeleteConfigResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/SecurityConfig.java;security.domain.SecurityConfig;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/UpdateSecurityConfigInfo.java;security.domain.UpdateSecurityConfigInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/CheckInfo.java;security.domain.CheckInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/OrderStatus.java;security.domain.OrderStatus;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/UpdateSecurityConfigResult.java;security.domain.UpdateSecurityConfigResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/service/SecurityService.java;security.service.SecurityService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/Order.java;security.domain.Order;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/controller/SecurityController.java;security.controller.SecurityController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/GetOrderInfoForSecurity.java;security.domain.GetOrderInfoForSecurity;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/DeleteConfigInfo.java;security.domain.DeleteConfigInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/SeatClass.java;security.domain.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/GetOrderInfoForSecurityResult.java;security.domain.GetOrderInfoForSecurityResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/CreateSecurityConfigResult.java;security.domain.CreateSecurityConfigResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/repository/SecurityRepository.java;security.repository.SecurityRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/CreateSecurityConfigInfo.java;security.domain.CreateSecurityConfigInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/SecurityApplication.java;security.SecurityApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/init/initData.java;security.init.initData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-security-service/src/main/java/security/domain/GetAllSecurityConfigResult.java;security.domain.GetAllSecurityConfigResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/GetAccountByIdInfo.java;sso.domain.GetAccountByIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/service/AccountSsoServiceImpl.java;sso.service.AccountSsoServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/repository/LoginUserListRepository.java;sso.repository.LoginUserListRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/GetLoginAccountList.java;sso.domain.GetLoginAccountList;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/repository/AccountRepository.java;sso.repository.AccountRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/VerifyResult.java;sso.domain.VerifyResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/RegisterResult.java;sso.domain.RegisterResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/LogoutInfo.java;sso.domain.LogoutInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/AdminDeleteAccountRequest.java;sso.domain.AdminDeleteAccountRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/LoginInfo.java;sso.domain.LoginInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/LoginAccountValue.java;sso.domain.LoginAccountValue;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/FindAllAccountResult.java;sso.domain.FindAllAccountResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/AccountSsoApplication.java;sso.AccountSsoApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/DocumentType.java;sso.domain.DocumentType;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/ModifyAccountResult.java;sso.domain.ModifyAccountResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/RegisterInfo.java;sso.domain.RegisterInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/Contacts.java;sso.domain.Contacts;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/PutLoginResult.java;sso.domain.PutLoginResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/init/initData.java;sso.init.initData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/service/AccountSsoService.java;sso.service.AccountSsoService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/Account.java;sso.domain.Account;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/LoginValue.java;sso.domain.LoginValue;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/ModifyAccountInfo.java;sso.domain.ModifyAccountInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/DeleteAccountResult.java;sso.domain.DeleteAccountResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/controller/AccountSsoController.java;sso.controller.AccountSsoController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/Gender.java;sso.domain.Gender;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/AdminLoginInfo.java;sso.domain.AdminLoginInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/GetAccountByIdResult.java;sso.domain.GetAccountByIdResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/LogoutResult.java;sso.domain.LogoutResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-sso-service/src/main/java/sso/domain/LoginResult.java;sso.domain.LoginResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/domain/Information.java;fdse.microservice.domain.Information;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/domain/QueryByIdBatch.java;fdse.microservice.domain.QueryByIdBatch;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/domain/QueryForId.java;fdse.microservice.domain.QueryForId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/service/StationService.java;fdse.microservice.service.StationService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/controller/StationController.java;fdse.microservice.controller.StationController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/domain/QueryStation.java;fdse.microservice.domain.QueryStation;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/init/InitData.java;fdse.microservice.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/domain/Station.java;fdse.microservice.domain.Station;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/domain/QueryByIdBatchResult.java;fdse.microservice.domain.QueryByIdBatchResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/StationApplication.java;fdse.microservice.StationApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/repository/StationRepository.java;fdse.microservice.repository.StationRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/domain/QueryForIdBatch.java;fdse.microservice.domain.QueryForIdBatch;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/domain/QueryById.java;fdse.microservice.domain.QueryById;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-station-service/src/main/java/fdse/microservice/service/StationServiceImpl.java;fdse.microservice.service.StationServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-ticketinfo-service/src/main/java/ticketinfo/domain/ResultForTravel.java;ticketinfo.domain.ResultForTravel;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-ticketinfo-service/src/main/java/ticketinfo/domain/TrainType.java;ticketinfo.domain.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-ticketinfo-service/src/main/java/ticketinfo/domain/QueryForTravel.java;ticketinfo.domain.QueryForTravel;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-ticketinfo-service/src/main/java/ticketinfo/service/TicketInfoServiceImpl.java;ticketinfo.service.TicketInfoServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-ticketinfo-service/src/main/java/ticketinfo/service/TicketInfoService.java;ticketinfo.service.TicketInfoService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-ticketinfo-service/src/main/java/ticketinfo/domain/Type.java;ticketinfo.domain.Type;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-ticketinfo-service/src/main/java/ticketinfo/TicketInfoApplication.java;ticketinfo.TicketInfoApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-ticketinfo-service/src/main/java/ticketinfo/controller/TicketInfoController.java;ticketinfo.controller.TicketInfoController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-ticketinfo-service/src/main/java/ticketinfo/domain/Trip.java;ticketinfo.domain.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-ticketinfo-service/src/main/java/ticketinfo/domain/TripId.java;ticketinfo.domain.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-ticketinfo-service/src/main/java/ticketinfo/domain/QueryForStationId.java;ticketinfo.domain.QueryForStationId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-train-service/src/main/java/train/domain/TrainType.java;train.domain.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-train-service/src/main/java/train/domain/Information2.java;train.domain.Information2;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-train-service/src/main/java/train/repository/TrainTypeRepository.java;train.repository.TrainTypeRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-train-service/src/main/java/train/domain/Information.java;train.domain.Information;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-train-service/src/main/java/train/TrainApplication.java;train.TrainApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-train-service/src/main/java/train/init/InitData.java;train.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-train-service/src/main/java/train/service/TrainService.java;train.service.TrainService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-train-service/src/main/java/train/controller/TrainController.java;train.controller.TrainController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-train-service/src/main/java/train/service/TrainServiceImpl.java;train.service.TrainServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/TrainTypeEnum.java;travelplan.domain.TrainTypeEnum;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/TripId.java;travelplan.domain.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/RoutePlanResults.java;travelplan.domain.RoutePlanResults;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/SeatClass.java;travelplan.domain.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/SeatRequest.java;travelplan.domain.SeatRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/Trip.java;travelplan.domain.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/TransferTravelSearchResult.java;travelplan.domain.TransferTravelSearchResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/controller/TravelPlanController.java;travelplan.controller.TravelPlanController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/GetTripAllDetailResult.java;travelplan.domain.GetTripAllDetailResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/QueryInfo.java;travelplan.domain.QueryInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/QueryForStationId.java;travelplan.domain.QueryForStationId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/TravelAdvanceResultUnit.java;travelplan.domain.TravelAdvanceResultUnit;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/GetTripAllDetailInfo.java;travelplan.domain.GetTripAllDetailInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/TripResponse.java;travelplan.domain.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/service/TravelPlanServiceImpl.java;travelplan.service.TravelPlanServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/RoutePlanResultUnit.java;travelplan.domain.RoutePlanResultUnit;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/service/TravelPlanService.java;travelplan.service.TravelPlanService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/TravelAdvanceResult.java;travelplan.domain.TravelAdvanceResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/QueryByStationIdForName.java;travelplan.domain.QueryByStationIdForName;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/GetRoutePlanInfo.java;travelplan.domain.GetRoutePlanInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/domain/TransferTravelSearchInfo.java;travelplan.domain.TransferTravelSearchInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-plan-service/src/main/java/travelplan/TravelPlanApplication.java;travelplan.TravelPlanApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/SeatClass.java;travel.domain.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/init/InitData.java;travel.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/GetTrainTypeInformation.java;travel.domain.GetTrainTypeInformation;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/controller/TravelController.java;travel.controller.TravelController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/TravelApplication.java;travel.TravelApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/Trip.java;travel.domain.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/service/TravelService.java;travel.service.TravelService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/GetTrainTypeResult.java;travel.domain.GetTrainTypeResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/GetTripsByRouteIdInfo.java;travel.domain.GetTripsByRouteIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/TrainType.java;travel.domain.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/QueryTripResponsePackage.java;travel.domain.QueryTripResponsePackage;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/GetTripAllDetailInfo.java;travel.domain.GetTripAllDetailInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/GetTripAllDetailResult.java;travel.domain.GetTripAllDetailResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/AdminFindAllResult.java;travel.domain.AdminFindAllResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/GetTripsByRouteIdResult.java;travel.domain.GetTripsByRouteIdResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/GetRouteResult.java;travel.domain.GetRouteResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/Route.java;travel.domain.Route;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/Type.java;travel.domain.Type;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/SeatRequest.java;travel.domain.SeatRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/Information.java;travel.domain.Information;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/Information2.java;travel.domain.Information2;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/ResultForTravel.java;travel.domain.ResultForTravel;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/QueryForTravel.java;travel.domain.QueryForTravel;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/QuerySoldTicket.java;travel.domain.QuerySoldTicket;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/TripResponse.java;travel.domain.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/ResultSoldTicket.java;travel.domain.ResultSoldTicket;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/AdminTrip.java;travel.domain.AdminTrip;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/QueryInfo.java;travel.domain.QueryInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/TripId.java;travel.domain.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/domain/QueryForStationId.java;travel.domain.QueryForStationId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/repository/TripRepository.java;travel.repository.TripRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel-service/src/main/java/travel/service/TravelServiceImpl.java;travel.service.TravelServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/Information2.java;travel2.domain.Information2;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/QueryTripResponsePackage.java;travel2.domain.QueryTripResponsePackage;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/controller/Travel2Controller.java;travel2.controller.Travel2Controller;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/TripResponse.java;travel2.domain.TripResponse;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/Trip.java;travel2.domain.Trip;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/GetRouteResult.java;travel2.domain.GetRouteResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/GetTripAllDetailInfo.java;travel2.domain.GetTripAllDetailInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/GetTripsByRouteIdResult.java;travel2.domain.GetTripsByRouteIdResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/TripId.java;travel2.domain.TripId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/Type.java;travel2.domain.Type;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/GetTrainTypeInformation.java;travel2.domain.GetTrainTypeInformation;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/QueryInfo.java;travel2.domain.QueryInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/GetTripsByRouteIdInfo.java;travel2.domain.GetTripsByRouteIdInfo;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/Route.java;travel2.domain.Route;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/QuerySoldTicket.java;travel2.domain.QuerySoldTicket;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/AdminTrip.java;travel2.domain.AdminTrip;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/service/Travel2ServiceImpl.java;travel2.service.Travel2ServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/repository/TripRepository.java;travel2.repository.TripRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/GetTripAllDetailResult.java;travel2.domain.GetTripAllDetailResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/SeatClass.java;travel2.domain.SeatClass;enum;False;False;enum
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/service/Travel2Service.java;travel2.service.Travel2Service;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/Travel2Application.java;travel2.Travel2Application;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/ResultSoldTicket.java;travel2.domain.ResultSoldTicket;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/GetTrainTypeResult.java;travel2.domain.GetTrainTypeResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/QueryForTravel.java;travel2.domain.QueryForTravel;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/SeatRequest.java;travel2.domain.SeatRequest;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/init/InitData.java;travel2.init.InitData;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/AdminFindAllResult.java;travel2.domain.AdminFindAllResult;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/QueryForStationId.java;travel2.domain.QueryForStationId;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/ResultForTravel.java;travel2.domain.ResultForTravel;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/TrainType.java;travel2.domain.TrainType;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-travel2-service/src/main/java/travel2/domain/Information.java;travel2.domain.Information;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-verification-code-service/src/main/java/com/trainticket/verificationcode/repository/VerificationCodeRepository.java;com.trainticket.verificationcode.repository.VerificationCodeRepository;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-verification-code-service/src/main/java/com/trainticket/verificationcode/controller/VerificationCodeController.java;com.trainticket.verificationcode.controller.VerificationCodeController;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-verification-code-service/src/main/java/com/trainticket/verificationcode/service/VerificationCodeServiceImpl.java;com.trainticket.verificationcode.service.VerificationCodeServiceImpl;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-verification-code-service/src/main/java/com/trainticket/verificationcode/service/VerificationCodeService.java;com.trainticket.verificationcode.service.VerificationCodeService;interface;False;False;interface
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-verification-code-service/src/main/java/com/trainticket/verificationcode/domain/VerificationCodeValue.java;com.trainticket.verificationcode.domain.VerificationCodeValue;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-verification-code-service/src/main/java/com/trainticket/verificationcode/VerificationCodeApplication.java;com.trainticket.verificationcode.VerificationCodeApplication;class;True;True;classe ordinária
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;ts-verification-code-service/src/main/java/com/trainticket/verificationcode/util/CookieUtil.java;com.trainticket.verificationcode.util.CookieUtil;class;True;True;classe ordinária

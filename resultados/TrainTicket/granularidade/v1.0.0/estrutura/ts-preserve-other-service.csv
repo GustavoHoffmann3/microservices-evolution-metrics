@@ -1,0 +1,10 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\config\Queues.java;Queues
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\controller\PreserveOtherController.java;PreserveOtherController
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\mq\RabbitSend.java;RabbitSend
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\PreserveOtherApplication.java;PreserveOtherApplication
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-other-service;interface;ts-preserve-other-service\src\main\java\preserveOther\service\PreserveOtherService.java;PreserveOtherService
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-other-service;class;ts-preserve-other-service\src\main\java\preserveOther\service\PreserveOtherServiceImpl.java;PreserveOtherServiceImpl
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-other-service;rest;preserveOther.controller.PreserveOtherController;preserveOther.controller.PreserveOtherController#home()@GetMapping:26
+TrainTicket;v1.0.0;fa8d9efb35b2ed5ec1d18f60510167767c8fb2bf;java;ts-preserve-other-service;rest;preserveOther.controller.PreserveOtherController;preserveOther.controller.PreserveOtherController#preserve(OrderTicketsInfo, HttpHeaders)@PostMapping:32

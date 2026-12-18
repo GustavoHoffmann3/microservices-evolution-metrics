@@ -1,0 +1,786 @@
+{
+  "resumo": {
+    "microsservicos": 45,
+    "dependencias": 95,
+    "cyclic_dependency": 0,
+    "services_in_cycles": 0,
+    "percentage_services_in_cycles": 0.0,
+    "non_trivial_scc": 0,
+    "largest_scc": 1,
+    "largest_non_trivial_scc": 0,
+    "hub_like_dependency": 6,
+    "unstable_dependency_arestas": 5,
+    "unstable_dependency_servicos": 2,
+    "propagation_cost": 14.419753086419753
+  },
+  "servicos": [
+    {
+      "servico": "ts-admin-basic-info-service",
+      "in_degree": 0,
+      "out_degree": 5,
+      "degree_total": 5,
+      "instabilidade": 1.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 5,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-admin-order-service",
+      "in_degree": 0,
+      "out_degree": 2,
+      "degree_total": 2,
+      "instabilidade": 1.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 3,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-admin-route-service",
+      "in_degree": 0,
+      "out_degree": 2,
+      "degree_total": 2,
+      "instabilidade": 1.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 2,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-admin-travel-service",
+      "in_degree": 0,
+      "out_degree": 5,
+      "degree_total": 5,
+      "instabilidade": 1.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 11,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-admin-user-service",
+      "in_degree": 0,
+      "out_degree": 1,
+      "degree_total": 1,
+      "instabilidade": 1.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 3,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-assurance-service",
+      "in_degree": 2,
+      "out_degree": 0,
+      "degree_total": 2,
+      "instabilidade": 0.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 5
+    },
+    {
+      "servico": "ts-auth-service",
+      "in_degree": 1,
+      "out_degree": 1,
+      "degree_total": 2,
+      "instabilidade": 0.5,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 1,
+      "servicos_dependentes_indiretos_ou_diretos": 7
+    },
+    {
+      "servico": "ts-avatar-service",
+      "in_degree": 0,
+      "out_degree": 0,
+      "degree_total": 0,
+      "instabilidade": null,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-basic-service",
+      "in_degree": 4,
+      "out_degree": 4,
+      "degree_total": 8,
+      "instabilidade": 0.5,
+      "em_ciclo": false,
+      "hub_like": true,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 4,
+      "servicos_dependentes_indiretos_ou_diretos": 13
+    },
+    {
+      "servico": "ts-cancel-service",
+      "in_degree": 0,
+      "out_degree": 5,
+      "degree_total": 5,
+      "instabilidade": 1.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 27,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-config-service",
+      "in_degree": 2,
+      "out_degree": 0,
+      "degree_total": 2,
+      "instabilidade": 0.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 15
+    },
+    {
+      "servico": "ts-consign-price-service",
+      "in_degree": 1,
+      "out_degree": 0,
+      "degree_total": 1,
+      "instabilidade": 0.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 6
+    },
+    {
+      "servico": "ts-consign-service",
+      "in_degree": 2,
+      "out_degree": 1,
+      "degree_total": 3,
+      "instabilidade": 0.3333333333333333,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 1,
+      "servicos_dependentes_indiretos_ou_diretos": 5
+    },
+    {
+      "servico": "ts-contacts-service",
+      "in_degree": 3,
+      "out_degree": 0,
+      "degree_total": 3,
+      "instabilidade": 0.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 6
+    },
+    {
+      "servico": "ts-delivery-service",
+      "in_degree": 0,
+      "out_degree": 1,
+      "degree_total": 1,
+      "instabilidade": 1.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 13,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-execute-service",
+      "in_degree": 0,
+      "out_degree": 2,
+      "degree_total": 2,
+      "instabilidade": 1.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 3,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-food-delivery-service",
+      "in_degree": 0,
+      "out_degree": 1,
+      "degree_total": 1,
+      "instabilidade": 1.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 1,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-food-service",
+      "in_degree": 3,
+      "out_degree": 3,
+      "degree_total": 6,
+      "instabilidade": 0.5,
+      "em_ciclo": false,
+      "hub_like": true,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 12,
+      "servicos_dependentes_indiretos_ou_diretos": 6
+    },
+    {
+      "servico": "ts-gateway-service",
+      "in_degree": 0,
+      "out_degree": 0,
+      "degree_total": 0,
+      "instabilidade": null,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-inside-payment-service",
+      "in_degree": 2,
+      "out_degree": 3,
+      "degree_total": 5,
+      "instabilidade": 0.6,
+      "em_ciclo": false,
+      "hub_like": true,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 4,
+      "servicos_dependentes_indiretos_ou_diretos": 2
+    },
+    {
+      "servico": "ts-news-service",
+      "in_degree": 0,
+      "out_degree": 0,
+      "degree_total": 0,
+      "instabilidade": null,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-notification-service",
+      "in_degree": 1,
+      "out_degree": 2,
+      "degree_total": 3,
+      "instabilidade": 0.6666666666666666,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 2,
+      "percentual_dependencias_instaveis": 100.0,
+      "candidato_unstable_dependency": true,
+      "servicos_alcancaveis": 24,
+      "servicos_dependentes_indiretos_ou_diretos": 1
+    },
+    {
+      "servico": "ts-order-other-service",
+      "in_degree": 9,
+      "out_degree": 1,
+      "degree_total": 10,
+      "instabilidade": 0.1,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 1,
+      "servicos_dependentes_indiretos_ou_diretos": 19
+    },
+    {
+      "servico": "ts-order-service",
+      "in_degree": 9,
+      "out_degree": 1,
+      "degree_total": 10,
+      "instabilidade": 0.1,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 1,
+      "servicos_dependentes_indiretos_ou_diretos": 19
+    },
+    {
+      "servico": "ts-payment-service",
+      "in_degree": 1,
+      "out_degree": 0,
+      "degree_total": 1,
+      "instabilidade": 0.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 3
+    },
+    {
+      "servico": "ts-preserve-other-service",
+      "in_degree": 1,
+      "out_degree": 11,
+      "degree_total": 12,
+      "instabilidade": 0.9166666666666666,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 22,
+      "servicos_dependentes_indiretos_ou_diretos": 2
+    },
+    {
+      "servico": "ts-preserve-service",
+      "in_degree": 2,
+      "out_degree": 11,
+      "degree_total": 13,
+      "instabilidade": 0.8461538461538461,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 21,
+      "servicos_dependentes_indiretos_ou_diretos": 3
+    },
+    {
+      "servico": "ts-price-service",
+      "in_degree": 2,
+      "out_degree": 0,
+      "degree_total": 2,
+      "instabilidade": 0.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 15
+    },
+    {
+      "servico": "ts-rebook-service",
+      "in_degree": 0,
+      "out_degree": 8,
+      "degree_total": 8,
+      "instabilidade": 1.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 13,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-route-plan-service",
+      "in_degree": 1,
+      "out_degree": 3,
+      "degree_total": 4,
+      "instabilidade": 0.75,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 11,
+      "servicos_dependentes_indiretos_ou_diretos": 1
+    },
+    {
+      "servico": "ts-route-service",
+      "in_degree": 7,
+      "out_degree": 0,
+      "degree_total": 7,
+      "instabilidade": 0.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 15
+    },
+    {
+      "servico": "ts-seat-service",
+      "in_degree": 6,
+      "out_degree": 3,
+      "degree_total": 9,
+      "instabilidade": 0.3333333333333333,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 4,
+      "servicos_dependentes_indiretos_ou_diretos": 13
+    },
+    {
+      "servico": "ts-security-service",
+      "in_degree": 2,
+      "out_degree": 2,
+      "degree_total": 4,
+      "instabilidade": 0.5,
+      "em_ciclo": false,
+      "hub_like": true,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 3,
+      "servicos_dependentes_indiretos_ou_diretos": 5
+    },
+    {
+      "servico": "ts-station-food-service",
+      "in_degree": 2,
+      "out_degree": 0,
+      "degree_total": 2,
+      "instabilidade": 0.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 8
+    },
+    {
+      "servico": "ts-station-service",
+      "in_degree": 8,
+      "out_degree": 0,
+      "degree_total": 8,
+      "instabilidade": 0.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 24
+    },
+    {
+      "servico": "ts-ticket-office-service",
+      "in_degree": 0,
+      "out_degree": 0,
+      "degree_total": 0,
+      "instabilidade": null,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-train-food-service",
+      "in_degree": 1,
+      "out_degree": 0,
+      "degree_total": 1,
+      "instabilidade": 0.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 7
+    },
+    {
+      "servico": "ts-train-service",
+      "in_degree": 7,
+      "out_degree": 0,
+      "degree_total": 7,
+      "instabilidade": 0.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 15
+    },
+    {
+      "servico": "ts-travel-plan-service",
+      "in_degree": 0,
+      "out_degree": 5,
+      "degree_total": 5,
+      "instabilidade": 1.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 12,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-travel-service",
+      "in_degree": 6,
+      "out_degree": 4,
+      "degree_total": 10,
+      "instabilidade": 0.4,
+      "em_ciclo": false,
+      "hub_like": true,
+      "dependencias_instaveis": 1,
+      "percentual_dependencias_instaveis": 25.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 9,
+      "servicos_dependentes_indiretos_ou_diretos": 11
+    },
+    {
+      "servico": "ts-travel2-service",
+      "in_degree": 5,
+      "out_degree": 4,
+      "degree_total": 9,
+      "instabilidade": 0.4444444444444444,
+      "em_ciclo": false,
+      "hub_like": true,
+      "dependencias_instaveis": 1,
+      "percentual_dependencias_instaveis": 25.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 9,
+      "servicos_dependentes_indiretos_ou_diretos": 7
+    },
+    {
+      "servico": "ts-user-service",
+      "in_degree": 4,
+      "out_degree": 1,
+      "degree_total": 5,
+      "instabilidade": 0.2,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 1,
+      "percentual_dependencias_instaveis": 100.0,
+      "candidato_unstable_dependency": true,
+      "servicos_alcancaveis": 2,
+      "servicos_dependentes_indiretos_ou_diretos": 6
+    },
+    {
+      "servico": "ts-verification-code-service",
+      "in_degree": 1,
+      "out_degree": 0,
+      "degree_total": 1,
+      "instabilidade": 0.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": null,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 0,
+      "servicos_dependentes_indiretos_ou_diretos": 8
+    },
+    {
+      "servico": "ts-voucher-service",
+      "in_degree": 0,
+      "out_degree": 2,
+      "degree_total": 2,
+      "instabilidade": 1.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 3,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    },
+    {
+      "servico": "ts-wait-order-service",
+      "in_degree": 0,
+      "out_degree": 1,
+      "degree_total": 1,
+      "instabilidade": 1.0,
+      "em_ciclo": false,
+      "hub_like": false,
+      "dependencias_instaveis": 0,
+      "percentual_dependencias_instaveis": 0.0,
+      "candidato_unstable_dependency": false,
+      "servicos_alcancaveis": 22,
+      "servicos_dependentes_indiretos_ou_diretos": 0
+    }
+  ],
+  "ciclos": [],
+  "componentes": [
+    [
+      "ts-admin-basic-info-service"
+    ],
+    [
+      "ts-admin-order-service"
+    ],
+    [
+      "ts-admin-route-service"
+    ],
+    [
+      "ts-admin-travel-service"
+    ],
+    [
+      "ts-admin-user-service"
+    ],
+    [
+      "ts-assurance-service"
+    ],
+    [
+      "ts-auth-service"
+    ],
+    [
+      "ts-avatar-service"
+    ],
+    [
+      "ts-basic-service"
+    ],
+    [
+      "ts-cancel-service"
+    ],
+    [
+      "ts-config-service"
+    ],
+    [
+      "ts-consign-price-service"
+    ],
+    [
+      "ts-consign-service"
+    ],
+    [
+      "ts-contacts-service"
+    ],
+    [
+      "ts-delivery-service"
+    ],
+    [
+      "ts-execute-service"
+    ],
+    [
+      "ts-food-delivery-service"
+    ],
+    [
+      "ts-food-service"
+    ],
+    [
+      "ts-gateway-service"
+    ],
+    [
+      "ts-inside-payment-service"
+    ],
+    [
+      "ts-news-service"
+    ],
+    [
+      "ts-notification-service"
+    ],
+    [
+      "ts-order-other-service"
+    ],
+    [
+      "ts-order-service"
+    ],
+    [
+      "ts-payment-service"
+    ],
+    [
+      "ts-preserve-other-service"
+    ],
+    [
+      "ts-preserve-service"
+    ],
+    [
+      "ts-price-service"
+    ],
+    [
+      "ts-rebook-service"
+    ],
+    [
+      "ts-route-plan-service"
+    ],
+    [
+      "ts-route-service"
+    ],
+    [
+      "ts-seat-service"
+    ],
+    [
+      "ts-security-service"
+    ],
+    [
+      "ts-station-food-service"
+    ],
+    [
+      "ts-station-service"
+    ],
+    [
+      "ts-ticket-office-service"
+    ],
+    [
+      "ts-train-food-service"
+    ],
+    [
+      "ts-train-service"
+    ],
+    [
+      "ts-travel-plan-service"
+    ],
+    [
+      "ts-travel-service"
+    ],
+    [
+      "ts-travel2-service"
+    ],
+    [
+      "ts-user-service"
+    ],
+    [
+      "ts-verification-code-service"
+    ],
+    [
+      "ts-voucher-service"
+    ],
+    [
+      "ts-wait-order-service"
+    ]
+  ]
+}

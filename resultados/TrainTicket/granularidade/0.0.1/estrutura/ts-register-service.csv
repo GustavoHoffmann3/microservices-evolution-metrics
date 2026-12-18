@@ -1,0 +1,11 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-register-service;class;ts-register-service\src\main\java\register\controller\AccountRegisterController.java;AccountRegisterController
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-register-service;class;ts-register-service\src\main\java\register\domain\Account.java;Account
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-register-service;class;ts-register-service\src\main\java\register\domain\CreateAccountInfo.java;CreateAccountInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-register-service;class;ts-register-service\src\main\java\register\domain\RegisterInfo.java;RegisterInfo
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-register-service;class;ts-register-service\src\main\java\register\domain\RegisterResult.java;RegisterResult
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-register-service;class;ts-register-service\src\main\java\register\RegisterApplication.java;RegisterApplication
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-register-service;interface;ts-register-service\src\main\java\register\service\RegisterService.java;RegisterService
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-register-service;class;ts-register-service\src\main\java\register\service\RegisterServiceImpl.java;RegisterServiceImpl
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-register-service;rest;register.controller.AccountRegisterController;register.controller.AccountRegisterController#createNewAccount(RegisterInfo, String, HttpHeaders)@RequestMapping:21
+TrainTicket;0.0.1;a0209eff2070d8fed15bca3ec66fa24214f6f376;java;ts-register-service;rest;register.controller.AccountRegisterController;register.controller.AccountRegisterController#home()@RequestMapping:16

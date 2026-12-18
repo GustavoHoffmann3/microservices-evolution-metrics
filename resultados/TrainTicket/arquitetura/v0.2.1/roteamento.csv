@@ -1,0 +1,171 @@
+﻿projeto;versao;commit;escopo;origem;destino;tipo;arquivo;linha;criterio;estado
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-travel-service;funcional;ts-ui-dashboard/nginx.conf;42;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-travel2-service;funcional;ts-ui-dashboard/nginx.conf;46;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-user-service;funcional;ts-ui-dashboard/nginx.conf;51;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-auth-service;funcional;ts-ui-dashboard/nginx.conf;54;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-auth-service;funcional;ts-ui-dashboard/nginx.conf;58;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-verification-code-service;funcional;ts-ui-dashboard/nginx.conf;63;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-station-service;funcional;ts-ui-dashboard/nginx.conf;69;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-train-service;funcional;ts-ui-dashboard/nginx.conf;74;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-config-service;funcional;ts-ui-dashboard/nginx.conf;79;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-security-service;funcional;ts-ui-dashboard/nginx.conf;85;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-execute-service;funcional;ts-ui-dashboard/nginx.conf;91;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-execute-service;funcional;ts-ui-dashboard/nginx.conf;94;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-contacts-service;funcional;ts-ui-dashboard/nginx.conf;101;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-contacts-service;funcional;ts-ui-dashboard/nginx.conf;105;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-order-service;funcional;ts-ui-dashboard/nginx.conf;111;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-order-other-service;funcional;ts-ui-dashboard/nginx.conf;117;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-preserve-service;funcional;ts-ui-dashboard/nginx.conf;123;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-preserve-other-service;funcional;ts-ui-dashboard/nginx.conf;129;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-price-service;funcional;ts-ui-dashboard/nginx.conf;135;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-price-service;funcional;ts-ui-dashboard/nginx.conf;138;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-price-service;funcional;ts-ui-dashboard/nginx.conf;141;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-price-service;funcional;ts-ui-dashboard/nginx.conf;144;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-price-service;funcional;ts-ui-dashboard/nginx.conf;147;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-basic-service;funcional;ts-ui-dashboard/nginx.conf;152;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticketinfo-service;funcional;ts-ui-dashboard/nginx.conf;157;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-notification-service;funcional;ts-ui-dashboard/nginx.conf;162;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-notification-service;funcional;ts-ui-dashboard/nginx.conf;165;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-notification-service;funcional;ts-ui-dashboard/nginx.conf;168;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-inside-payment-service;funcional;ts-ui-dashboard/nginx.conf;173;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-payment-service;funcional;ts-ui-dashboard/nginx.conf;179;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-payment-service;funcional;ts-ui-dashboard/nginx.conf;182;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-payment-service;funcional;ts-ui-dashboard/nginx.conf;185;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-rebook-service;funcional;ts-ui-dashboard/nginx.conf;190;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-cancel-service;funcional;ts-ui-dashboard/nginx.conf;195;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-cancel-service;funcional;ts-ui-dashboard/nginx.conf;198;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-station-service;funcional;ts-ui-dashboard/nginx.conf;202;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-rebook-service;funcional;ts-ui-dashboard/nginx.conf;207;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-rebook-service;funcional;ts-ui-dashboard/nginx.conf;210;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-service;funcional;ts-ui-dashboard/nginx.conf;215;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-service;funcional;ts-ui-dashboard/nginx.conf;218;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-service;funcional;ts-ui-dashboard/nginx.conf;221;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-service;funcional;ts-ui-dashboard/nginx.conf;224;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-service;funcional;ts-ui-dashboard/nginx.conf;227;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;232;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;235;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;238;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;241;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;244;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;247;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;250;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;253;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticket-office-service;funcional;ts-ui-dashboard/nginx.conf;258;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticket-office-service;funcional;ts-ui-dashboard/nginx.conf;261;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticket-office-service;funcional;ts-ui-dashboard/nginx.conf;264;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticket-office-service;funcional;ts-ui-dashboard/nginx.conf;267;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticket-office-service;funcional;ts-ui-dashboard/nginx.conf;270;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticket-office-service;funcional;ts-ui-dashboard/nginx.conf;273;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-travel-plan-service;funcional;ts-ui-dashboard/nginx.conf;278;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-travel-plan-service;funcional;ts-ui-dashboard/nginx.conf;281;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-travel-plan-service;funcional;ts-ui-dashboard/nginx.conf;284;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-travel-plan-service;funcional;ts-ui-dashboard/nginx.conf;287;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-consign-service;funcional;ts-ui-dashboard/nginx.conf;292;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-consign-service;funcional;ts-ui-dashboard/nginx.conf;295;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-voucher-service;funcional;ts-ui-dashboard/nginx.conf;298;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-plan-service;funcional;ts-ui-dashboard/nginx.conf;303;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-plan-service;funcional;ts-ui-dashboard/nginx.conf;306;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-plan-service;funcional;ts-ui-dashboard/nginx.conf;309;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;314;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;318;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;321;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;324;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;327;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;330;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;333;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-news-service;funcional;ts-ui-dashboard/nginx.conf;338;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-basic-info-service;funcional;ts-ui-dashboard/nginx.conf;343;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-basic-info-service;funcional;ts-ui-dashboard/nginx.conf;347;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-basic-info-service;funcional;ts-ui-dashboard/nginx.conf;352;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-basic-info-service;funcional;ts-ui-dashboard/nginx.conf;357;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-basic-info-service;funcional;ts-ui-dashboard/nginx.conf;362;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-order-service;funcional;ts-ui-dashboard/nginx.conf;368;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-route-service;funcional;ts-ui-dashboard/nginx.conf;374;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-travel-service;funcional;ts-ui-dashboard/nginx.conf;380;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-user-service;funcional;ts-ui-dashboard/nginx.conf;386;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-avatar-service;funcional;ts-ui-dashboard/nginx.conf;391;referência a validar;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-travel-service;funcional;ts-ui-dashboard/nginx.conf;42;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-travel2-service;funcional;ts-ui-dashboard/nginx.conf;46;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-user-service;funcional;ts-ui-dashboard/nginx.conf;51;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-auth-service;funcional;ts-ui-dashboard/nginx.conf;54;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-auth-service;funcional;ts-ui-dashboard/nginx.conf;58;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-verification-code-service;funcional;ts-ui-dashboard/nginx.conf;63;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-station-service;funcional;ts-ui-dashboard/nginx.conf;69;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-train-service;funcional;ts-ui-dashboard/nginx.conf;74;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-config-service;funcional;ts-ui-dashboard/nginx.conf;79;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-security-service;funcional;ts-ui-dashboard/nginx.conf;85;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-execute-service;funcional;ts-ui-dashboard/nginx.conf;91;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-execute-service;funcional;ts-ui-dashboard/nginx.conf;94;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-contacts-service;funcional;ts-ui-dashboard/nginx.conf;101;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-contacts-service;funcional;ts-ui-dashboard/nginx.conf;105;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-order-service;funcional;ts-ui-dashboard/nginx.conf;111;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-order-other-service;funcional;ts-ui-dashboard/nginx.conf;117;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-preserve-service;funcional;ts-ui-dashboard/nginx.conf;123;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-preserve-other-service;funcional;ts-ui-dashboard/nginx.conf;129;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-price-service;funcional;ts-ui-dashboard/nginx.conf;135;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-price-service;funcional;ts-ui-dashboard/nginx.conf;138;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-price-service;funcional;ts-ui-dashboard/nginx.conf;141;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-price-service;funcional;ts-ui-dashboard/nginx.conf;144;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-price-service;funcional;ts-ui-dashboard/nginx.conf;147;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-basic-service;funcional;ts-ui-dashboard/nginx.conf;152;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticketinfo-service;funcional;ts-ui-dashboard/nginx.conf;157;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-notification-service;funcional;ts-ui-dashboard/nginx.conf;162;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-notification-service;funcional;ts-ui-dashboard/nginx.conf;165;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-notification-service;funcional;ts-ui-dashboard/nginx.conf;168;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-inside-payment-service;funcional;ts-ui-dashboard/nginx.conf;173;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-payment-service;funcional;ts-ui-dashboard/nginx.conf;179;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-payment-service;funcional;ts-ui-dashboard/nginx.conf;182;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-payment-service;funcional;ts-ui-dashboard/nginx.conf;185;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-rebook-service;funcional;ts-ui-dashboard/nginx.conf;190;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-cancel-service;funcional;ts-ui-dashboard/nginx.conf;195;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-cancel-service;funcional;ts-ui-dashboard/nginx.conf;198;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-station-service;funcional;ts-ui-dashboard/nginx.conf;202;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-rebook-service;funcional;ts-ui-dashboard/nginx.conf;207;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-rebook-service;funcional;ts-ui-dashboard/nginx.conf;210;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-service;funcional;ts-ui-dashboard/nginx.conf;215;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-service;funcional;ts-ui-dashboard/nginx.conf;218;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-service;funcional;ts-ui-dashboard/nginx.conf;221;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-service;funcional;ts-ui-dashboard/nginx.conf;224;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-service;funcional;ts-ui-dashboard/nginx.conf;227;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;232;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;235;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;238;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;241;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;244;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;247;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;250;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-assurance-service;funcional;ts-ui-dashboard/nginx.conf;253;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticket-office-service;funcional;ts-ui-dashboard/nginx.conf;258;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticket-office-service;funcional;ts-ui-dashboard/nginx.conf;261;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticket-office-service;funcional;ts-ui-dashboard/nginx.conf;264;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticket-office-service;funcional;ts-ui-dashboard/nginx.conf;267;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticket-office-service;funcional;ts-ui-dashboard/nginx.conf;270;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-ticket-office-service;funcional;ts-ui-dashboard/nginx.conf;273;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-travel-plan-service;funcional;ts-ui-dashboard/nginx.conf;278;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-travel-plan-service;funcional;ts-ui-dashboard/nginx.conf;281;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-travel-plan-service;funcional;ts-ui-dashboard/nginx.conf;284;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-travel-plan-service;funcional;ts-ui-dashboard/nginx.conf;287;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-consign-service;funcional;ts-ui-dashboard/nginx.conf;292;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-consign-service;funcional;ts-ui-dashboard/nginx.conf;295;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-voucher-service;funcional;ts-ui-dashboard/nginx.conf;298;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-plan-service;funcional;ts-ui-dashboard/nginx.conf;303;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-plan-service;funcional;ts-ui-dashboard/nginx.conf;306;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-route-plan-service;funcional;ts-ui-dashboard/nginx.conf;309;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;314;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;318;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;321;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;324;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;327;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;330;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-food-service;funcional;ts-ui-dashboard/nginx.conf;333;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-news-service;funcional;ts-ui-dashboard/nginx.conf;338;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-basic-info-service;funcional;ts-ui-dashboard/nginx.conf;343;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-basic-info-service;funcional;ts-ui-dashboard/nginx.conf;347;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-basic-info-service;funcional;ts-ui-dashboard/nginx.conf;352;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-basic-info-service;funcional;ts-ui-dashboard/nginx.conf;357;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-basic-info-service;funcional;ts-ui-dashboard/nginx.conf;362;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-order-service;funcional;ts-ui-dashboard/nginx.conf;368;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-route-service;funcional;ts-ui-dashboard/nginx.conf;374;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-travel-service;funcional;ts-ui-dashboard/nginx.conf;380;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-admin-user-service;funcional;ts-ui-dashboard/nginx.conf;386;rota condicionada ao perfil;revisar
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;todos;ts-ui-dashboard;ts-avatar-service;funcional;ts-ui-dashboard/nginx.conf;391;rota condicionada ao perfil;revisar

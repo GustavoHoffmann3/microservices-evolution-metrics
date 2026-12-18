@@ -1,0 +1,15 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;class;ts-consign-price-service\src\main\java\consignprice\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;class;ts-consign-price-service\src\main\java\consignprice\ConsignPriceApplication.java;ConsignPriceApplication
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;class;ts-consign-price-service\src\main\java\consignprice\controller\ConsignPriceController.java;ConsignPriceController
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;class;ts-consign-price-service\src\main\java\consignprice\entity\ConsignPrice.java;ConsignPrice
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;Document;ts-consign-price-service\src\main\java\consignprice\entity\ConsignPrice.java;ConsignPrice
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;class;ts-consign-price-service\src\main\java\consignprice\init\InitData.java;InitData
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;interface;ts-consign-price-service\src\main\java\consignprice\repository\ConsignPriceConfigRepository.java;ConsignPriceConfigRepository
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;interface;ts-consign-price-service\src\main\java\consignprice\service\ConsignPriceService.java;ConsignPriceService
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;class;ts-consign-price-service\src\main\java\consignprice\service\ConsignPriceServiceImpl.java;ConsignPriceServiceImpl
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;rest;consignprice.controller.ConsignPriceController;consignprice.controller.ConsignPriceController#getPriceByWeightAndRegion(String, String, HttpHeaders)@GetMapping:31
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;rest;consignprice.controller.ConsignPriceController;consignprice.controller.ConsignPriceController#getPriceConfig(HttpHeaders)@GetMapping:45
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;rest;consignprice.controller.ConsignPriceController;consignprice.controller.ConsignPriceController#getPriceInfo(HttpHeaders)@GetMapping:39
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;rest;consignprice.controller.ConsignPriceController;consignprice.controller.ConsignPriceController#home(HttpHeaders)@GetMapping:26
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-consign-price-service;rest;consignprice.controller.ConsignPriceController;consignprice.controller.ConsignPriceController#modifyPriceConfig(ConsignPrice, HttpHeaders)@PostMapping:51

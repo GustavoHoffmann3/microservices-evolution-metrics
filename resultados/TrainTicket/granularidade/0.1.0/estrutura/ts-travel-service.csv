@@ -1,0 +1,36 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\config\SecurityConfig.java;SecurityConfig
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\controller\TravelController.java;TravelController
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\AdminTrip.java;AdminTrip
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\Route.java;Route
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\Seat.java;Seat
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\SoldTicket.java;SoldTicket
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\TrainType.java;TrainType
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;Document;ts-travel-service\src\main\java\travel\entity\TrainType.java;TrainType
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\Travel.java;Travel
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\TravelInfo.java;TravelInfo
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\TravelResult.java;TravelResult
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\Trip.java;Trip
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;Document;ts-travel-service\src\main\java\travel\entity\Trip.java;Trip
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\TripAllDetail.java;TripAllDetail
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\TripAllDetailInfo.java;TripAllDetailInfo
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\TripId.java;TripId
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\TripInfo.java;TripInfo
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\entity\TripResponse.java;TripResponse
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\init\InitData.java;InitData
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;interface;ts-travel-service\src\main\java\travel\repository\TripRepository.java;TripRepository
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;interface;ts-travel-service\src\main\java\travel\service\TravelService.java;TravelService
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\service\TravelServiceImpl.java;TravelServiceImpl
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;class;ts-travel-service\src\main\java\travel\TravelApplication.java;TravelApplication
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;rest;travel.controller.TravelController;travel.controller.TravelController#adminQueryAll(HttpHeaders)@GetMapping:137
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;rest;travel.controller.TravelController;travel.controller.TravelController#createTrip(TravelInfo, HttpHeaders)@PostMapping:59
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;rest;travel.controller.TravelController;travel.controller.TravelController#deleteTrip(String, HttpHeaders)@DeleteMapping:87
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;rest;travel.controller.TravelController;travel.controller.TravelController#getRouteByTripId(String, HttpHeaders)@GetMapping:43
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;rest;travel.controller.TravelController;travel.controller.TravelController#getTrainTypeByTripId(String, HttpHeaders)@GetMapping:36
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;rest;travel.controller.TravelController;travel.controller.TravelController#getTripAllDetailInfo(TripAllDetailInfo, HttpHeaders)@PostMapping:122
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;rest;travel.controller.TravelController;travel.controller.TravelController#getTripsByRouteId(ArrayList, HttpHeaders)@PostMapping:51
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;rest;travel.controller.TravelController;travel.controller.TravelController#home(HttpHeaders)@GetMapping:31
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;rest;travel.controller.TravelController;travel.controller.TravelController#queryAll(HttpHeaders)@GetMapping:130
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;rest;travel.controller.TravelController;travel.controller.TravelController#queryInfo(TripInfo, HttpHeaders)@PostMapping:101
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;rest;travel.controller.TravelController;travel.controller.TravelController#retrieve(String, HttpHeaders)@GetMapping:73
+TrainTicket;0.1.0;d7e18261b023002ffbdcaa011ebae6ddadef72c6;java;ts-travel-service;rest;travel.controller.TravelController;travel.controller.TravelController#updateTrip(TravelInfo, HttpHeaders)@PutMapping:80

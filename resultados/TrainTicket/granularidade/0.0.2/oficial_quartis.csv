@@ -1,0 +1,8 @@
+﻿projeto;metrica;q1;mediana;q3;iqr;limite_inferior;limite_superior
+TrainTicket;loc;379.0;472.0;890.0;511.0;-387.5;1656.5
+TrainTicket;classes;7.0;9.0;13.0;6.0;-2.0;22.0
+TrainTicket;wsic;4.0;6.0;7.0;3.0;-0.5;11.5
+TrainTicket;wmc_total;37.0;71.0;153.0;116.0;-137.0;327.0
+TrainTicket;wmc_medio;6.166666666666667;8.0;11.846153846153847;5.67948717948718;-2.352564102564103;20.365384615384617
+TrainTicket;lcom_medio;8.5;19.166666666666668;46.1578947368421;37.6578947368421;-47.98684210526315;102.64473684210526
+TrainTicket;grau_total;2.0;5.0;6.0;4.0;-4.0;12.0

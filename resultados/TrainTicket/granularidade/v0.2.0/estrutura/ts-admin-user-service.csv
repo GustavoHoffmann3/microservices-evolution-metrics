@@ -1,0 +1,14 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-admin-user-service;class;ts-admin-user-service\src\main\java\adminuser\AdminUserApplication.java;AdminUserApplication
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-admin-user-service;class;ts-admin-user-service\src\main\java\adminuser\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-admin-user-service;class;ts-admin-user-service\src\main\java\adminuser\controller\AdminUserController.java;AdminUserController
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-admin-user-service;class;ts-admin-user-service\src\main\java\adminuser\dto\UserDto.java;UserDto
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-admin-user-service;class;ts-admin-user-service\src\main\java\adminuser\entity\Account.java;Account
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-admin-user-service;class;ts-admin-user-service\src\main\java\adminuser\entity\User.java;User
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-admin-user-service;interface;ts-admin-user-service\src\main\java\adminuser\service\AdminUserService.java;AdminUserService
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-admin-user-service;class;ts-admin-user-service\src\main\java\adminuser\service\AdminUserServiceImpl.java;AdminUserServiceImpl
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-admin-user-service;rest;adminuser.controller.AdminUserController;adminuser.controller.AdminUserController#addUser(UserDto, HttpHeaders)@PostMapping:44
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-admin-user-service;rest;adminuser.controller.AdminUserController;adminuser.controller.AdminUserController#deleteUser(String, HttpHeaders)@DeleteMapping:50
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-admin-user-service;rest;adminuser.controller.AdminUserController;adminuser.controller.AdminUserController#getAllUsers(HttpHeaders)@GetMapping:31
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-admin-user-service;rest;adminuser.controller.AdminUserController;adminuser.controller.AdminUserController#home(HttpHeaders)@GetMapping:25
+TrainTicket;v0.2.0;e5ae0c3a4fa951980f9fe5640d6e077ab1852af9;java;ts-admin-user-service;rest;adminuser.controller.AdminUserController;adminuser.controller.AdminUserController#updateUser(UserDto, HttpHeaders)@PutMapping:37

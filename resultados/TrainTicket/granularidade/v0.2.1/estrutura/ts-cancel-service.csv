@@ -1,0 +1,17 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\CancelApplication.java;CancelApplication
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\controller\CancelController.java;CancelController
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\entity\Account.java;Account
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\entity\GetAccountByIdInfo.java;GetAccountByIdInfo
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\entity\GetAccountByIdResult.java;GetAccountByIdResult
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\entity\GetOrderByIdInfo.java;GetOrderByIdInfo
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\entity\NotifyInfo.java;NotifyInfo
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\entity\Order.java;Order
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\entity\User.java;User
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\entity\VerifyResult.java;VerifyResult
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;interface;ts-cancel-service\src\main\java\cancel\service\CancelService.java;CancelService
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;class;ts-cancel-service\src\main\java\cancel\service\CancelServiceImpl.java;CancelServiceImpl
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;rest;cancel.controller.CancelController;cancel.controller.CancelController#calculate(String, HttpHeaders)@GetMapping:33
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;rest;cancel.controller.CancelController;cancel.controller.CancelController#cancelTicket(String, String, HttpHeaders)@GetMapping:40
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-cancel-service;rest;cancel.controller.CancelController;cancel.controller.CancelController#home(HttpHeaders)@GetMapping:27

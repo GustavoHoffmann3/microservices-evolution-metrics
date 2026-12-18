@@ -1,0 +1,27 @@
+﻿projeto;versao;commit;escopo;servico;tipo;origem;elemento
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;class;ts-food-service\src\main\java\foodsearch\config\Queues.java;Queues
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;class;ts-food-service\src\main\java\foodsearch\config\SecurityConfig.java;SecurityConfig
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;class;ts-food-service\src\main\java\foodsearch\controller\FoodController.java;FoodController
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;class;ts-food-service\src\main\java\foodsearch\entity\AllTripFood.java;AllTripFood
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;class;ts-food-service\src\main\java\foodsearch\entity\Delivery.java;Delivery
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;class;ts-food-service\src\main\java\foodsearch\entity\Food.java;Food
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;class;ts-food-service\src\main\java\foodsearch\entity\FoodOrder.java;FoodOrder
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;Document;ts-food-service\src\main\java\foodsearch\entity\FoodOrder.java;FoodOrder
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;class;ts-food-service\src\main\java\foodsearch\entity\FoodStore.java;FoodStore
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;class;ts-food-service\src\main\java\foodsearch\entity\Route.java;Route
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;Document;ts-food-service\src\main\java\foodsearch\entity\Route.java;Route
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;class;ts-food-service\src\main\java\foodsearch\entity\TrainFood.java;TrainFood
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;class;ts-food-service\src\main\java\foodsearch\FoodApplication.java;FoodApplication
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;class;ts-food-service\src\main\java\foodsearch\mq\RabbitSend.java;RabbitSend
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;interface;ts-food-service\src\main\java\foodsearch\repository\FoodOrderRepository.java;FoodOrderRepository
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;interface;ts-food-service\src\main\java\foodsearch\service\FoodService.java;FoodService
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;class;ts-food-service\src\main\java\foodsearch\service\FoodServiceImpl.java;FoodServiceImpl
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;rest;foodsearch.controller.FoodController;foodsearch.controller.FoodController#createFoodBatches(List, HttpHeaders)@PostMapping:62
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;rest;foodsearch.controller.FoodController;foodsearch.controller.FoodController#createFoodOrder(FoodOrder, HttpHeaders)@PostMapping:56
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;rest;foodsearch.controller.FoodController;foodsearch.controller.FoodController#deleteFoodOrder(String, HttpHeaders)@DeleteMapping:76
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;rest;foodsearch.controller.FoodController;foodsearch.controller.FoodController#findAllFoodOrder(HttpHeaders)@GetMapping:50
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;rest;foodsearch.controller.FoodController;foodsearch.controller.FoodController#findFoodOrderByOrderId(String, HttpHeaders)@GetMapping:82
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;rest;foodsearch.controller.FoodController;foodsearch.controller.FoodController#getAllFood(String, String, String, String, HttpHeaders)@GetMapping:89
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;rest;foodsearch.controller.FoodController;foodsearch.controller.FoodController#home()@GetMapping:32
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;rest;foodsearch.controller.FoodController;foodsearch.controller.FoodController#test_send_delivery()@GetMapping:37
+TrainTicket;v0.2.1;350f62000e6658e0e543730580c599d8558253e7;java;ts-food-service;rest;foodsearch.controller.FoodController;foodsearch.controller.FoodController#updateFoodOrder(FoodOrder, HttpHeaders)@PutMapping:69
